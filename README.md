@@ -3,7 +3,7 @@
 Un guide visuel indépendant du Cameroun, créé par **Frederic Rayan Minlang Ngba**, avec assistance IA. Site vitrine public, sans compte, sans réservation et sans outil de suivi.
 
 - Site : https://minlangrayan-ship-i.github.io/cameroun-decouverte/
-- Portfolio : https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/
+- LinkedIn : https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/
 - Dépôt : https://github.com/minlangrayan-ship-i/cameroun-decouverte
 
 ## Utiliser le projet en local
