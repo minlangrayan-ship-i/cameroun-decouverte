@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01T18:49:08.524Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "passed": true,
+  "failure": null,
+  "results": [
+    "Préparateur desktop, filtres, budget et accessibilité",
+    "Vidéos desktop : aperçu local, aucun lecteur avant le clic",
+    "Préparateur mobile, filtres, budget et accessibilité",
+    "Vidéos mobile : aperçu local, aucun lecteur avant le clic",
+    "Préparateur tablette, filtres, budget et accessibilité",
+    "Vidéos tablette : aperçu local, aucun lecteur avant le clic",
+    "Mobile et animations réduites : zéro téléchargement vidéo",
+    "Arrière-plan réel : lecture, pause, reprise et pause hors écran",
+    "Image de remplacement après échec vidéo",
+    "YouTube officiel : chargement volontaire et plein écran",
+    "Deux autres liens YouTube : lecteurs officiels disponibles",
+    "Lecteur YouTube sur téléphone et activation volontaire du paysage",
+    "Refus d’intégration simulé : message explicite et lien externe conservé",
+    "19 fiches statiques sans JavaScript et métadonnées SEO"
+  ],
+  "errors": [],
+  "provider": [
+    {
+      "state": "Lecteur prêt. Lancez la lecture avec les commandes YouTube ; le plein écran est disponible."
+    },
+    {
+      "state": "Lecture YouTube en cours. Les commandes et le plein écran restent disponibles.",
+      "place": "lobe",
+      "playback": true
+    },
+    {
+      "place": "ekom",
+      "state": "Lecteur prêt. Lancez la lecture avec les commandes YouTube ; le plein écran est disponible."
+    },
+    {
+      "place": "foumban",
+      "state": "Lecteur prêt. Lancez la lecture avec les commandes YouTube ; le plein écran est disponible."
+    }
+  ],
+  "providerConsole": [
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe",
+    "Erreur réseau du lecteur tiers YouTube : CORS",
+    "Erreur réseau du lecteur tiers YouTube : ressource externe"
+  ]
+}

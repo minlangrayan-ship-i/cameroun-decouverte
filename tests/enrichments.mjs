@@ -14,13 +14,28 @@ await fs.mkdir(output, { recursive: true });
 const results = [],
   errors = [],
   provider = [];
+const providerConsole = [];
+let failure = null;
 const context = await browser.newContext({
   viewport: { width: 1440, height: 1000 },
 });
 const page = await context.newPage();
 page.on("pageerror", (e) => errors.push(e.message));
 page.on("console", (m) => {
-  if (m.type() === "error") errors.push(m.text());
+  if (m.type() !== "error") return;
+  const url = m.location().url || "";
+  if (
+    /https:\/\/[^/]*(youtube|ytimg|googlevideo|doubleclick|googleads)\./.test(
+      url,
+    ) ||
+    /https:\/\/www.youtube.com\/pagead\//.test(m.text())
+  ) {
+    // Ne pas republier les identifiants publicitaires présents dans les URL.
+    providerConsole.push(
+      "Erreur réseau du lecteur tiers YouTube : " +
+        (m.text().includes("CORS") ? "CORS" : "ressource externe"),
+    );
+  } else errors.push(m.text());
 });
 const go = (path) => page.goto(new URL(path, base).href);
 const test = async (name, fn) => {
@@ -232,7 +247,7 @@ try {
       .click({ timeout: 15000 });
     await expect(page.locator(".video-state")).toContainText(
       "Lecture YouTube en cours",
-      { timeout: 20000 },
+      { timeout: 60000 },
     );
     provider.push({
       state: await page.locator(".video-state").textContent(),
@@ -318,11 +333,26 @@ try {
     await c.close();
   });
   assert.deepEqual(errors, []);
+} catch (error) {
+  failure = error.message.split("Call log:")[0];
+  throw error;
 } finally {
   await fs.writeFile(
-    new URL("../docs/tests-ajouts.json", import.meta.url),
+    new URL(
+      "../docs/" + (process.env.REPORT_NAME || "tests-ajouts.json"),
+      import.meta.url,
+    ),
     JSON.stringify(
-      { date: new Date().toISOString(), base, results, errors, provider },
+      {
+        date: new Date().toISOString(),
+        base,
+        passed: failure === null,
+        failure,
+        results,
+        errors,
+        provider,
+        providerConsole,
+      },
       null,
       2,
     ),

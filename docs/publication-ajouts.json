@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-12-01T18:45:13.186029+00:00",
+  "site": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "commit": "4b0992658a67a81e0ac6ce3acdaf6169fbdc9510",
+  "httpsEnforced": true,
+  "publicWithoutAuthentication": true,
+  "results": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "destinations.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "sejour.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "preparer.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "tarifs.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieu.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/lieux.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/preparation.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/medias.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/photos.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/anastasie.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/baleng.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/batanga.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/bertoua.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/ekom.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/foumban.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/hotel.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/limbe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/lobe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/lobeke.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mall.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mefou.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/metche.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mont-cameroun.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mont.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/nkolandom.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/phare.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/restaurant.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/zoo.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    }
+  ],
+  "media": [
+    {
+      "path": "assets/videos/ekom-nkam.mp4",
+      "status": 200,
+      "contentType": "video/mp4",
+      "size": 614166
+    },
+    {
+      "path": "assets/videos/ekom-nkam.webm",
+      "status": 200,
+      "contentType": "video/webm",
+      "size": 410283
+    },
+    {
+      "path": "assets/images/ekom-video-poster.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "size": 55102
+    }
+  ]
+}

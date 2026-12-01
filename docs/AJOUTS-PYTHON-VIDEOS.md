@@ -45,6 +45,14 @@ Le catalogue passe la validation sans erreur ; **15 points de suivi** signalent 
 
 Rapports : [régression](tests-navigateur.json), [nouveaux parcours](tests-ajouts.json), [mesures de chargement](performance-ajouts.json).
 
+### Vérification après publication
+
+Le [déploiement GitHub Pages](https://github.com/minlangrayan-ship-i/cameroun-decouverte/actions/runs/46718148189) a réussi pour la version applicative `4b09926`. **31 pages et fichiers de données** ont été lus sans authentification : HTTP 200, HTTPS, contenu identique à la version construite. Les deux formats vidéo et la couverture possèdent les bons types MIME et tailles ; HTTPS est imposé dans les réglages Pages. [Rapport HTTP](publication-ajouts.json).
+
+Les **14 scénarios ciblés ont aussi réussi sur le domaine public**, dont le calcul du budget, la lecture YouTube de la Lobé, les trois lecteurs officiels disponibles, l’affichage du lecteur sur téléphone, l’activation volontaire du fond et les 19 fiches sans JavaScript. [Rapport navigateur public](tests-ajouts-public.json). Les captures des nouveaux parcours proviennent de cette vérification en ligne.
+
+Des requêtes publicitaires internes à YouTube ont produit des erreurs CORS dans son lecteur tiers, sans empêcher la lecture finalement vérifiée. Elles sont distinguées des erreurs de l’application, qui restent absentes dans les scénarios testés. Un premier délai de test de 20 secondes était insuffisant pendant une publicité ; le contrôle a été repris avec une attente adaptée. Aucun identifiant de publicité ni URL de suivi n’est conservé dans le rapport. Le site ne contourne ni les annonces ni les commandes du lecteur officiel.
+
 ### Mesures locales de chargement
 
 Essai dans Edge, cache neuf, débit 4 Mbit/s, latence 150 ms et processeur ralenti ×4. Accueil : LCP **1,56 s sur ordinateur**, **1,32 s sur mobile** ; CLS **0,0036** et **0,0007**. Événement de chargement : environ 2,69 s et 2,09 s. Aucun fichier vidéo téléchargé sur mobile. Ce sont des mesures locales simulées, pas des statistiques de visiteurs ni une garantie de performance réseau.
