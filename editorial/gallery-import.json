@@ -1,0 +1,359 @@
+{
+  "checkedAt": "2026-12-01",
+  "sourceFolder": "Galeries_Photos_Cameroun",
+  "officialPhotosNotPublished": 75,
+  "items": [
+    {
+      "id": "douala-grand-mall",
+      "photoId": "mall",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douala_Grand_Mall.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "mall"
+    },
+    {
+      "id": "douala-grand-mall-interieur",
+      "status": "deferred",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_L%27int%C3%A9rieur_du_Douala_Grand_Mall.jpg",
+      "reason": "Droits sur l’architecture ou les œuvres représentées à clarifier avant un nouvel ajout. La licence du photographe ne suffit pas à autoriser tous les usages."
+    },
+    {
+      "id": "douala-akwa-palace",
+      "photoId": "hotel",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKWA_PALACE.JPG",
+      "license": "CC BY-SA 3.0",
+      "placeId": "hotel"
+    },
+    {
+      "id": "douala-pont-wouri",
+      "photoId": "douala-pont-wouri",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_Wouri_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "placeId": null
+    },
+    {
+      "id": "yaounde-lac-municipal",
+      "photoId": "yaounde-lac-municipal",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_municipal_de_Yaound%C3%A9.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "yaounde-bois-sainte-anastasie",
+      "photoId": "yaounde-bois-sainte-anastasie",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie,_Yaound%C3%A9.JPG",
+      "license": "CC BY-SA 4.0",
+      "placeId": "anastasie"
+    },
+    {
+      "id": "yaounde-mefou-primate",
+      "photoId": "mefou",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimpanz%C3%A9_-_Primate_reserve_Sanctuary_Mefou.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "mefou"
+    },
+    {
+      "id": "yaounde-zoo-mvog-betsi",
+      "photoId": "zoo",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mvog-Betsi_Zoo-Botanical_Park.jpg",
+      "license": "CC BY-SA 3.0",
+      "placeId": "zoo"
+    },
+    {
+      "id": "kribi-plage",
+      "photoId": "kribi-plage",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_de_kribi.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "kribi-grand-batanga",
+      "photoId": "batanga",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_de_Grand_Batanga.JPG",
+      "license": "CC BY-SA 3.0",
+      "placeId": "batanga"
+    },
+    {
+      "id": "kribi-chutes-lobe",
+      "photoId": "lobe-detail",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes-Lob%C3%A9-Kribi.JPG",
+      "license": "Public domain",
+      "placeId": "lobe"
+    },
+    {
+      "id": "kribi-londji",
+      "photoId": "kribi-londji",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lonji-39.jpg",
+      "license": "CC BY 2.0",
+      "placeId": null
+    },
+    {
+      "id": "kribi-restaurants",
+      "photoId": "restaurant",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurants_et_tourne-dos_de_Kribi.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "restaurant"
+    },
+    {
+      "id": "ngaoundere-mont",
+      "photoId": "mont",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoundere.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "mont"
+    },
+    {
+      "id": "ngaoundere-lac-tison",
+      "photoId": "ngaoundere-lac-tison",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Tison_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "ngaoundere-chutes-vina",
+      "photoId": "ngaoundere-chutes-vina",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chute_vina.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "ngaoundere-lamidat",
+      "status": "deferred",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamidat_de_Ngaound%C3%A9r%C3%A9.JPG",
+      "reason": "Droits sur l’architecture ou les œuvres représentées à clarifier avant un nouvel ajout. La licence du photographe ne suffit pas à autoriser tous les usages."
+    },
+    {
+      "id": "bafoussam-metche",
+      "photoId": "metche",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_M%C3%A9tchi%C3%A9-2.jpg",
+      "license": "CC BY 2.0",
+      "placeId": "metche"
+    },
+    {
+      "id": "bafoussam-lac-baleng",
+      "photoId": "bafoussam-lac-baleng",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Baleng_10.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "baleng"
+    },
+    {
+      "id": "bandjoun-grande-case",
+      "status": "deferred",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grande_case_chefferie_Bandjoun.jpg",
+      "reason": "Droits sur l’architecture ou les œuvres représentées à clarifier avant un nouvel ajout. La licence du photographe ne suffit pas à autoriser tous les usages."
+    },
+    {
+      "id": "bertoua-cathedrale",
+      "photoId": "bertoua",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Bertoua.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "bertoua"
+    },
+    {
+      "id": "bertoua-hotel-ville",
+      "status": "deferred",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotel_de_ville_de_Bertoua.jpg",
+      "reason": "Droits sur l’architecture ou les œuvres représentées à clarifier avant un nouvel ajout. La licence du photographe ne suffit pas à autoriser tous les usages."
+    },
+    {
+      "id": "lobeke-clairiere",
+      "photoId": "lobeke",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clairi%C3%A8re_dans_le_Parc_National_de_Lob%C3%A9k%C3%A9.JPG",
+      "license": "CC BY-SA 3.0",
+      "placeId": "lobeke"
+    },
+    {
+      "id": "lobeke-buffle",
+      "photoId": "lobeke-buffle",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lob%C3%A9k%C3%A9_buffalo.jpg",
+      "license": "CC BY-SA 3.0",
+      "placeId": "lobeke"
+    },
+    {
+      "id": "nkolandom-rochers",
+      "photoId": "nkolandom",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_rochers_de_Nkolandom_2026._09.jpg",
+      "license": "CC BY 4.0",
+      "placeId": "nkolandom"
+    },
+    {
+      "id": "ekom-nkam-chutes",
+      "photoId": "ekom-nkam-chutes",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_d%27EKOM-NKAM.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "ekom"
+    },
+    {
+      "id": "ekom-nkam-drone",
+      "photoId": "ekom-nkam-drone",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drone_view_of_the_amazing_Ekom_Nkam_waterfall.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "ekom"
+    },
+    {
+      "id": "mont-cameroun-randonnee",
+      "photoId": "mont-cameroun-randonnee",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiking_in_the_Mount_Cameroon_national_park.jpg",
+      "license": "CC0",
+      "placeId": "mont-cameroun"
+    },
+    {
+      "id": "waza-girafes",
+      "photoId": "waza-girafes",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waza-NP-Giraffes.jpg",
+      "license": "CC BY-SA 3.0",
+      "placeId": null
+    },
+    {
+      "id": "limbe-jardin-botanique",
+      "photoId": "limbe-jardin-botanique",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Botanic_Garden_Limbe.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "limbe"
+    },
+    {
+      "id": "kribi-lobe-vue-2",
+      "photoId": "kribi-lobe-vue-2",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_chutes_de_la_lob%C3%A9_kribi_cameroon1.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "lobe"
+    },
+    {
+      "id": "kribi-lobe-vue-3",
+      "photoId": "kribi-lobe-vue-3",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_Lobe.jpg",
+      "license": "Public domain",
+      "placeId": "lobe"
+    },
+    {
+      "id": "kribi-plages-vue-2",
+      "photoId": "kribi-plages-vue-2",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berge_plage_kribi_ngoy%C3%A9.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "kribi-plages-vue-3",
+      "photoId": "kribi-plages-vue-3",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_de_kribi_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "kribi-batanga-vue-2",
+      "photoId": "kribi-batanga-vue-2",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_am%C3%A9nag%C3%A9e_de_Grand_Batanga.JPG",
+      "license": "CC BY-SA 3.0",
+      "placeId": "batanga"
+    },
+    {
+      "id": "kribi-batanga-vue-3",
+      "photoId": "kribi-batanga-vue-3",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_am%C3%A9nag%C3%A9e_%C3%A0_Grand_Batanga.JPG",
+      "license": "CC BY-SA 3.0",
+      "placeId": "batanga"
+    },
+    {
+      "id": "nkolandom-vue-2",
+      "photoId": "nkolandom-vue-2",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_rochers_de_Nkolandom_2026._12.jpg",
+      "license": "CC BY 4.0",
+      "placeId": "nkolandom"
+    },
+    {
+      "id": "nkolandom-vue-3",
+      "photoId": "nkolandom-vue-3",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_rochers_de_Nkolandom_2026._04.jpg",
+      "license": "CC BY 4.0",
+      "placeId": "nkolandom"
+    },
+    {
+      "id": "baleng-vue-3",
+      "photoId": "baleng-vue-3",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_de_Baleng_en_mars_1973.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "baleng"
+    },
+    {
+      "id": "tison-vue-2",
+      "photoId": "tison-vue-2",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAC_TISON_8.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "tison-vue-3",
+      "photoId": "tison-vue-3",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAC_TISON.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": null
+    },
+    {
+      "id": "metche-vue-2",
+      "photoId": "metche-vue-2",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_M%C3%A9tch%C3%A9_-_7.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "metche"
+    },
+    {
+      "id": "metche-vue-3",
+      "photoId": "metche-vue-3",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_M%C3%A9tch%C3%A9_-_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "metche"
+    },
+    {
+      "id": "ekom-vue-2",
+      "photoId": "ekom-vue-2",
+      "status": "added",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flora2_Ekom_Nkam.jpg",
+      "license": "CC BY 2.0",
+      "placeId": "ekom"
+    },
+    {
+      "id": "ekom-vue-3",
+      "photoId": "ekom",
+      "status": "reused",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_Ekom_Nkam_Melong_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "placeId": "ekom"
+    }
+  ]
+}

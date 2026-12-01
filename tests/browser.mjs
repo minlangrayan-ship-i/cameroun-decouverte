@@ -48,6 +48,8 @@ async function imagesReady() {
         .map((image) => image.decode()),
     );
     await document.fonts.ready;
+    // Auditer le rendu stabilisé, pas les couleurs intermédiaires de l’entrée de 240 ms.
+    await Promise.all(document.getAnimations().filter(a => a.effect?.getTiming().iterations !== Infinity).map(a => a.finished.catch(() => {})));
   });
 }
 async function screenshot(name) {
@@ -273,9 +275,10 @@ try {
       await trigger.click();
       await expect(page.getByRole("dialog")).toBeVisible();
       await page.getByRole("button", { name: "Image suivante" }).click();
-      await expect(page.locator("#gallery-caption")).toContainText("2 / 2");
+      const count = await page.locator('.gallery-thumb').count();
+      await expect(page.locator("#gallery-caption")).toContainText(`2 / ${count}`);
       await page.keyboard.press("ArrowLeft");
-      await expect(page.locator("#gallery-caption")).toContainText("1 / 2");
+      await expect(page.locator("#gallery-caption")).toContainText(`1 / ${count}`);
       await page.keyboard.press("Escape");
       await expect(page.getByRole("dialog")).not.toBeVisible();
       await expect(trigger).toBeFocused();

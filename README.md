@@ -36,6 +36,8 @@ scripts/catalogue.py       Validation, génération, sources et décisions édit
 scripts/sections.py        Gabarits complémentaires du préparateur et des fiches
 planner.js / budget.js     Interface et calcul des unités dans le navigateur
 media.js                   Lecteurs au clic et paysage animé conditionnel
+galerie.html / gallery.js  Galerie documentaire, filtres et visionneuse partagée
+editorial/gallery-import.json  Décisions d’import et exclusions du dossier fourni
 style.css                  Design system, composants et responsive
 script.js                  Navigation, filtres, URL, fiches et galerie
 data/lieux.json            Source unique des informations des lieux
@@ -58,8 +60,9 @@ Le navigateur utilise seulement **HTML, CSS et JavaScript natif**. Python interv
 - **Accueil** : Ekom-Nkam en grand format, avec image immédiate et boucle vidéo conditionnelle, deux aperçus de lieux, recherche par texte/ville/envie, six villes principales, sélection de trois lieux, huit entrées par envie, encart Ekom-Nkam et introduction aux informations pratiques. Les liens de ville et de catégorie préremplissent les filtres.
 - **Destinations** : 19 lieux au relevé initial. Recherche insensible aux accents et à la casse ; tous les mots cherchés doivent correspondre. Ville et catégorie se combinent avec le texte. Compteur, réinitialisation et état sans résultat. Les paramètres `q`, `ville`, `categorie` restent dans l'URL pour partager une recherche. Un critère inconnu produit un état sans résultat explicite.
 - **Séjour & sorties** : même logique pour les quatre fiches de séjour et de sorties urbaines. Le site oriente vers les sources et les prestataires ; il n'effectue pas de réservation.
-- **Lieu** : nom, photo, ville, région, localisation documentée, catégories, présentation, activités, points pratiques, tarif et conditions, sources datées, lien cartographique par nom et trois suggestions. Lobé possède deux photographies ; les autres fiches n'inventent pas de galerie supplémentaire. Agrandissement dans une boîte de dialogue : boutons, flèches du clavier, Échap et retour du focus.
-- **Tarifs & sources** : 19 lignes alimentées par les mêmes données que les cartes et les fiches ; tableau défilable sur téléphone, conseils pratiques, 20 photographies créditées et présentation du créateur.
+- **Lieu** : nom, photo, ville, région, localisation documentée, catégories, présentation, activités, points pratiques, tarif et conditions, sources datées, lien cartographique par nom et trois suggestions. Dix fiches ont été enrichies avec les vues du dossier fourni ; la Lobé possède désormais quatre photos. Agrandissement dans une boîte de dialogue : légende, date, auteur, liens de licence/source, flèches du clavier, Échap et retour du focus.
+- **Galerie** : 48 photographies, dont 28 nouveaux fichiers issus du dossier fourni, sans doublons de sources. Recherche par lieu, ville, auteur ou année, combinée à la région ; critères partageables dans l’URL, affichage progressif par 12, état vide et réinitialisation. Les 48 photos restent accessibles sans JavaScript. Les vues de sites sans fiche ne sont pas assimilées à un autre lieu et n’inventent ni tarif ni accès.
+- **Tarifs & sources** : 19 lignes alimentées par les mêmes données que les cartes et les fiches ; tableau défilable sur téléphone, conseils pratiques, 48 photographies créditées et présentation du créateur.
 
 Les fiches inconnues ou incomplètes proposent un retour au catalogue. Une erreur de chargement JSON affiche un message explicite. Sans JavaScript, l'accueil, les cartes, le tableau et les crédits restent lisibles ; les filtres combinés et le menu déroulant mobile demandent JavaScript. Les nouvelles fiches `lieux/*.html` sont entièrement lisibles sans JavaScript ; celui-ci ajoute les interactions de galerie et le lecteur au clic. Le pied de page conserve ses liens de navigation.
 
@@ -86,6 +89,8 @@ Le générateur emploie la bibliothèque standard de Python ; aucun `pip install
 Le préparateur compare le budget à un **sous-total documentaire** calculé selon les unités ; il ne filtre pas les cartes du catalogue à partir de montants incomparables. Un montant inconnu ne signifie jamais gratuit. Une proposition sous le budget peut encore nécessiter des dépenses non chiffrées.
 
 ## Ajouter une photographie
+
+L’import du dossier fourni, les exclusions de droits, les archives et les captures sont détaillés dans [le bilan Galeries Photos Cameroun](docs/GALERIES-PHOTOS-CAMEROUN.md). Les 75 images d’établissements sans autorisation et quatre nouvelles vues architecturales en attente ne sont pas publiées. La licence du photographe ne suffit pas à autoriser tous les usages des bâtiments et œuvres représentés ; le guide conserve son périmètre non commercial.
 
 Employer une photographie réelle du lieu, dont la réutilisation est autorisée. Vérifier la page originale et la licence ; télécharger le fichier, le redimensionner sans agrandir artificiellement, puis produire un WebP et une variante de 640 pixels. Conserver un cadrage qui identifie le sujet. Le grand paysage Ekom possède aussi une variante de 1920 pixels.
 
@@ -186,7 +191,7 @@ Dans `videos` de la fiche de `data/lieux.json`, ajouter :
 }
 ```
 
-Vérifier le lieu réellement présenté, le titre et la chaîne auprès de YouTube ; `publishedAt` peut rester absent si inconnu. Le titre n’est pas repris comme une affirmation touristique du guide. Les trois vidéos retenues concernent la Lobé (2024), Ekom-Nkam (2021) et le palais de Foumban (2025). Leurs dates et leur caractère d’archives restent visibles.
+Vérifier le lieu réellement présenté, le titre et la chaîne auprès de YouTube ; `publishedAt` peut rester absent si inconnu. Le titre n’est pas repris comme une affirmation touristique du guide. Cinq vidéos sont intégrées : la Lobé (2024), Ekom-Nkam (2021), le palais de Foumban (2025), la Méfou (TourCMR, 2021) et Grand Batanga (Hope Fully, format court de 2024). Leurs dates et leur caractère d’archives restent visibles.
 
 Avant le clic, seule une photographie locale créditée du lieu apparaît ; elle est explicitement distinguée d’une miniature extraite de la vidéo. Au clic : chargement unique de l’API officielle, lecteur `youtube-nocookie.com`, commandes natives, plein écran, titre accessible, sans lecture automatique. Le lien YouTube est toujours disponible. Les erreurs et refus d’intégration rétablissent l’aperçu avec un message et possibilité de réessayer. Aucun fichier YouTube n’est téléchargé ni redistribué.
 
@@ -215,6 +220,7 @@ Avec le serveur local lancé :
 ```powershell
 npm run test:budget
 npm run test:ajouts
+npm run test:galerie
 ```
 
 Les budgets Python et JavaScript sont comparés sur six cas communs, dont forfait, chambre, données inconnues, ancien tarif et circuit. Les tests navigateur vérifient les trois dimensions, le préparateur, les chargements vidéo conditionnels, les lecteurs officiels et le refus d’intégration simulé. Les captures réelles et limites sont répertoriées dans [le bilan des ajouts](docs/AJOUTS-PYTHON-VIDEOS.md).

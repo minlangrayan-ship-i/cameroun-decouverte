@@ -63,6 +63,7 @@ def header(active, immersive=False):
         ("destinations.html", "Destinations"),
         ("sejour.html", "Séjour & sorties"),
         ("preparer.html", "Préparer"),
+        ("galerie.html", "Galerie"),
         ("tarifs.html", "Tarifs & sources"),
     ]
     links = "".join(
@@ -75,7 +76,7 @@ def header(active, immersive=False):
 
 
 def footer():
-    return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="sejour.html">Séjour & sorties</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frederic Rayan<br><strong>Minlang Ngba</strong></p><a href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Sources consultées le 1 décembre 2026.</p></div></footer>"""
+    return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="sejour.html">Séjour & sorties</a><a href="galerie.html">Galerie photo</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frederic Rayan<br><strong>Minlang Ngba</strong></p><a href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Sources consultées le 1 décembre 2026.</p></div></footer>"""
 
 
 def shell(filename, title, description, body, immersive=False, place=None):
@@ -95,6 +96,23 @@ def shell(filename, title, description, body, immersive=False, place=None):
         },
     }
     photo = P[place["image"]]["fichier"] if place else MEDIA["poster"]
+    if filename == "galerie.html":
+        structured["mainEntity"] = {
+            "@type": "ImageGallery",
+            "name": "Galerie photographique du Cameroun",
+            "associatedMedia": [
+                {
+                    "@type": "ImageObject",
+                    "name": p["lieu"],
+                    "caption": p.get("caption", p["alt"]),
+                    "contentUrl": SITE + p["fichier"],
+                    "license": p["licenseUrl"],
+                    "creditText": p["author"],
+                    "acquireLicensePage": p["sourceUrl"],
+                }
+                for p in PHOTOS
+            ],
+        }
     if place:
         structured["mainEntity"] = {
             "@type": "TouristAttraction",
@@ -217,7 +235,7 @@ def tarifs():
         for p in DATA["places"]
     )
     credits = "".join(
-        f'<li id="photo-{p["id"]}"><div>{image(p["id"],sizes="180px")}</div><div><h3>{esc(p["lieu"])}</h3><p>Photographie : {esc(p["author"])}</p><p>{ext(p["sourceUrl"],"Page source")}{ext(p["licenseUrl"],p["license"])}</p><p class="small">{esc(p["modifications"])} Consultation : 01/12/2026.</p></div></li>'
+        f'<li id="photo-{p["id"]}"><div>{image(p["id"],sizes="180px")}</div><div><h3>{esc(p["lieu"])}</h3><p>{esc(p.get("caption",p["alt"]))}</p><p>{esc(p.get("dateLabel","Prise de vue non datée"))} · {esc(p.get("locality",p["lieu"]))}</p><p>Photographie : {esc(p["author"])}</p><p>{ext(p["sourceUrl"],"Page source")}{ext(p["licenseUrl"],p["license"])}</p><p class="small">{esc(p["modifications"])} Consultation : {esc(p["checkedAt"])}.</p>{"<p class=small>"+esc(p["rightsNote"])+"</p>" if p.get("rightsNote") else ""}</div></li>'
         for p in PHOTOS
     )
     return (
@@ -226,12 +244,51 @@ def tarifs():
             "Le budget,<br>en toute clarté.",
             "Les bons repères pour préparer une visite, avec les conditions, les sources et les auteurs des images.",
         )
-        + f"""<div class="wrap section compact"><nav class="anchor-nav" aria-label="Dans cette page"><a href="#tableau">Tarifs</a><a href="#pratique">Informations pratiques</a><a href="#credits">Crédits photos</a><a href="#projet">Le projet</a></nav><aside class="notice"><strong>Des repères, pas des prix garantis.</strong><p>Les montants sont en FCFA / XAF. Un circuit, une entrée et une nuit d’hôtel ont des unités différentes. Les prix historiques sont signalés ; les autres montants doivent être confirmés auprès du prestataire.</p></aside><section id="tableau"><h2>Tarifs et conditions</h2><p>Le même relevé alimente les cartes, les détails et ce tableau. Sur petit écran, faites défiler le tableau horizontalement.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau des tarifs, défilement horizontal"><table><caption>Consultation documentaire : 1 décembre 2026 · pas de mise à jour automatique</caption><thead><tr><th scope="col">Lieu</th><th scope="col">Prix et unité</th><th scope="col">Ce que le prix couvre</th><th scope="col">Source et date</th></tr></thead><tbody>{rows}</tbody></table></div></section><section id="pratique" class="section"><p class="eyebrow">Avant la visite</p><h2>Des questions simples à poser.</h2><div class="practical-grid"><article><span class="step">01</span><h3>Confirmer l’accès</h3><p>Ouverture, point de rendez-vous, autorisations, accessibilité et état des accès : contactez le lieu avant de vous déplacer.</p></article><article><span class="step">02</span><h3>Préciser la prestation</h3><p>Demandez si le montant couvre l’entrée, le guide, le transport et les éventuels suppléments. Une activité technique nécessite un encadrement adapté.</p></article><article><span class="step">03</span><h3>Vérifier la situation</h3><p>Les conditions de déplacement évoluent selon les zones. Les fiches concernées signalent les recommandations consultées ; vérifiez leur actualité et les consignes locales.</p>{ext('https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite','Conseils aux voyageurs')}</article></div></section><section id="credits"><p class="eyebrow">Les images du voyage</p><h2>Des lieux réels. Des auteurs crédités.</h2><p>Photographies camerounaises téléchargées depuis Wikimedia Commons, conservées localement et optimisées. Pas d’image générée. Les licences restent celles de leurs auteurs, sans partenariat avec ce guide.</p><ul class="credit-list">{credits}</ul><p class="small">Polices : Manrope et Bebas Neue, SIL Open Font License ; icônes Phosphor, licence MIT. Licences incluses dans assets/fonts/ et assets/icons/. Les trois maquettes fournies servent de références de composition ; elles ne sont pas redistribuées comme des photographies du Cameroun.</p></section><section id="credits-video" class="section"><p class="eyebrow">Le paysage en mouvement</p><h2>Une archive d’Ekom-Nkam.</h2><p>Vidéo et image de couverture : GuillaumeG · 18 septembre 2013 · {ext(MEDIA['sourceUrl'],'Fichier original sur Wikimedia Commons')} · {ext(MEDIA['licenseUrl'],MEDIA['license'])}</p><p>{esc(MEDIA['modifications'])}</p><p>Cette archive illustre le paysage, pas les conditions d’accès actuelles. Boucle de 8,3 secondes, plus courte que les 10 à 20 secondes envisagées afin de conserver le plan original. Sur mobile, en économie de données ou avec réduction des animations, le fichier vidéo n’est pas téléchargé sans activation volontaire.</p><h3>Vidéos de présentation YouTube</h3><p>Le lecteur officiel est chargé uniquement à votre demande. Avant votre clic, l’aperçu est une photo locale du lieu, pas une image extraite de la vidéo. YouTube applique ses propres conditions et règles de confidentialité après activation ; les vidéos restent la propriété de leurs auteurs.</p></section><section id="projet" class="section about-project"><div><p class="eyebrow">À propos du guide</p><h2>Le Cameroun,<br>à portée de découverte.</h2></div><div><p>Un projet conçu et réalisé par <strong>Frederic Rayan Minlang Ngba</strong>, avec assistance IA, pour explorer le Cameroun et apprendre à construire un site web accessible, documenté et utile.</p><p>Ce guide indépendant ne vend aucun voyage. Il n’enregistre aucune réservation, n’utilise aucun compte visiteur et n’installe aucun outil de suivi. Les sites externes ont leurs propres conditions. Les horaires non vérifiés et les prix inconnus sont indiqués comme tels.</p><a class="text-link" href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Découvrir mon profil LinkedIn {icon('arrow-up-right')}</a></div></section></div>"""
+        + f"""<div class="wrap section compact"><nav class="anchor-nav" aria-label="Dans cette page"><a href="#tableau">Tarifs</a><a href="#pratique">Informations pratiques</a><a href="#credits">Crédits photos</a><a href="#projet">Le projet</a></nav><aside class="notice"><strong>Des repères, pas des prix garantis.</strong><p>Les montants sont en FCFA / XAF. Un circuit, une entrée et une nuit d’hôtel ont des unités différentes. Les prix historiques sont signalés ; les autres montants doivent être confirmés auprès du prestataire.</p></aside><section id="tableau"><h2>Tarifs et conditions</h2><p>Le même relevé alimente les cartes, les détails et ce tableau. Sur petit écran, faites défiler le tableau horizontalement.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau des tarifs, défilement horizontal"><table><caption>Consultation documentaire : 1 décembre 2026 · pas de mise à jour automatique</caption><thead><tr><th scope="col">Lieu</th><th scope="col">Prix et unité</th><th scope="col">Ce que le prix couvre</th><th scope="col">Source et date</th></tr></thead><tbody>{rows}</tbody></table></div></section><section id="pratique" class="section"><p class="eyebrow">Avant la visite</p><h2>Des questions simples à poser.</h2><div class="practical-grid"><article><span class="step">01</span><h3>Confirmer l’accès</h3><p>Ouverture, point de rendez-vous, autorisations, accessibilité et état des accès : contactez le lieu avant de vous déplacer.</p></article><article><span class="step">02</span><h3>Préciser la prestation</h3><p>Demandez si le montant couvre l’entrée, le guide, le transport et les éventuels suppléments. Une activité technique nécessite un encadrement adapté.</p></article><article><span class="step">03</span><h3>Vérifier la situation</h3><p>Les conditions de déplacement évoluent selon les zones. Les fiches concernées signalent les recommandations consultées ; vérifiez leur actualité et les consignes locales.</p>{ext('https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite','Conseils aux voyageurs')}</article></div></section><section id="credits"><p class="eyebrow">Les images du voyage</p><h2>Des lieux réels. Des auteurs crédités.</h2><p>Photographies camerounaises téléchargées depuis Wikimedia Commons, conservées localement et optimisées. Pas d’image générée. Les licences restent celles de leurs auteurs, sans partenariat avec ce guide.</p><p><a class="text-link" href="galerie.html">Explorer la galerie photographique →</a></p><p class="small">La licence de chaque photographie est indiquée séparément. Elle ne constitue pas une autorisation générale sur les bâtiments ou œuvres représentés. Ce guide reste non commercial ; pour un usage lucratif de ces vues, vérifier aussi les droits sur ces œuvres (article 32 de la <a href="https://www.wipo.int/wipolex/fr/legislation/details/836" target="_blank" rel="noopener noreferrer">loi camerounaise 2000/011</a>).</p><ul class="credit-list">{credits}</ul><p class="small">Polices : Manrope et Bebas Neue, SIL Open Font License ; icônes Phosphor, licence MIT. Licences incluses dans assets/fonts/ et assets/icons/. Les trois maquettes fournies servent de références de composition ; elles ne sont pas redistribuées comme des photographies du Cameroun.</p></section><section id="credits-video" class="section"><p class="eyebrow">Le paysage en mouvement</p><h2>Une archive d’Ekom-Nkam.</h2><p>Vidéo et image de couverture : GuillaumeG · 18 septembre 2013 · {ext(MEDIA['sourceUrl'],'Fichier original sur Wikimedia Commons')} · {ext(MEDIA['licenseUrl'],MEDIA['license'])}</p><p>{esc(MEDIA['modifications'])}</p><p>Cette archive illustre le paysage, pas les conditions d’accès actuelles. Boucle de 8,3 secondes, plus courte que les 10 à 20 secondes envisagées afin de conserver le plan original. Sur mobile, en économie de données ou avec réduction des animations, le fichier vidéo n’est pas téléchargé sans activation volontaire.</p><h3>Vidéos de présentation YouTube</h3><p>Le lecteur officiel est chargé uniquement à votre demande. Avant votre clic, l’aperçu est une photo locale du lieu, pas une image extraite de la vidéo. YouTube applique ses propres conditions et règles de confidentialité après activation ; les vidéos restent la propriété de leurs auteurs.</p></section><section id="projet" class="section about-project"><div><p class="eyebrow">À propos du guide</p><h2>Le Cameroun,<br>à portée de découverte.</h2></div><div><p>Un projet conçu et réalisé par <strong>Frederic Rayan Minlang Ngba</strong>, avec assistance IA, pour explorer le Cameroun et apprendre à construire un site web accessible, documenté et utile.</p><p>Ce guide indépendant ne vend aucun voyage. Il n’enregistre aucune réservation, n’utilise aucun compte visiteur et n’installe aucun outil de suivi. Les sites externes ont leurs propres conditions. Les horaires non vérifiés et les prix inconnus sont indiqués comme tels.</p><a class="text-link" href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Découvrir mon profil LinkedIn {icon('arrow-up-right')}</a></div></section></div>"""
     )
 
 
 def detail():
     return """<div id="detail-root" class="detail-root" aria-live="polite"><div class="page-heading wrap"><p class="eyebrow">Une destination à découvrir</p><h1>Choisissons un lieu.</h1><p id="detail-status">Chargement des informations…</p><a class="button primary" href="destinations.html">Explorer les destinations</a></div></div><noscript><p class="wrap notice">La fiche réutilisable nécessite JavaScript. Retrouvez toutes les images et les informations dans les destinations et le tableau des tarifs.</p></noscript><dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title"><div class="gallery-controls"><h2 id="gallery-title">Photographie du lieu</h2><button class="button secondary" data-close-gallery>Fermer</button></div><img id="gallery-image" alt=""><p id="gallery-caption"></p><div class="gallery-controls"><button class="button secondary" data-gallery-prev>Image précédente</button><button class="button secondary" data-gallery-next>Image suivante</button></div></dialog>"""
+
+
+def photo_library():
+    """Les images et leurs crédits sont consultables même sans JavaScript.
+    JS ne fait qu'ajouter filtres, pagination et agrandissement dans une boîte de dialogue.
+    """
+    regions = sorted({p["region"] for p in PHOTOS})
+    cards = []
+    for p in PHOTOS:
+        label = p.get("dateLabel", "Prise de vue non datée")
+        caption = p.get("caption", p["alt"])
+        search = " ".join(
+            str(p.get(key, ""))
+            for key in [
+                "lieu",
+                "caption",
+                "locality",
+                "region",
+                "author",
+                "capturedYear",
+            ]
+        )
+        related = (
+            f'<a class="text-link" href="{link(p["placeId"])}">Découvrir ce lieu {icon("arrow-up-right")}</a>'
+            if p.get("placeId")
+            else '<p class="small">Repérage photographique · fiche pratique non disponible</p>'
+        )
+        cards.append(
+            f"""<figure class="photo-card" data-photo-card="{p['id']}" data-search="{esc(search)}" data-region="{esc(p['region'])}" data-lieu="{esc(p['lieu'])}" data-caption="{esc(caption)}" data-date-label="{esc(label)}" data-context-note="{esc(p.get('contextNote',''))}"><a class="gallery-photo" href="{p['fichier']}" aria-label="Agrandir : {esc(caption)}">{image(p['id'],sizes='(max-width: 700px) 95vw, (max-width: 1000px) 45vw, 30vw')}<span class="archive-label">{esc(label)}</span><span class="photo-expand" aria-hidden="true">↗</span></a><figcaption><p class="eyebrow">{esc(p['region'])}</p><h2>{esc(p['lieu'])}</h2><p>{esc(caption)}</p><p class="small">{esc(p['locality'])}</p>{'<p class="notice small">'+esc(p['contextNote'])+'</p>' if p.get('contextNote') else ''}<p class="photo-attribution">Photo : <span data-author>{esc(p['author'])}</span> · <a data-license href="{esc(p['licenseUrl'])}" target="_blank" rel="noopener noreferrer">{esc(p['license'])}</a></p><p class="photo-sources"><a data-source href="{esc(p['sourceUrl'])}" target="_blank" rel="noopener noreferrer">Page source<span class="sr-only"> (nouvel onglet)</span></a><a href="tarifs.html#photo-{p['id']}">Crédits et modifications</a></p>{related}</figcaption></figure>"""
+        )
+    return (
+        heading(
+            "Galerie photographique",
+            "Le Cameroun,<br>en regards.",
+            "Littoral, reliefs et forêts : des lieux réels, leurs photographes et l’histoire de chaque image.",
+        )
+        + f"""<section class="wrap photo-library" data-photo-library><div class="gallery-intro"><p>{len(PHOTOS)} photographies documentées. Les dates indiquent la prise de vue lorsqu’elle est connue, jamais une garantie sur l’état actuel des lieux.</p><a class="text-link" href="tarifs.html#credits">Comprendre les crédits et les droits {icon('arrow-up-right')}</a></div><form id="gallery-filters" action="galerie.html" method="get"><fieldset disabled><legend class="sr-only">Trouver une photographie</legend><div><label for="photo-search">Lieu, ville, auteur ou année</label><input id="photo-search" name="q" type="search" placeholder="Kribi, Tison, 1973…" maxlength="120"></div><div><label for="photo-region">Région</label><select id="photo-region" name="region"><option value="">Toutes les régions</option>{''.join('<option>'+esc(region)+'</option>' for region in regions)}</select></div><button class="button primary" type="submit">Rechercher</button><button class="button secondary" type="reset">Réinitialiser</button></fieldset></form><noscript><p class="notice">Toutes les photographies sont affichées. Cliquez sur une image pour l’ouvrir ; les filtres et la visionneuse nécessitent JavaScript.</p></noscript><p id="photo-status" role="status" aria-live="polite">{len(PHOTOS)} photographies</p><div class="photo-library-grid">{''.join(cards)}</div><div id="photo-empty" class="empty-state" hidden><h2>Aucune photographie pour ces critères.</h2><p>Essayez un autre lieu ou retirez le filtre de région.</p><button class="button primary" type="button" data-photo-reset>Voir toutes les photos</button></div><div class="gallery-more"><button id="photo-more" type="button" class="button secondary" hidden>Afficher plus de photos</button></div><aside class="notice"><strong>Des images pour découvrir, pas une promesse de visite.</strong><p>Une photo ne confirme ni l’ouverture, ni l’accès, ni la sécurité d’un lieu. Les vues de Waza (1992) et du lac Baleng (1973) sont des archives. Consultez les informations pratiques et les conseils aux voyageurs avant de partir.</p></aside></section>"""
+        + detail()[detail().index("<dialog") :]
+    )
 
 
 if __name__ == "__main__":
@@ -276,6 +333,12 @@ if __name__ == "__main__":
         planner(DATA),
     )
     dialog = detail()[detail().index("<dialog") :]
+    shell(
+        "galerie.html",
+        "Galerie photos du Cameroun",
+        "Des photographies réelles et documentées du Cameroun, avec lieux, dates, auteurs, licences et sources. Explorez la galerie par région.",
+        photo_library(),
+    )
     for place in DATA["places"]:
         shell(
             link(place["id"]),
@@ -290,6 +353,7 @@ if __name__ == "__main__":
         "sejour.html",
         "preparer.html",
         "tarifs.html",
+        "galerie.html",
     ] + [link(p["id"]) for p in DATA["places"]]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
@@ -300,4 +364,4 @@ if __name__ == "__main__":
     (ROOT / "robots.txt").write_text(
         "User-agent: *\nAllow: /\nSitemap: " + SITE + "sitemap.xml\n", "utf8"
     )
-    print(f"6 pages principales + {len(L)} fiches indexables · {len(P)} photographies.")
+    print(f"7 pages principales + {len(L)} fiches indexables · {len(P)} photographies.")

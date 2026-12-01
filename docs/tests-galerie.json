@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01T19:39:49.850Z",
+  "base": "http://127.0.0.1:4189/",
+  "browser": "158.0.4370.45",
+  "passed": [
+    "Galerie desktop : filtres combinés, URL, zéro résultat et réinitialisation",
+    "Visionneuse desktop : archive, licence, flèches, Échap et focus",
+    "Fiche enrichie desktop et navigation vers la galerie",
+    "Galerie mobile : filtres combinés, URL, zéro résultat et réinitialisation",
+    "Visionneuse mobile : archive, licence, flèches, Échap et focus",
+    "Fiche enrichie mobile et navigation vers la galerie",
+    "Galerie tablette : filtres combinés, URL, zéro résultat et réinitialisation",
+    "Visionneuse tablette : archive, licence, flèches, Échap et focus",
+    "Fiche enrichie tablette et navigation vers la galerie",
+    "Toutes les images : chargement local et accès aux 48 crédits",
+    "Galerie sans JavaScript et critère partagé inconnu",
+    "Mouvement réduit : galerie utilisable sans animation",
+    "YouTube mefou : aucun appel avant clic, lecteur officiel, lecture réelle et plein écran",
+    "YouTube batanga : aucun appel avant clic, lecteur officiel, lecture réelle et plein écran"
+  ],
+  "accessibility": [
+    {
+      "label": "galerie desktop",
+      "violations": []
+    },
+    {
+      "label": "visionneuse desktop",
+      "violations": []
+    },
+    {
+      "label": "galerie mobile",
+      "violations": []
+    },
+    {
+      "label": "visionneuse mobile",
+      "violations": []
+    },
+    {
+      "label": "galerie tablette",
+      "violations": []
+    },
+    {
+      "label": "visionneuse tablette",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "missingResources": [],
+  "provider": [
+    {
+      "place": "mefou",
+      "playback": true,
+      "state": "Lecture YouTube en cours. Les commandes et le plein écran restent disponibles."
+    },
+    {
+      "place": "batanga",
+      "playback": true,
+      "state": "Lecture YouTube en cours. Les commandes et le plein écran restent disponibles."
+    }
+  ]
+}

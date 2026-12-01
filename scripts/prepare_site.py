@@ -20,11 +20,13 @@ for name in [
     "tarifs.html",
     "lieu.html",
     "preparer.html",
+    "galerie.html",
     "sitemap.xml",
     "robots.txt",
     "style.css",
     "script.js",
     "media.js",
+    "gallery.js",
     "planner.js",
     "budget.js",
 ]:

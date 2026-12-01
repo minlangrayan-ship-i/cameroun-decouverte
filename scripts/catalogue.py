@@ -348,6 +348,27 @@ def validate(data, photos, root=ROOT, today=None):
                 )
         https(photo.get("sourceUrl"), photo.get("id"), "photos.sourceUrl")
         https(photo.get("licenseUrl"), photo.get("id"), "photos.licenseUrl")
+        if photo.get("placeId") and photo["placeId"] not in ids:
+            report(
+                photo.get("id"),
+                "photos.placeId",
+                "photo_place",
+                "Fiche associée inexistante.",
+            )
+        if photo.get("collection"):
+            for field in ("caption", "locality", "region", "dateLabel", "packId"):
+                if not photo.get(field):
+                    report(
+                        photo.get("id"),
+                        "photos." + field,
+                        "photo_required",
+                        "Documentation de la galerie incomplète.",
+                    )
+            check_date(
+                photo.get("rightsVerifiedAt"),
+                photo.get("id"),
+                "photos.rightsVerifiedAt",
+            )
     return issues
 
 

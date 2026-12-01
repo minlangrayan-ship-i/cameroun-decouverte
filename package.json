@@ -10,6 +10,7 @@
     "test": "python -m unittest discover -s tests",
     "test:browser": "node tests/browser.mjs",
     "test:ajouts": "node tests/enrichments.mjs",
+    "test:galerie": "node tests/gallery.mjs",
     "test:budget": "node tests/budget.mjs"
   },
   "devDependencies": {

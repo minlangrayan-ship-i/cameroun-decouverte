@@ -1,6 +1,8 @@
 {
-  "date": "2026-12-01T18:41:19.574Z",
+  "date": "2026-12-01T19:42:34.688Z",
   "base": "http://127.0.0.1:4189/",
+  "passed": true,
+  "failure": null,
   "results": [
     "Préparateur desktop, filtres, budget et accessibilité",
     "Vidéos desktop : aperçu local, aucun lecteur avant le clic",
@@ -35,5 +37,6 @@
       "place": "foumban",
       "state": "Lecteur prêt. Lancez la lecture avec les commandes YouTube ; le plein écran est disponible."
     }
-  ]
+  ],
+  "providerConsole": []
 }

@@ -70,7 +70,9 @@
       "image": "lobe",
       "gallery": [
         "lobe",
-        "lobe-detail"
+        "lobe-detail",
+        "kribi-lobe-vue-2",
+        "kribi-lobe-vue-3"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Chutes de la Lobé Kribi Cameroun",
@@ -133,12 +135,24 @@
       "group": "destination",
       "image": "batanga",
       "gallery": [
-        "batanga"
+        "batanga",
+        "kribi-batanga-vue-2",
+        "kribi-batanga-vue-3"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Grand Batanga Cameroun",
       "coordinates": null,
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "7_6JvlA1NsE",
+          "title": "🇨🇲 Plages MAGNIFIQUES de GRAND BATANGA | KRIBI au Cameroun #afrique #shorts #kribi #cameroun",
+          "author": "Hope Fully",
+          "place": "batanga",
+          "publishedAt": "2024-03-08",
+          "description": "Une courte vue des plages de Grand Batanga, près de Kribi. Ce paysage filmé ne garantit pas les conditions de baignade ni les prestations disponibles aujourd’hui.",
+          "checkedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "mefou",
@@ -192,7 +206,17 @@
       "checkedAt": "2026-12-01",
       "mapQuery": "Parc de la Méfou Cameroun",
       "coordinates": null,
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "pJ1PqTmIKUQ",
+          "title": "Présentation du Parc national de la Méfou",
+          "author": "TourCMR",
+          "place": "mefou",
+          "publishedAt": "2021-08-10",
+          "description": "Une présentation filmée du sanctuaire de la Méfou et des primates qu’il accueille. Archive : les informations pratiques actuelles restent à confirmer auprès d’Ape Action Africa.",
+          "checkedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "zoo",
@@ -360,7 +384,9 @@
       "group": "destination",
       "image": "metche",
       "gallery": [
-        "metche"
+        "metche",
+        "metche-vue-2",
+        "metche-vue-3"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Chutes de la Métché Cameroun",
@@ -420,7 +446,8 @@
       "group": "destination",
       "image": "lobeke",
       "gallery": [
-        "lobeke"
+        "lobeke",
+        "lobeke-buffle"
       ],
       "checkedAt": "2026-12-01",
       "notice": "L’axe Bertoua–Yokadouma traverse des zones déconseillées dans les conseils français consultés. Cette fiche est documentaire ; faire confirmer les conditions d’accès actuelles.",
@@ -528,7 +555,9 @@
       "group": "destination",
       "image": "nkolandom",
       "gallery": [
-        "nkolandom"
+        "nkolandom",
+        "nkolandom-vue-2",
+        "nkolandom-vue-3"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Centre touristique de Nkolandom Cameroun",
@@ -741,7 +770,9 @@
       "group": "destination",
       "image": "baleng",
       "gallery": [
-        "baleng"
+        "baleng",
+        "bafoussam-lac-baleng",
+        "baleng-vue-3"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Lac Baleng Cameroun",
@@ -862,7 +893,10 @@
       "group": "destination",
       "image": "ekom",
       "gallery": [
-        "ekom"
+        "ekom",
+        "ekom-nkam-chutes",
+        "ekom-nkam-drone",
+        "ekom-vue-2"
       ],
       "checkedAt": "2026-12-01",
       "notice": "Les conseils français consultés recommandent une visite en groupe et un départ avant la nuit. Vérifier la situation et l’organisation avant de partir.",
@@ -931,7 +965,8 @@
       "group": "destination",
       "image": "mont-cameroun",
       "gallery": [
-        "mont-cameroun"
+        "mont-cameroun",
+        "mont-cameroun-randonnee"
       ],
       "checkedAt": "2026-12-01",
       "notice": "Le déplacement au mont Cameroun est déconseillé dans les conseils français consultés. Cette fiche ne recommande pas une ascension dans les conditions actuelles.",
@@ -1041,7 +1076,8 @@
       "group": "destination",
       "image": "limbe",
       "gallery": [
-        "limbe"
+        "limbe",
+        "limbe-jardin-botanique"
       ],
       "checkedAt": "2026-12-01",
       "notice": "Le Sud-Ouest est déconseillé sauf raison impérative dans les conseils français consultés. Vérifier les conditions applicables avant d’envisager une visite.",
@@ -1094,7 +1130,8 @@
       "group": "sejour",
       "image": "anastasie",
       "gallery": [
-        "anastasie"
+        "anastasie",
+        "yaounde-bois-sainte-anastasie"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Bois Sainte Anastasie Yaoundé Cameroun",

@@ -1,6 +1,7 @@
 /* JavaScript natif, sans dépendance. Les pages et cartes restent de vrais liens HTML. */
 import { presentationVideos, setupBackground } from './media.js';
 import { setupPlanner } from './planner.js';
+import { createPhotoViewer, setupPhotoLibrary } from './gallery.js';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -255,53 +256,22 @@ function relatedCard(place, categories, photos) {
 }
 
 function setupGallery(place, photos, container) {
-  const dialog = $("#gallery-dialog");
-  const image = $("#gallery-image"),
-    caption = $("#gallery-caption");
-  let index = 0;
-  let trigger;
-  function showPhoto(nextIndex) {
-    index = (nextIndex + place.gallery.length) % place.gallery.length;
-    const photo = photos.get(place.gallery[index]);
-    image.src = photo.fichier;
-    image.alt = photo.alt;
-    caption.textContent = `${index + 1} / ${place.gallery.length} · ${photo.lieu} · ${photo.author} · ${photo.license}`;
-  }
+  const viewer = createPhotoViewer();
+  const collection = place.gallery.map(id => photos.get(id));
   const gallery = element("div", "", "detail-gallery");
   place.gallery.forEach((id, i) => {
+    const photo = photos.get(id);
     const button = element("button", "", "gallery-thumb");
     button.type = "button";
+    button.setAttribute('aria-label', `Agrandir la photo ${i + 1}`);
     button.append(
-      createPhoto(photos.get(id)),
-      element("span", `Agrandir la photo ${i + 1}`),
+      createPhoto(photo),
+      element("span", `${photo.caption || photo.lieu} · ${photo.dateLabel || 'Prise de vue non datée'}`),
     );
-    button.addEventListener("click", () => {
-      trigger = button;
-      showPhoto(i);
-      dialog.showModal();
-    });
+    button.addEventListener("click", () => viewer?.(collection, i, button));
     gallery.append(button);
   });
   container.append(gallery);
-  caption.setAttribute("aria-live", "polite");
-  $("[data-close-gallery]").addEventListener("click", () => dialog.close());
-  $("[data-gallery-prev]").hidden = $("[data-gallery-next]").hidden =
-    place.gallery.length < 2;
-  $("[data-gallery-prev]").addEventListener("click", () =>
-    showPhoto(index - 1),
-  );
-  $("[data-gallery-next]").addEventListener("click", () =>
-    showPhoto(index + 1),
-  );
-  dialog.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
-      event.preventDefault();
-      showPhoto(index + (event.key === "ArrowRight" ? 1 : -1));
-    }
-  });
-  dialog.addEventListener("close", () =>
-    trigger?.focus({ preventScroll: true }),
-  );
 }
 
 function renderDetail(data, photoData) {
@@ -538,3 +508,4 @@ async function initData() {
 initData();
 setupPlanner();
 setupBackground();
+setupPhotoLibrary();
