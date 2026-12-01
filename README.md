@@ -1,6 +1,6 @@
 # Cameroun Découverte
 
-Un guide visuel indépendant du Cameroun, créé par **Frédéric Rayan Minlang Ngba**, avec assistance IA. Site vitrine public, sans compte, sans réservation et sans outil de suivi.
+Un guide visuel indépendant du Cameroun, créé par **Frederic Rayan Minlang Ngba**, avec assistance IA. Site vitrine public, sans compte, sans réservation et sans outil de suivi.
 
 - Site : https://minlangrayan-ship-i.github.io/cameroun-decouverte/
 - Portfolio : https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/
