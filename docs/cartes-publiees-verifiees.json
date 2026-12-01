@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-01T16:06:43.247Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "maps": [
+    {
+      "id": "lobe",
+      "query": "Chutes de la Lobé Kribi Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Chutes+de+la+Lob%C3%A9+Kribi+Cameroun"
+    },
+    {
+      "id": "batanga",
+      "query": "Grand Batanga Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Grand+Batanga+Cameroun"
+    },
+    {
+      "id": "mefou",
+      "query": "Parc de la Méfou Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Parc+de+la+M%C3%A9fou+Cameroun"
+    },
+    {
+      "id": "zoo",
+      "query": "Zoo de Mvog-Betsi Yaoundé Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Zoo+de+Mvog-Betsi+Yaound%C3%A9+Cameroun"
+    },
+    {
+      "id": "mont",
+      "query": "Mont Ngaoundéré Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Mont+Ngaound%C3%A9r%C3%A9+Cameroun"
+    },
+    {
+      "id": "metche",
+      "query": "Chutes de la Métché Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Chutes+de+la+M%C3%A9tch%C3%A9+Cameroun"
+    },
+    {
+      "id": "lobeke",
+      "query": "Parc national de Lobéké Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Parc+national+de+Lob%C3%A9k%C3%A9+Cameroun"
+    },
+    {
+      "id": "bertoua",
+      "query": "Cathédrale Sainte-Famille Bertoua Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Cath%C3%A9drale+Sainte-Famille+Bertoua+Cameroun"
+    },
+    {
+      "id": "nkolandom",
+      "query": "Centre touristique de Nkolandom Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Centre+touristique+de+Nkolandom+Cameroun"
+    },
+    {
+      "id": "hotel",
+      "query": "Akwa Palace Douala Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Akwa+Palace+Douala+Cameroun"
+    },
+    {
+      "id": "restaurant",
+      "query": "Restaurants Kribi Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Restaurants+Kribi+Cameroun"
+    },
+    {
+      "id": "mall",
+      "query": "Douala Grand Mall Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Douala+Grand+Mall+Cameroun"
+    },
+    {
+      "id": "baleng",
+      "query": "Lac Baleng Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Lac+Baleng+Cameroun"
+    },
+    {
+      "id": "foumban",
+      "query": "Palais royal de Foumban Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Palais+royal+de+Foumban+Cameroun"
+    },
+    {
+      "id": "ekom",
+      "query": "Chutes Ekom-Nkam Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Chutes+Ekom-Nkam+Cameroun"
+    },
+    {
+      "id": "mont-cameroun",
+      "query": "Mont Cameroun Buéa Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Mont+Cameroun+Bu%C3%A9a+Cameroun"
+    },
+    {
+      "id": "phare",
+      "query": "Phare de Kribi Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Phare+de+Kribi+Cameroun"
+    },
+    {
+      "id": "limbe",
+      "query": "Limbe Botanic Garden Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Limbe+Botanic+Garden+Cameroun"
+    },
+    {
+      "id": "anastasie",
+      "query": "Bois Sainte Anastasie Yaoundé Cameroun",
+      "href": "https://www.google.com/maps/search/?api=1&query=Bois+Sainte+Anastasie+Yaound%C3%A9+Cameroun"
+    }
+  ],
+  "note": "URL et fiche correspondantes vérifiées ; le point précis d’entrée n’est pas garanti par une recherche par nom."
+}

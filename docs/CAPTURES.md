@@ -17,3 +17,5 @@ Intégration au portfolio : [ordinateur clair](captures/portfolio-1440-light.png
 Les maquettes originales de tiers restent des références de travail locales, sans redistribution dans les pages publiques.
 
 Captures du site réellement publié : [ordinateur](captures/site-publie-desktop.png), [téléphone](captures/site-publie-mobile.png).
+
+Portfolio réellement publié : [ordinateur clair](captures/portfolio-publie-1440-light.png), [ordinateur sombre](captures/portfolio-publie-1440-dark.png), [téléphone clair](captures/portfolio-publie-390-light.png), [téléphone sombre](captures/portfolio-publie-390-dark.png).

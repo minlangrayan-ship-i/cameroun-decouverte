@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01T16:06:01.392Z",
+  "base": "https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/",
+  "results": [
+    {
+      "width": 1440,
+      "status": 200,
+      "preview": true,
+      "details": true,
+      "githubLink": true,
+      "liveSiteOpened": true,
+      "light": true,
+      "dark": true
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "preview": true,
+      "details": true,
+      "githubLink": true,
+      "liveSiteOpened": true,
+      "light": true,
+      "dark": true
+    }
+  ],
+  "errors": []
+}
