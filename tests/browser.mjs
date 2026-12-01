@@ -241,10 +241,9 @@ try {
         const map = await page
           .getByRole("link", { name: /Repérer sur la carte/ })
           .getAttribute("href");
-        assert.equal(new URL(map).hostname, "www.openstreetmap.org");
-        assert.ok(
-          new URL(map).searchParams.get("query").includes(place.location),
-        );
+        assert.equal(new URL(map).hostname, "www.google.com");
+        assert.equal(new URL(map).searchParams.get("api"), "1");
+        assert.equal(new URL(map).searchParams.get("query"), place.mapQuery);
         await imagesReady();
       }
     },

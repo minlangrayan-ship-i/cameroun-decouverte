@@ -68,7 +68,11 @@ Rapports : [navigateur](tests-navigateur.json), [liens externes](liens-externes.
 
 ## Publication
 
-Le dépôt public `minlangrayan-ship-i/cameroun-decouverte` et la configuration GitHub Pages via Actions sont créés. La publication de la version refondue et le contrôle de l'URL publique sont la dernière étape de livraison ; le résultat est complété après exécution du déploiement.
+Le [dépôt public](https://github.com/minlangrayan-ship-i/cameroun-decouverte) conserve les sources et l'historique initial. [Cameroun Découverte](https://minlangrayan-ship-i.github.io/cameroun-decouverte/) est publié par GitHub Pages via Actions, en HTTPS, sans connexion.
+
+Le contrôle navigateur sur l'adresse publique a vérifié les cinq pages aux largeurs 1440 et 390 pixels : HTTP 200, images décodées, aucun débordement global, recherche combinée et ouverture de la fiche Lobé. Les chemins `.runtime/github_api.py`, `.env`, `node_modules/package.json` et `scripts/serve.mjs` renvoient 404 sur le site hébergé. Rapport : [publication vérifiée](publication-verifiee.json). Les sources destinées au public restent naturellement consultables dans le dépôt GitHub.
+
+Le projet a été ajouté au [portfolio existant](https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/#projets) : carte avec aperçu réel, fonctionnalités, technologies, contribution, bouton vers le site et lien du dépôt. Trois fichiers du portfolio ont changé : `data/portfolio.ts`, `components/project-gallery.tsx`, `public/assets/images/cameroun-decouverte-apercu.webp`. Le build et les essais locaux du portfolio sont validés ; le contrôle public après son déploiement est consigné séparément.
 
 ## Limites restantes
 

@@ -438,11 +438,12 @@ function renderDetail(data, photoData) {
     element("h3", "Où se trouve le lieu ?"),
     element("p", place.location),
   );
-  const mapQuery = `${place.name} ${place.location} Cameroun`;
+  // Le nom cartographique concis évite de confondre une étape d'accès et le lieu.
+  const mapQuery = place.mapQuery;
   aside.append(
     externalLink(
       "Repérer sur la carte",
-      `https://www.openstreetmap.org/search?${new URLSearchParams({ query: mapQuery })}`,
+      `https://www.google.com/maps/search/?${new URLSearchParams({ api: '1', query: mapQuery })}`,
       "button primary",
     ),
     element(

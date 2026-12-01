@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-01T16:03:14.431Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "results": [
+    {
+      "route": "index.html",
+      "width": 1440,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "destinations.html",
+      "width": 1440,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "sejour.html",
+      "width": 1440,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "tarifs.html",
+      "width": 1440,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "lieu.html?id=lobe",
+      "width": 1440,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "index.html",
+      "width": 390,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "destinations.html",
+      "width": 390,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "sejour.html",
+      "width": 390,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "tarifs.html",
+      "width": 390,
+      "status": 200,
+      "images": true
+    },
+    {
+      "route": "lieu.html?id=lobe",
+      "width": 390,
+      "status": 200,
+      "images": true
+    }
+  ],
+  "searchAndDetail": true,
+  "errors": [],
+  "privateStatuses": {
+    ".runtime/github_api.py": 404,
+    ".env": 404,
+    "node_modules/package.json": 404,
+    "scripts/serve.mjs": 404
+  },
+  "placeCount": 19
+}

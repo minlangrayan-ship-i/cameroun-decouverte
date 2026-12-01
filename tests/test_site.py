@@ -77,6 +77,7 @@ class SiteTests(unittest.TestCase):
             for key in ["fichier", "responsiveFile"]:
                 self.assertTrue((ROOT / photo[key]).is_file(), photo[key])
         for place in DATA["places"]:
+            self.assertIn("Cameroun", place["mapQuery"])
             self.assertIn(place["image"], photos)
             self.assertTrue(all(i in photos for i in place["gallery"]))
             self.assertTrue(place["sources"])

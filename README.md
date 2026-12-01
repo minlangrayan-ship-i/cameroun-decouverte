@@ -83,6 +83,8 @@ Ajouter dans `data/photos.json` : `id`, `fichier`, `responsiveFile`, `width`, `h
 
 Les photographies restent régies par leurs licences respectives, y compris les obligations d'attribution et de partage à l'identique lorsqu'elles s'appliquent. Les polices et icônes possèdent leurs licences dans leur dossier. Les maquettes de référence ne sont pas des photographies camerounaises et ne sont pas distribuées avec le site public. Le code est publié sous le nom de son créateur ; aucune licence supplémentaire n'est accordée implicitement aux documents ou maquettes de tiers.
 
+Le champ `mapQuery` conserve un nom cartographique concis pour chaque lieu. Les liens externes emploient la [syntaxe officielle Google Maps URLs](https://developers.google.com/maps/documentation/urls/get-started), sans clé API et sans carte intégrée qui chargerait automatiquement un service tiers. Le lieu visé est recherché par son nom ; le point d'entrée précis reste à confirmer. Pour Lobéké, la requête cible le parc et ne place pas celui-ci à Bertoua.
+
 ## Vérification dans un navigateur
 
 Pour installer les **outils de développement seulement** :

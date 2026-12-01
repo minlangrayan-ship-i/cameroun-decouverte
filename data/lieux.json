@@ -66,7 +66,8 @@
         "lobe",
         "lobe-detail"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Chutes de la Lobé Kribi Cameroun"
     },
     {
       "id": "batanga",
@@ -110,7 +111,8 @@
       "gallery": [
         "batanga"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Grand Batanga Cameroun"
     },
     {
       "id": "mefou",
@@ -155,7 +157,8 @@
       "gallery": [
         "mefou"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Parc de la Méfou Cameroun"
     },
     {
       "id": "zoo",
@@ -199,7 +202,8 @@
       "gallery": [
         "zoo"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Zoo de Mvog-Betsi Yaoundé Cameroun"
     },
     {
       "id": "mont",
@@ -250,7 +254,8 @@
         "mont"
       ],
       "checkedAt": "2026-12-01",
-      "notice": "Dans les conseils français consultés, la Vina est déconseillée sauf raison impérative. Vérifier les recommandations applicables avant tout déplacement."
+      "notice": "Dans les conseils français consultés, la Vina est déconseillée sauf raison impérative. Vérifier les recommandations applicables avant tout déplacement.",
+      "mapQuery": "Mont Ngaoundéré Cameroun"
     },
     {
       "id": "metche",
@@ -294,7 +299,8 @@
       "gallery": [
         "metche"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Chutes de la Métché Cameroun"
     },
     {
       "id": "lobeke",
@@ -346,7 +352,8 @@
         "lobeke"
       ],
       "checkedAt": "2026-12-01",
-      "notice": "L’axe Bertoua–Yokadouma traverse des zones déconseillées dans les conseils français consultés. Cette fiche est documentaire ; faire confirmer les conditions d’accès actuelles."
+      "notice": "L’axe Bertoua–Yokadouma traverse des zones déconseillées dans les conseils français consultés. Cette fiche est documentaire ; faire confirmer les conditions d’accès actuelles.",
+      "mapQuery": "Parc national de Lobéké Cameroun"
     },
     {
       "id": "bertoua",
@@ -388,7 +395,8 @@
       "gallery": [
         "bertoua"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Cathédrale Sainte-Famille Bertoua Cameroun"
     },
     {
       "id": "nkolandom",
@@ -433,7 +441,8 @@
       "gallery": [
         "nkolandom"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Centre touristique de Nkolandom Cameroun"
     },
     {
       "id": "hotel",
@@ -475,7 +484,8 @@
       "gallery": [
         "hotel"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Akwa Palace Douala Cameroun"
     },
     {
       "id": "restaurant",
@@ -517,7 +527,8 @@
       "gallery": [
         "restaurant"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Restaurants Kribi Cameroun"
     },
     {
       "id": "mall",
@@ -561,7 +572,8 @@
       "gallery": [
         "mall"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Douala Grand Mall Cameroun"
     },
     {
       "id": "baleng",
@@ -610,7 +622,8 @@
       "gallery": [
         "baleng"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Lac Baleng Cameroun"
     },
     {
       "id": "foumban",
@@ -653,7 +666,8 @@
       "gallery": [
         "foumban"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Palais royal de Foumban Cameroun"
     },
     {
       "id": "ekom",
@@ -704,7 +718,8 @@
         "ekom"
       ],
       "checkedAt": "2026-12-01",
-      "notice": "Les conseils français consultés recommandent une visite en groupe et un départ avant la nuit. Vérifier la situation et l’organisation avant de partir."
+      "notice": "Les conseils français consultés recommandent une visite en groupe et un départ avant la nuit. Vérifier la situation et l’organisation avant de partir.",
+      "mapQuery": "Chutes Ekom-Nkam Cameroun"
     },
     {
       "id": "mont-cameroun",
@@ -754,7 +769,8 @@
         "mont-cameroun"
       ],
       "checkedAt": "2026-12-01",
-      "notice": "Le déplacement au mont Cameroun est déconseillé dans les conseils français consultés. Cette fiche ne recommande pas une ascension dans les conditions actuelles."
+      "notice": "Le déplacement au mont Cameroun est déconseillé dans les conseils français consultés. Cette fiche ne recommande pas une ascension dans les conditions actuelles.",
+      "mapQuery": "Mont Cameroun Buéa Cameroun"
     },
     {
       "id": "phare",
@@ -796,7 +812,8 @@
       "gallery": [
         "phare"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Phare de Kribi Cameroun"
     },
     {
       "id": "limbe",
@@ -846,7 +863,8 @@
         "limbe"
       ],
       "checkedAt": "2026-12-01",
-      "notice": "Le Sud-Ouest est déconseillé sauf raison impérative dans les conseils français consultés. Vérifier les conditions applicables avant d’envisager une visite."
+      "notice": "Le Sud-Ouest est déconseillé sauf raison impérative dans les conseils français consultés. Vérifier les conditions applicables avant d’envisager une visite.",
+      "mapQuery": "Limbe Botanic Garden Cameroun"
     },
     {
       "id": "anastasie",
@@ -889,7 +907,8 @@
       "gallery": [
         "anastasie"
       ],
-      "checkedAt": "2026-12-01"
+      "checkedAt": "2026-12-01",
+      "mapQuery": "Bois Sainte Anastasie Yaoundé Cameroun"
     }
   ]
 }
