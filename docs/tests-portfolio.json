@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "card": true,
+      "preview": true,
+      "links": true,
+      "details": true,
+      "light": true,
+      "dark": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "card": true,
+      "preview": true,
+      "links": true,
+      "details": true,
+      "light": true,
+      "dark": true
+    }
+  ],
+  "errors": []
+}

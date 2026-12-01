@@ -1,0 +1,39 @@
+name: Publication Cameroun Découverte
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', 'README.md', 'design-qa.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python scripts/build.py
+      - run: python -m unittest discover -s tests
+      - run: python scripts/prepare_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .runtime/site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - name: Publier le site statique
+        id: publication
+        uses: actions/deploy-pages@v4

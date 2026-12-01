@@ -1,0 +1,895 @@
+{
+  "updated": "2026-12-01",
+  "creator": "Frédéric Rayan Minlang Ngba",
+  "categories": {
+    "plage": "Plage",
+    "nature": "Nature",
+    "randonnee": "Randonnée",
+    "rochers": "Rochers & escalade",
+    "foret": "Forêt",
+    "faune": "Observation de la faune",
+    "zoo": "Zoo",
+    "parc": "Parc & jardin",
+    "restaurant": "Gastronomie",
+    "hotel": "Hôtel",
+    "shopping": "Shopping",
+    "patrimoine": "Patrimoine",
+    "cascade": "Cascade"
+  },
+  "places": [
+    {
+      "id": "lobe",
+      "name": "Les chutes de la Lobé",
+      "city": "Kribi",
+      "region": "Sud",
+      "location": "Embouchure de la Lobé, au sud de Kribi, département de l’Océan",
+      "categories": [
+        "cascade",
+        "nature"
+      ],
+      "description": "L’eau douce rencontre l’Atlantique, dans un paysage de rochers et de végétation. Un lieu à regarder autant qu’à écouter, lié aux cultures des communautés riveraines. Le paysage figure sur la liste indicative de l’UNESCO : cela ne constitue pas une inscription au patrimoine mondial.",
+      "activities": [
+        "Observer les cascades depuis les points accessibles",
+        "Photographier le paysage",
+        "Se renseigner sur un accompagnement local"
+      ],
+      "practical": [
+        "Respecter les espaces et les pratiques des riverains.",
+        "Une prestation touristique ne vaut pas droit d’entrée officiel. Demander les inclusions avant paiement."
+      ],
+      "sources": [
+        {
+          "label": "UNESCO — liste indicative, et non inscription au patrimoine mondial",
+          "url": "https://whc.unesco.org/fr/listesindicatives/6330",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        },
+        {
+          "label": "Kribi Paradise — prestations",
+          "url": "https://www.kribiparadise.com/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "published",
+        "amount": 2500,
+        "currency": "XAF",
+        "unit": "personne",
+        "label": "2 500 FCFA / personne",
+        "conditions": "Prestation affichée par Kribi Paradise ; durée, transport et inclusions à confirmer. Ce n’est pas un droit d’entrée officiel.",
+        "sourceUrl": "https://www.kribiparadise.com/"
+      },
+      "group": "destination",
+      "image": "lobe",
+      "gallery": [
+        "lobe",
+        "lobe-detail"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "batanga",
+      "name": "Les plages de Grand Batanga",
+      "city": "Kribi",
+      "region": "Sud",
+      "location": "Grand Batanga, sur le littoral au sud de Kribi",
+      "categories": [
+        "plage",
+        "nature"
+      ],
+      "description": "Une autre manière de découvrir le littoral kribien : marcher au bord de l’océan, prendre le temps et observer la côte. La photographie montre bien Grand Batanga, et non une plage générique.",
+      "activities": [
+        "Promenade sur le rivage",
+        "Découverte du paysage côtier",
+        "Pause photographique"
+      ],
+      "practical": [
+        "Se renseigner sur l’état de la mer ; aucune baignade surveillée n’est garantie.",
+        "Services, restauration et transport se confirment séparément."
+      ],
+      "sources": [
+        {
+          "label": "Kribi Paradise — prestations",
+          "url": "https://www.kribiparadise.com/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "published",
+        "amount": 6000,
+        "currency": "XAF",
+        "unit": "prestation à préciser",
+        "label": "6 000 FCFA / prestation à préciser",
+        "conditions": "Offre Grand Batanga du prestataire. L’unité exacte et les inclusions ne sont pas publiées clairement ; ce n’est pas le prix général d’accès à la plage.",
+        "sourceUrl": "https://www.kribiparadise.com/"
+      },
+      "group": "destination",
+      "image": "batanga",
+      "gallery": [
+        "batanga"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "mefou",
+      "name": "Le sanctuaire de la Méfou",
+      "city": "Yaoundé",
+      "region": "Centre",
+      "location": "Sanctuaire de la Méfou, hors de Yaoundé ; accès à confirmer avec Ape Action Africa",
+      "categories": [
+        "faune",
+        "foret",
+        "nature"
+      ],
+      "description": "Une découverte de la forêt et des primates recueillis par Ape Action Africa. La visite est d’abord l’occasion de comprendre le travail d’un sanctuaire, au rythme et selon les conditions de l’équipe.",
+      "activities": [
+        "Découverte du sanctuaire si les visites sont ouvertes",
+        "Observation des primates à distance",
+        "Sensibilisation à leur protection"
+      ],
+      "practical": [
+        "Contacter l’équipe avant de se déplacer.",
+        "Horaires, accessibilité et organisation de la visite non confirmés sur la page consultée."
+      ],
+      "sources": [
+        {
+          "label": "Ape Action Africa — visites du sanctuaire",
+          "url": "https://www.apeactionafrica.org/visit-our-sanctuary",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://www.apeactionafrica.org/visit-our-sanctuary"
+      },
+      "group": "destination",
+      "image": "mefou",
+      "gallery": [
+        "mefou"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "zoo",
+      "name": "Le zoo de Mvog-Betsi",
+      "city": "Yaoundé",
+      "region": "Centre",
+      "location": "Jardin zoo-botanique de Mvog-Betsi, Yaoundé",
+      "categories": [
+        "zoo",
+        "parc",
+        "faune"
+      ],
+      "description": "Une halte urbaine entre jardin botanique et découverte animale. L’offre de visite peut évoluer : vérifier les espaces accessibles et les conditions du moment.",
+      "activities": [
+        "Découverte du jardin",
+        "Visite pédagogique selon les espaces ouverts"
+      ],
+      "practical": [
+        "Confirmer le tarif en vigueur et les espaces ouverts.",
+        "Le supplément photographique cité est un repère de presse de 2025."
+      ],
+      "sources": [
+        {
+          "label": "Cameroon Tribune — reportage du 4 août 2025",
+          "url": "https://www.cameroon-tribune.cm/article.html/72025/fr.html/details_2",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "historical",
+        "amount": 500,
+        "currency": "XAF",
+        "unit": "adulte",
+        "label": "500 FCFA / adulte · repère 2025",
+        "conditions": "Reportage du 04/08/2025 : adulte 500, élèves 300, photos +500 FCFA. Montants historiques, à reconfirmer ; aucune garantie de tarif actuel.",
+        "sourceUrl": "https://www.cameroon-tribune.cm/article.html/72025/fr.html/details_2"
+      },
+      "group": "destination",
+      "image": "zoo",
+      "gallery": [
+        "zoo"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "mont",
+      "name": "Le mont Ngaoundéré",
+      "city": "Ngaoundéré",
+      "region": "Adamaoua",
+      "location": "Relief du mont Ngaoundéré, à proximité de la ville de Ngaoundéré",
+      "categories": [
+        "randonnee",
+        "rochers",
+        "nature"
+      ],
+      "description": "Le relief rocheux qui marque l’horizon de Ngaoundéré donne à voir une autre géographie du Cameroun. Cette fiche documente le paysage ; elle ne constitue pas une offre de randonnée organisée.",
+      "activities": [
+        "Découvrir les paysages de l’Adamaoua",
+        "Se renseigner sur les itinéraires encadrés"
+      ],
+      "practical": [
+        "Aucun prix de guide ni parcours balisé confirmé.",
+        "Randonnée et escalade technique sont deux activités différentes."
+      ],
+      "sources": [
+        {
+          "label": "Wikimedia Commons — identification du lieu photographié",
+          "url": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoundere.jpg",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        },
+        {
+          "label": "France Diplomatie — conseils aux voyageurs, sécurité",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoundere.jpg"
+      },
+      "group": "destination",
+      "image": "mont",
+      "gallery": [
+        "mont"
+      ],
+      "checkedAt": "2026-12-01",
+      "notice": "Dans les conseils français consultés, la Vina est déconseillée sauf raison impérative. Vérifier les recommandations applicables avant tout déplacement."
+    },
+    {
+      "id": "metche",
+      "name": "Les chutes de la Métché",
+      "city": "Bafoussam",
+      "region": "Ouest",
+      "location": "Site de la Métché, environs de Bafoussam, sur l’itinéraire du circuit ORTOC",
+      "categories": [
+        "cascade",
+        "nature",
+        "patrimoine"
+      ],
+      "description": "Une cascade à découvrir avec une attention particulière à son histoire. La Métché est aussi un lieu de mémoire et de pratiques traditionnelles ; la visite demande discrétion et respect.",
+      "activities": [
+        "Observation de la cascade",
+        "Découverte patrimoniale avec un accompagnateur"
+      ],
+      "practical": [
+        "Demander l’autorisation avant de photographier les pratiques locales.",
+        "Le tarif du circuit comprend plusieurs lieux ; le billet de cette cascade seule n’est pas confirmé."
+      ],
+      "sources": [
+        {
+          "label": "ORTOC — circuit Bafoussam et environs",
+          "url": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "published",
+        "amount": 15000,
+        "currency": "XAF",
+        "unit": "personne / circuit",
+        "label": "Circuit dès 15 000 FCFA / personne",
+        "conditions": "Circuit ORTOC Bafoussam et environs, minimum cinq personnes, droits de visite et guide inclus. Transport à confirmer. Ce montant n’est pas le billet des seules chutes.",
+        "sourceUrl": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/"
+      },
+      "group": "destination",
+      "image": "metche",
+      "gallery": [
+        "metche"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lobeke",
+      "name": "Le parc national de Lobéké",
+      "city": "Bertoua",
+      "region": "Est",
+      "location": "Sud-est du Cameroun, département de la Boumba-et-Ngoko ; Bertoua est une étape d’accès, pas le site du parc",
+      "categories": [
+        "foret",
+        "faune",
+        "parc",
+        "nature"
+      ],
+      "description": "Les clairières et la forêt de Lobéké font partie du Trinational de la Sangha, inscrit au patrimoine mondial. Observer la faune dépend des conditions de terrain : aucune rencontre animale ne peut être promise.",
+      "activities": [
+        "Observation encadrée de la faune si autorisée",
+        "Découverte des milieux forestiers"
+      ],
+      "practical": [
+        "Organiser le séjour avec les gestionnaires et un opérateur habilité.",
+        "Transport, encadrement et hébergement doivent figurer dans un devis détaillé."
+      ],
+      "sources": [
+        {
+          "label": "UNESCO — Trinational de la Sangha",
+          "url": "https://whc.unesco.org/fr/list/1380",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        },
+        {
+          "label": "France Diplomatie — conseils aux voyageurs, sécurité",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "quote",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Séjour sur devis",
+        "conditions": "Aucun prix unique d’entrée retenu. Demander un devis distinguant accès, guide, transport et séjour.",
+        "sourceUrl": "https://whc.unesco.org/fr/list/1380"
+      },
+      "group": "destination",
+      "image": "lobeke",
+      "gallery": [
+        "lobeke"
+      ],
+      "checkedAt": "2026-12-01",
+      "notice": "L’axe Bertoua–Yokadouma traverse des zones déconseillées dans les conseils français consultés. Cette fiche est documentaire ; faire confirmer les conditions d’accès actuelles."
+    },
+    {
+      "id": "bertoua",
+      "name": "La cathédrale Sainte-Famille",
+      "city": "Bertoua",
+      "region": "Est",
+      "location": "Cathédrale Sainte-Famille, Bertoua",
+      "categories": [
+        "patrimoine"
+      ],
+      "description": "Une halte architecturale dans la capitale régionale de l’Est. La visite se prépare comme celle d’un lieu de culte, en respectant les offices et les personnes présentes.",
+      "activities": [
+        "Découverte extérieure de l’architecture",
+        "Visite intérieure seulement si autorisée"
+      ],
+      "practical": [
+        "Demander les horaires de visite et l’autorisation pour les photographies.",
+        "Pas de droit d’entrée confirmé."
+      ],
+      "sources": [
+        {
+          "label": "Wikimedia Commons — identification du lieu photographié",
+          "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Bertoua.jpg",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Bertoua.jpg"
+      },
+      "group": "destination",
+      "image": "bertoua",
+      "gallery": [
+        "bertoua"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "nkolandom",
+      "name": "Les rochers et grottes de Nkolandom",
+      "city": "Ébolowa",
+      "region": "Sud",
+      "location": "Centre touristique de Nkolandom, village de Nkolandom, près d’Ébolowa",
+      "categories": [
+        "rochers",
+        "nature",
+        "patrimoine"
+      ],
+      "description": "Un paysage de grands rochers et de grottes, au sein du Centre touristique de Nkolandom. La visite des grottes est tarifée ; elle ne prouve pas l’existence d’une prestation d’escalade technique au même prix.",
+      "activities": [
+        "Visite des grottes",
+        "Découverte des rochers",
+        "Autres attractions à demander au centre"
+      ],
+      "practical": [
+        "Pour l’escalade, confirmer encadrement, équipement et prix distincts.",
+        "Le centre précise qu’il n’accepte aucun paiement en ligne."
+      ],
+      "sources": [
+        {
+          "label": "Centre touristique de Nkolandom — tarifs des attractions",
+          "url": "https://ctnkolandom.cm/tarifs-des-attractions",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "published",
+        "amount": 1500,
+        "currency": "XAF",
+        "unit": "personne / grottes",
+        "label": "Grottes : 1 500 FCFA / personne",
+        "conditions": "Visite des grottes : nationaux/touristes 1 500 FCFA, élèves/étudiants 1 000 FCFA. Escalade non incluse et non tarifée ici.",
+        "sourceUrl": "https://ctnkolandom.cm/tarifs-des-attractions"
+      },
+      "group": "destination",
+      "image": "nkolandom",
+      "gallery": [
+        "nkolandom"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "hotel",
+      "name": "L’hôtel Akwa Palace",
+      "city": "Douala",
+      "region": "Littoral",
+      "location": "920 boulevard de la Liberté, quartier Akwa, Douala",
+      "categories": [
+        "hotel"
+      ],
+      "description": "Une adresse du centre de Douala pour poser ses valises et rejoindre les quartiers commerçants. Le site de l’établissement présente chambres, restaurants et services ; la disponibilité dépend de vos dates.",
+      "activities": [
+        "Séjour à l’hôtel",
+        "Restauration et services selon réservation"
+      ],
+      "practical": [
+        "Demander le total : nuit, taxes, petit-déjeuner et prestations.",
+        "L’ancien montant de 75 000 FCFA du projet n’a pas été reconfirmé ; il n’est pas présenté comme une offre actuelle."
+      ],
+      "sources": [
+        {
+          "label": "Akwa Palace — site de l’hôtel",
+          "url": "https://hotel-akwa-palace.com/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://hotel-akwa-palace.com/"
+      },
+      "group": "sejour",
+      "image": "hotel",
+      "gallery": [
+        "hotel"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "restaurant",
+      "name": "Les tables et tourne-dos de Kribi",
+      "city": "Kribi",
+      "region": "Sud",
+      "location": "Adresses de restauration à Kribi ; les établissements précis sont à repérer sur place",
+      "categories": [
+        "restaurant"
+      ],
+      "description": "Prolonger une promenade par un repas : la photo documente des restaurants à Kribi. Il s’agit d’une idée de découverte gastronomique, sans sélection commerciale ni menu garanti.",
+      "activities": [
+        "Découvrir les tables locales",
+        "Demander les plats et accompagnements disponibles"
+      ],
+      "practical": [
+        "Demander le prix total avant de commander.",
+        "Aucun menu chiffré, horaire ou contact individuel confirmé pour les établissements photographiés."
+      ],
+      "sources": [
+        {
+          "label": "Wikimedia Commons — identification du lieu photographié",
+          "url": "https://commons.wikimedia.org/wiki/File:Restaurants_et_tourne-dos_de_Kribi.jpg",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer · selon le menu",
+        "conditions": "Chaque établissement fixe ses prix ; aucune carte chiffrée vérifiée.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurants_et_tourne-dos_de_Kribi.jpg"
+      },
+      "group": "sejour",
+      "image": "restaurant",
+      "gallery": [
+        "restaurant"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "mall",
+      "name": "Le Douala Grand Mall",
+      "city": "Douala",
+      "region": "Littoral",
+      "location": "Bonadiwoto, quartier de l’aéroport, Douala",
+      "categories": [
+        "shopping",
+        "restaurant"
+      ],
+      "description": "Une pause urbaine entre boutiques, restauration et loisirs. Le site officiel permet de retrouver les enseignes ; chacune applique ses propres tarifs.",
+      "activities": [
+        "Shopping",
+        "Restauration selon les enseignes",
+        "Loisirs proposés sur place"
+      ],
+      "practical": [
+        "Consulter les enseignes et leurs conditions.",
+        "Aucun droit d’entrée général chiffré n’a été confirmé."
+      ],
+      "sources": [
+        {
+          "label": "Douala Grand Mall — site officiel",
+          "url": "https://www.doualagrandmall.com/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Budget selon vos achats",
+        "conditions": "Achats, repas et loisirs facturés séparément. Aucun tarif général ne doit être déduit des prix des enseignes.",
+        "sourceUrl": "https://www.doualagrandmall.com/"
+      },
+      "group": "sejour",
+      "image": "mall",
+      "gallery": [
+        "mall"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "baleng",
+      "name": "Le lac Baleng",
+      "city": "Bafoussam",
+      "region": "Ouest",
+      "location": "Chefferie Baleng, commune de Bafoussam II",
+      "categories": [
+        "randonnee",
+        "nature"
+      ],
+      "description": "Un lac de cratère pour changer de rythme dans les environs de Bafoussam. L’ORTOC l’intègre à son circuit local ; le prix d’accès au lac seul n’est pas établi dans les sources consultées.",
+      "activities": [
+        "Observer le lac",
+        "Se renseigner sur les parcours accompagnés"
+      ],
+      "practical": [
+        "Respecter les usages locaux et les limites d’accès.",
+        "Le circuit ORTOC inclut plusieurs sites ; demander les conditions d’une visite seule."
+      ],
+      "sources": [
+        {
+          "label": "ORTOC — circuit Bafoussam et environs",
+          "url": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        },
+        {
+          "label": "Conseil régional de l’Ouest — sites touristiques",
+          "url": "https://conseilregionalouest.cm/sites-touristiques-a-visiter-a-louest-cameroun/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/"
+      },
+      "group": "destination",
+      "image": "baleng",
+      "gallery": [
+        "baleng"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "foumban",
+      "name": "Le palais royal de Foumban",
+      "city": "Foumban",
+      "region": "Ouest",
+      "location": "Palais royal, centre de Foumban, département du Noun",
+      "categories": [
+        "patrimoine"
+      ],
+      "description": "Une étape pour découvrir l’architecture du palais et le patrimoine du pays bamoun. Le palais, les musées et les ateliers constituent des visites distinctes : préciser le lieu et la prestation souhaités.",
+      "activities": [
+        "Découverte architecturale",
+        "Visite patrimoniale selon ouverture",
+        "Découverte de l’artisanat local"
+      ],
+      "practical": [
+        "Confirmer les espaces ouverts et les droits photographiques.",
+        "Ne pas confondre billet du palais et entrée d’un autre musée."
+      ],
+      "sources": [
+        {
+          "label": "Conseil régional de l’Ouest — sites touristiques",
+          "url": "https://conseilregionalouest.cm/sites-touristiques-a-visiter-a-louest-cameroun/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://conseilregionalouest.cm/sites-touristiques-a-visiter-a-louest-cameroun/"
+      },
+      "group": "destination",
+      "image": "foumban",
+      "gallery": [
+        "foumban"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ekom",
+      "name": "Les chutes d’Ekom-Nkam",
+      "city": "Nkongsamba",
+      "region": "Littoral",
+      "location": "Village d’Ekom-Nkam, près de Baré-Bakem et de Melong, département du Moungo",
+      "categories": [
+        "cascade",
+        "foret",
+        "nature"
+      ],
+      "description": "Le fleuve Nkam et la forêt composent ici un grand paysage de cascade. Une excursion qui se prépare avec un accompagnement adapté, en tenant compte des accès et de la météo.",
+      "activities": [
+        "Observation des chutes",
+        "Découverte du paysage forestier"
+      ],
+      "practical": [
+        "Confirmer l’accès et l’accompagnement local.",
+        "Aucun droit d’entrée ni durée de trajet n’est annoncé sans vérification."
+      ],
+      "sources": [
+        {
+          "label": "ORTOC — randonnée nature",
+          "url": "https://tourismeouestcameroun.com/detente-loisirs/randonnee-nature/",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        },
+        {
+          "label": "France Diplomatie — conseils aux voyageurs, sécurité",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://tourismeouestcameroun.com/detente-loisirs/randonnee-nature/"
+      },
+      "group": "destination",
+      "image": "ekom",
+      "gallery": [
+        "ekom"
+      ],
+      "checkedAt": "2026-12-01",
+      "notice": "Les conseils français consultés recommandent une visite en groupe et un départ avant la nuit. Vérifier la situation et l’organisation avant de partir."
+    },
+    {
+      "id": "mont-cameroun",
+      "name": "Le mont Cameroun",
+      "city": "Buéa",
+      "region": "Sud-Ouest",
+      "location": "Massif du mont Cameroun, région du Sud-Ouest ; accès à préparer avec les autorités compétentes",
+      "categories": [
+        "randonnee",
+        "nature"
+      ],
+      "description": "Un massif volcanique emblématique du pays. Cette présentation met en valeur son paysage sans proposer un départ immédiat : l’ascension demande une préparation et des conditions d’accès validées.",
+      "activities": [
+        "Découverte documentaire du massif",
+        "Prise de renseignements auprès des autorités et opérateurs habilités"
+      ],
+      "practical": [
+        "Aucun circuit, guide ni équipement réservé par ce site.",
+        "Ne pas déduire une possibilité de visite de la présence d’une photographie."
+      ],
+      "sources": [
+        {
+          "label": "Wikimedia Commons — identification du lieu photographié",
+          "url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_on_a_sunny_day_05.jpg",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        },
+        {
+          "label": "France Diplomatie — conseils aux voyageurs, sécurité",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "quote",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Circuit sur devis",
+        "conditions": "Pas de prix confirmé. La possibilité même du déplacement doit être vérifiée avant tout devis.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_on_a_sunny_day_05.jpg"
+      },
+      "group": "destination",
+      "image": "mont-cameroun",
+      "gallery": [
+        "mont-cameroun"
+      ],
+      "checkedAt": "2026-12-01",
+      "notice": "Le déplacement au mont Cameroun est déconseillé dans les conseils français consultés. Cette fiche ne recommande pas une ascension dans les conditions actuelles."
+    },
+    {
+      "id": "phare",
+      "name": "Le phare de Kribi",
+      "city": "Kribi",
+      "region": "Sud",
+      "location": "Phare de Kribi, près de l’embouchure de la Kienké",
+      "categories": [
+        "patrimoine"
+      ],
+      "description": "Un repère de la côte pour une promenade architecturale à Kribi. La photographie montre le phare ; elle ne garantit pas l’accès à l’intérieur ni la possibilité de monter.",
+      "activities": [
+        "Observation extérieure",
+        "Promenade dans les secteurs accessibles"
+      ],
+      "practical": [
+        "Accès intérieur et horaires à confirmer.",
+        "Respecter les périmètres et les consignes sur place."
+      ],
+      "sources": [
+        {
+          "label": "Wikimedia Commons — identification du lieu photographié",
+          "url": "https://commons.wikimedia.org/wiki/File:Phare_de_KRIBI._08.jpg",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phare_de_KRIBI._08.jpg"
+      },
+      "group": "destination",
+      "image": "phare",
+      "gallery": [
+        "phare"
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "limbe",
+      "name": "Le jardin botanique de Limbé",
+      "city": "Limbé",
+      "region": "Sud-Ouest",
+      "location": "Jardin botanique de Limbé, centre de Limbé",
+      "categories": [
+        "parc",
+        "nature"
+      ],
+      "description": "Un jardin pour découvrir un autre visage végétal du littoral. La fiche documente le lieu ; la préparation d’une visite dépend des conditions régionales et de son ouverture.",
+      "activities": [
+        "Découverte du jardin si la visite est autorisée",
+        "Observation des paysages végétaux"
+      ],
+      "practical": [
+        "Confirmer l’ouverture et le droit d’entrée auprès du site.",
+        "Pas d’horaire ni de tarif actuel confirmé."
+      ],
+      "sources": [
+        {
+          "label": "Wikimedia Commons — identification du lieu photographié",
+          "url": "https://commons.wikimedia.org/wiki/File:A_River_through_the_limbe_Botanical_Garden_01.jpg",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        },
+        {
+          "label": "France Diplomatie — conseils aux voyageurs, sécurité",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_River_through_the_limbe_Botanical_Garden_01.jpg"
+      },
+      "group": "destination",
+      "image": "limbe",
+      "gallery": [
+        "limbe"
+      ],
+      "checkedAt": "2026-12-01",
+      "notice": "Le Sud-Ouest est déconseillé sauf raison impérative dans les conseils français consultés. Vérifier les conditions applicables avant d’envisager une visite."
+    },
+    {
+      "id": "anastasie",
+      "name": "Le bois Sainte-Anastasie",
+      "city": "Yaoundé",
+      "region": "Centre",
+      "location": "Bois Sainte-Anastasie, secteur Warda, Yaoundé",
+      "categories": [
+        "parc",
+        "restaurant"
+      ],
+      "description": "Un espace végétalisé de la capitale pour envisager une pause entre deux découvertes urbaines. Le cadre et les services ouverts sont à vérifier auprès du lieu.",
+      "activities": [
+        "Découverte du cadre paysager si ouvert",
+        "Pause selon les services disponibles"
+      ],
+      "practical": [
+        "Horaires, accès et conditions de restauration non confirmés.",
+        "La photo identifie le lieu ; elle ne constitue pas une preuve d’ouverture actuelle."
+      ],
+      "sources": [
+        {
+          "label": "Wikimedia Commons — identification du lieu photographié",
+          "url": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie_%C3%A0_Yaound%C3%A9.jpg",
+          "checkedAt": "2026-12-01",
+          "verified": true
+        }
+      ],
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": "XAF",
+        "unit": null,
+        "label": "Tarif à confirmer",
+        "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie_%C3%A0_Yaound%C3%A9.jpg"
+      },
+      "group": "sejour",
+      "image": "anastasie",
+      "gallery": [
+        "anastasie"
+      ],
+      "checkedAt": "2026-12-01"
+    }
+  ]
+}

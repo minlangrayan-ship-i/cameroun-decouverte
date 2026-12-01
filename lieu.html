@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Une fiche de lieu, ses photographies, sa localisation, ses informations pratiques et les sources des tarifs.">
+<meta name="author" content="Frédéric Rayan Minlang Ngba">
+<meta name="theme-color" content="#101f2a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Découvrir un lieu">
+<meta property="og:description" content="Une fiche de lieu, ses photographies, sa localisation, ses informations pratiques et les sources des tarifs.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/assets/images/lobe.webp">
+<title>Découvrir un lieu | Cameroun Découverte</title>
+<link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="script.js">
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header ">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">
+<strong>Cameroun<span>Découverte.</span>
+</strong>
+</a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+<img class="icon" src="assets/icons/list.svg" width="20" height="20" alt="" aria-hidden="true">
+<span>Menu</span>
+</button>
+<nav id="main-nav" aria-label="Navigation principale">
+<a href="index.html">Accueil</a>
+<a href="destinations.html">Destinations</a>
+<a href="sejour.html">Séjour & sorties</a>
+<a href="tarifs.html">Tarifs & sources</a>
+</nav>
+<a class="header-cta" href="destinations.html">Trouver une escapade <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</header>
+<main id="contenu" tabindex="-1">
+<div id="detail-root" class="detail-root" aria-live="polite">
+<div class="page-heading wrap">
+<p class="eyebrow">Une destination à découvrir</p>
+<h1>Choisissons un lieu.</h1>
+<p id="detail-status">Chargement des informations…</p>
+<a class="button primary" href="destinations.html">Explorer les destinations</a>
+</div>
+</div>
+<noscript>
+<p class="wrap notice">La fiche réutilisable nécessite JavaScript. Retrouvez toutes les images et les informations dans les destinations et le tableau des tarifs.</p>
+</noscript>
+<dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title">
+<div class="gallery-controls">
+<h2 id="gallery-title">Photographie du lieu</h2>
+<button class="button secondary" data-close-gallery>Fermer</button>
+</div>
+<img id="gallery-image" alt="">
+<p id="gallery-caption">
+</p>
+<div class="gallery-controls">
+<button class="button secondary" data-gallery-prev>Image précédente</button>
+<button class="button secondary" data-gallery-next>Image suivante</button>
+</div>
+</dialog>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-top">
+<div>
+<a class="brand" href="index.html">
+<strong>Cameroun<span>Découverte.</span>
+</strong>
+</a>
+<p>Des paysages qui restent.<br>Des repères pour partir informé.</p>
+</div>
+<div>
+<h2>Explorer</h2>
+<a href="destinations.html">Destinations</a>
+<a href="sejour.html">Séjour & sorties</a>
+<a href="tarifs.html">Tarifs & sources</a>
+</div>
+<div>
+<h2>Le guide</h2>
+<a href="tarifs.html#projet">À propos du projet</a>
+<a href="tarifs.html#credits">Photographies & crédits</a>
+<a href="tarifs.html#pratique">Préparer sa visite</a>
+</div>
+<div>
+<h2>Imaginé et réalisé par</h2>
+<p>Frédéric Rayan<br>
+<strong>Minlang Ngba</strong>
+</p>
+<a href="https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/" target="_blank" rel="noopener noreferrer">Voir mon portfolio</a>
+</div>
+</div>
+<div class="wrap footer-bottom">
+<p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p>
+<p>Sources consultées le 1 décembre 2026.</p>
+</div>
+</footer>
+</body>
+</html>

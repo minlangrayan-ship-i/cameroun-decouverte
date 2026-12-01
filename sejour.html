@@ -1,86 +1,211 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Découvrez des lieux du Cameroun, leurs photos et leurs informations pratiques, avec des sources externes et des tarifs présentés avec leurs conditions.">
-  <title>Poser ses valises. Profiter. | Cameroun Découverte</title>
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hôtels, restauration et pauses urbaines au Cameroun : des idées et des informations à confirmer auprès des lieux.">
+<meta name="author" content="Frédéric Rayan Minlang Ngba">
+<meta name="theme-color" content="#101f2a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Séjour et sorties">
+<meta property="og:description" content="Hôtels, restauration et pauses urbaines au Cameroun : des idées et des informations à confirmer auprès des lieux.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/assets/images/lobe.webp">
+<title>Séjour et sorties | Cameroun Découverte</title>
+<link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="script.js">
+</script>
 </head>
 <body>
-  <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="header">
-    <div class="container topbar">
-      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">C</span> Cameroun<span class="logo-sub">Découverte</span></a>
-      <nav aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="destinations.html">À découvrir</a>
-        <a href="sejour.html" aria-current="page">Séjour & sorties</a>
-        <a href="tarifs.html">Tarifs & sources</a>
-      </nav>
-    </div>
-  </header>
-  <main id="contenu" class="container section">
-    <div class="page-heading"><p class="eyebrow">Séjour & sorties</p><h1>Poser ses valises. Profiter.</h1><p>Un hôtel à Douala, des tables à Kribi et une pause shopping : quelques idées pour compléter ta visite.</p></div>
-    <!-- Le filtre utilise les attributs data-ville présents sur chaque article. -->
-    <div class="filter-bar" id="filtres" hidden>
-      <label for="ville">Ville ou point de départ</label>
-      <select id="ville">
-        <option value="toutes">Toutes les villes</option>
-          <option value="Douala">Douala</option>
-          <option value="Kribi">Kribi</option>
-      </select>
-      <p id="compteur" role="status" aria-live="polite">3 lieux affichés</p>
-    </div>
-    <noscript><p class="notice">Toutes les fiches sont affichées. Active JavaScript pour filtrer par ville.</p></noscript>
-    <p class="small intro-note">Tarifs relevés le 01/12/2026, à reconfirmer auprès du prestataire. Les photos peuvent être anciennes.</p>
-    <div class="grid cards">
-      <article class="card lieu" data-ville="Douala" id="hotel">
-        <img src="images/hotel.jpg" alt="L’hôtel Akwa Palace" width="960" height="640" loading="lazy">
-        <div class="card-body">
-          <p class="eyebrow">Hôtel</p>
-          <h2>L’hôtel Akwa Palace</h2>
-          <p class="location">Akwa · Douala</p>
-          <p>Un hôtel du centre de Douala pour séjourner à proximité des commerces et découvrir la ville.</p>
-          <p class="price">Offre repérée dès 75 000 FCFA / nuit</p>
-          <p class="small">Offre sans petit-déjeuner, selon dates et disponibilité. Taxe de séjour annoncée : 4 770 FCFA en supplément. Vérifier le total à la réservation.</p>
-          <a class="text-link" href="tarifs.html#hotel">Voir la source et les conditions</a>
-        </div>
-      </article>
-      <article class="card lieu" data-ville="Kribi" id="restaurant">
-        <img src="images/restaurant.jpg" alt="Les tables et tourne-dos de Kribi" width="960" height="640" loading="lazy">
-        <div class="card-body">
-          <p class="eyebrow">Restaurants</p>
-          <h2>Les tables et tourne-dos de Kribi</h2>
-          <p class="location">Kribi · région du Sud</p>
-          <p>Des adresses de restauration locale pour prolonger la découverte de Kribi autour d’un repas.</p>
-          <p class="price">Prix selon le menu</p>
-          <p class="small">La photo montre des restaurants de Kribi. Aucun tarif de menu fiable n’est retenu : demander le prix du plat et des accompagnements.</p>
-          <a class="text-link" href="tarifs.html#restaurant">Voir la source et les conditions</a>
-        </div>
-      </article>
-      <article class="card lieu" data-ville="Douala" id="mall">
-        <img src="images/mall.jpg" alt="Le Douala Grand Mall" width="960" height="640" loading="lazy">
-        <div class="card-body">
-          <p class="eyebrow">Centre commercial</p>
-          <h2>Le Douala Grand Mall</h2>
-          <p class="location">Bonadiwoto · Douala</p>
-          <p>Une escale urbaine entre boutiques, restauration et loisirs, dans le quartier de l’aéroport.</p>
-          <p class="price">Budget selon vos achats</p>
-          <p class="small">Les enseignes et activités ont leurs propres prix. Aucun droit d’entrée général chiffré n’a été confirmé.</p>
-          <a class="text-link" href="tarifs.html#mall">Voir la source et les conditions</a>
-        </div>
-      </article>
-    </div>
-    <aside class="notice"><strong>Réservation auprès du prestataire</strong><p>Consulte la source de chaque fiche pour connaître les disponibilités et le montant final. Les restaurants et les enseignes fixent leurs propres prix.</p></aside>
-  </main>
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p><strong>Cameroun Découverte</strong><br>Un pays, mille façons de s’émerveiller.</p>
-      <p>Projet étudiant · Informations relevées le 01/12/2026<br><a href="tarifs.html#credits">Crédits photos</a> · <a href="tarifs.html">Sources et conditions des tarifs</a></p>
-    </div>
-  </footer>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header ">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">
+<strong>Cameroun<span>Découverte.</span>
+</strong>
+</a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+<img class="icon" src="assets/icons/list.svg" width="20" height="20" alt="" aria-hidden="true">
+<span>Menu</span>
+</button>
+<nav id="main-nav" aria-label="Navigation principale">
+<a href="index.html">Accueil</a>
+<a href="destinations.html">Destinations</a>
+<a href="sejour.html" aria-current="page">Séjour & sorties</a>
+<a href="tarifs.html">Tarifs & sources</a>
+</nav>
+<a class="header-cta" href="destinations.html">Trouver une escapade <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</header>
+<main id="contenu" tabindex="-1">
+<div class="page-heading wrap">
+<p class="eyebrow">Séjour & sorties</p>
+<h1>Prendre le temps.<br>Profiter du Cameroun.</h1>
+<p>Des idées pour se restaurer, séjourner ou faire une pause en ville. Les prix et disponibilités se confirment auprès des établissements.</p>
+</div>
+<section class="wrap catalogue-section" data-catalogue="sejour">
+<form class="filter-panel" id="search-form" action="destinations.html" role="search">
+<label class="search-field">Rechercher un lieu<input id="q" name="q" type="search" placeholder="Un lieu, une envie…" maxlength="120" autocomplete="off">
+</label>
+<label>Ville ou point de départ<select id="ville" name="ville">
+<option value="">Toutes les villes</option>
+<option value="Douala">Douala</option>
+<option value="Kribi">Kribi</option>
+<option value="Yaoundé">Yaoundé</option>
+</select>
+</label>
+<label>Votre envie<select id="categorie" name="categorie">
+<option value="">Toutes les envies</option>
+<option value="plage">Plage</option>
+<option value="nature">Nature</option>
+<option value="randonnee">Randonnée</option>
+<option value="rochers">Rochers &amp; escalade</option>
+<option value="foret">Forêt</option>
+<option value="faune">Observation de la faune</option>
+<option value="zoo">Zoo</option>
+<option value="parc">Parc &amp; jardin</option>
+<option value="restaurant">Gastronomie</option>
+<option value="hotel">Hôtel</option>
+<option value="shopping">Shopping</option>
+<option value="patrimoine">Patrimoine</option>
+<option value="cascade">Cascade</option>
+</select>
+</label>
+<button class="button primary" type="submit">Explorer <img class="icon" src="assets/icons/arrow-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</button>
+</form>
+<div class="results-toolbar">
+<p id="compteur" role="status" aria-live="polite">4 lieux à découvrir</p>
+<button class="text-link" id="reset-filters" type="button" hidden>Réinitialiser les filtres</button>
+</div>
+<noscript>
+<p class="notice">Toutes les fiches sont affichées. Les filtres combinés et les détails interactifs nécessitent JavaScript ; les tarifs et crédits restent consultables.</p>
+</noscript>
+<div class="place-grid">
+<article class="place-card" data-id="hotel">
+<a class="photo-link" href="lieu.html?id=hotel" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/hotel.webp" srcset="assets/images/hotel-640.webp 640w, assets/images/hotel.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="638" alt="Façade de l’hôtel Akwa Palace à Douala" loading="lazy" decoding="async">
+<span class="photo-tag">Hôtel</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Douala · Littoral</p>
+<h3>
+<a href="lieu.html?id=hotel">L’hôtel Akwa Palace</a>
+</h3>
+<p class="card-description">Une adresse du centre de Douala pour poser ses valises et rejoindre les quartiers commerçants.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=hotel" aria-label="Découvrir L’hôtel Akwa Palace">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="restaurant">
+<a class="photo-link" href="lieu.html?id=restaurant" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/restaurant.webp" srcset="assets/images/restaurant-640.webp 640w, assets/images/restaurant.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="720" alt="Terrasses des restaurants et tourne-dos face au littoral de Kribi" loading="lazy" decoding="async">
+<span class="photo-tag">Gastronomie</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Kribi · Sud</p>
+<h3>
+<a href="lieu.html?id=restaurant">Les tables et tourne-dos de Kribi</a>
+</h3>
+<p class="card-description">Prolonger une promenade par un repas : la photo documente des restaurants à Kribi.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer · selon le menu</p>
+<a class="round-link" href="lieu.html?id=restaurant" aria-label="Découvrir Les tables et tourne-dos de Kribi">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="mall">
+<a class="photo-link" href="lieu.html?id=mall" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/mall.webp" srcset="assets/images/mall-640.webp 640w, assets/images/mall.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="540" alt="Façade et entrée du centre commercial Douala Grand Mall" loading="lazy" decoding="async">
+<span class="photo-tag">Shopping</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Douala · Littoral</p>
+<h3>
+<a href="lieu.html?id=mall">Le Douala Grand Mall</a>
+</h3>
+<p class="card-description">Une pause urbaine entre boutiques, restauration et loisirs.</p>
+<div class="card-bottom">
+<p class="price">Budget selon vos achats</p>
+<a class="round-link" href="lieu.html?id=mall" aria-label="Découvrir Le Douala Grand Mall">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="anastasie">
+<a class="photo-link" href="lieu.html?id=anastasie" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/anastasie.webp" srcset="assets/images/anastasie-640.webp 640w, assets/images/anastasie.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Allée bordée d’arbres dans le bois Sainte-Anastasie de Yaoundé, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Parc &amp; jardin</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Yaoundé · Centre</p>
+<h3>
+<a href="lieu.html?id=anastasie">Le bois Sainte-Anastasie</a>
+</h3>
+<p class="card-description">Un espace végétalisé de la capitale pour envisager une pause entre deux découvertes urbaines.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=anastasie" aria-label="Découvrir Le bois Sainte-Anastasie">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="empty-state" id="no-results" hidden>
+<p class="eyebrow">Un autre chemin vous attend</p>
+<h2>Aucun lieu pour ces critères.</h2>
+<p>Essayez un nom plus court ou retirez la ville ou la catégorie. Certains lieux se trouvent dans les environs d’une ville.</p>
+<button class="button primary" type="button" data-reset>Voir tous les lieux</button>
+</div>
+<p class="catalogue-note">Un tarif manquant ne signifie pas que le lieu est gratuit. Relevé documentaire du 1 décembre 2026 ; consultez les conditions et les sources de chaque fiche.</p>
+<p class="notice">Ces fiches sont des idées de séjour, pas un service de réservation. Les liens externes conduisent aux sources ou aux prestataires identifiés.</p>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-top">
+<div>
+<a class="brand" href="index.html">
+<strong>Cameroun<span>Découverte.</span>
+</strong>
+</a>
+<p>Des paysages qui restent.<br>Des repères pour partir informé.</p>
+</div>
+<div>
+<h2>Explorer</h2>
+<a href="destinations.html">Destinations</a>
+<a href="sejour.html">Séjour & sorties</a>
+<a href="tarifs.html">Tarifs & sources</a>
+</div>
+<div>
+<h2>Le guide</h2>
+<a href="tarifs.html#projet">À propos du projet</a>
+<a href="tarifs.html#credits">Photographies & crédits</a>
+<a href="tarifs.html#pratique">Préparer sa visite</a>
+</div>
+<div>
+<h2>Imaginé et réalisé par</h2>
+<p>Frédéric Rayan<br>
+<strong>Minlang Ngba</strong>
+</p>
+<a href="https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/" target="_blank" rel="noopener noreferrer">Voir mon portfolio</a>
+</div>
+</div>
+<div class="wrap footer-bottom">
+<p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p>
+<p>Sources consultées le 1 décembre 2026.</p>
+</div>
+</footer>
 </body>
 </html>

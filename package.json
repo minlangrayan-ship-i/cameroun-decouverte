@@ -1,0 +1,16 @@
+﻿{
+  "name": "cameroun-decouverte",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guide touristique statique du Cameroun",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "python scripts/build.py",
+    "test": "python -m unittest discover -s tests",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@axe-core/playwright": "4.14.1"
+  }
+}

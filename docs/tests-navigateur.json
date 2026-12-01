@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-01T16:00:18.967Z",
+  "base": "http://127.0.0.1:4189/",
+  "browser": "158.0.4370.45",
+  "passed": [
+    "desktop : accueil, photos, débordement et accessibilité",
+    "desktop : destinations, photos, débordement et accessibilité",
+    "desktop : sejour, photos, débordement et accessibilité",
+    "desktop : tarifs, photos, débordement et accessibilité",
+    "desktop : lieu, photos, débordement et accessibilité",
+    "mobile : accueil, photos, débordement et accessibilité",
+    "mobile : destinations, photos, débordement et accessibilité",
+    "mobile : sejour, photos, débordement et accessibilité",
+    "mobile : tarifs, photos, débordement et accessibilité",
+    "mobile : lieu, photos, débordement et accessibilité",
+    "tablette : accueil, photos, débordement et accessibilité",
+    "tablette : destinations, photos, débordement et accessibilité",
+    "tablette : sejour, photos, débordement et accessibilité",
+    "tablette : tarifs, photos, débordement et accessibilité",
+    "tablette : lieu, photos, débordement et accessibilité",
+    "menu mobile : ouvrir, Échap, rouvrir et naviguer",
+    "recherche combinée, accents, URL et réinitialisation",
+    "aucun résultat et critère inconnu",
+    "liens des six villes et huit envies depuis l’accueil",
+    "formulaire d’accueil : recherche transmise",
+    "séjour : filtre hôtel",
+    "19 fiches : titre, prix, carte, sources et lieux associés",
+    "identifiant inconnu, absent et tentative HTML : état utile, aucun script",
+    "galerie : ouvrir, suivant, clavier, Échap et retour du focus",
+    "tableau : prix partagés avec le catalogue et les fiches",
+    "réduction des animations",
+    "navigation au clavier : lien d’évitement et focus visible",
+    "JSON indisponible : message explicite et cartes conservées",
+    "sans JavaScript : destinations, tarifs et navigation conservés",
+    "chargement lent : filtres prêts avant la saisie et critères conservés"
+  ],
+  "errors": [],
+  "failedResponses": [],
+  "accessibility": [
+    {
+      "viewport": "desktop",
+      "page": "accueil",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "page": "destinations",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "page": "sejour",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "page": "tarifs",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "viewport": "desktop",
+      "page": "lieu",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "page": "accueil",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "page": "destinations",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "page": "sejour",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "page": "tarifs",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "viewport": "mobile",
+      "page": "lieu",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "tablette",
+      "page": "accueil",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "tablette",
+      "page": "destinations",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "tablette",
+      "page": "sejour",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "viewport": "tablette",
+      "page": "tarifs",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "viewport": "tablette",
+      "page": "lieu",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+"""Construit les pages statiques à partir des mêmes données. Python standard, sans framework.
+Les textes et attributs sont échappés : une donnée ne devient jamais du code HTML.
+"""
+
+import json, html
+from pathlib import Path
+from urllib.parse import urlencode
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = json.loads((ROOT / "data/lieux.json").read_text("utf8"))
+PHOTOS = json.loads((ROOT / "data/photos.json").read_text("utf8"))
+P = {p["id"]: p for p in PHOTOS}
+L = {p["id"]: p for p in DATA["places"]}
+C = DATA["categories"]
+
+
+def esc(value):
+    return html.escape(str(value), quote=True)
+
+
+def icon(name):
+    return f'<img class="icon" src="assets/icons/{name}.svg" width="20" height="20" alt="" aria-hidden="true">'
+
+
+def image(id, cls="", eager=False, sizes="(max-width: 700px) 100vw, 40vw"):
+    p = P[id]
+    small = p.get("responsiveFile", p["fichier"])
+    src = p["fichier"]
+    if cls == "hero-photo":
+        sizes = "(max-width: 540px) 1700px, 100vw"
+    extra = (
+        ", assets/images/ekom-1920.webp 1920w"
+        if id == "ekom" and cls == "experience-photo"
+        else ""
+    )
+    return (
+        f'<img class="{cls}" src="{src}" srcset="{small} 640w, {src} {p["width"]}w{extra}" sizes="{sizes}" width="{p["width"]}" height="{p["height"]}" alt="{esc(p["alt"])}" '
+        + ('fetchpriority="high" loading="eager"' if eager else 'loading="lazy"')
+        + ' decoding="async">'
+    )
+
+
+def link(id):
+    return "lieu.html?" + urlencode({"id": id})
+
+
+def ext(url, label):
+    return f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)}{icon("arrow-up-right")}<span class="sr-only"> (nouvel onglet)</span></a>'
+
+
+def card(p):
+    return f"""<article class="place-card" data-id="{p['id']}"><a class="photo-link" href="{link(p['id'])}" tabindex="-1" aria-hidden="true">{image(p['image'])}<span class="photo-tag">{esc(C[p['categories'][0]])}</span></a><div class="card-body"><p class="eyebrow">{esc(p['city'])} · {esc(p['region'])}</p><h3><a href="{link(p['id'])}">{esc(p['name'])}</a></h3><p class="card-description">{esc(p['description'].split('. ')[0])}.</p><div class="card-bottom"><p class="price">{esc(p['price']['label'])}</p><a class="round-link" href="{link(p['id'])}" aria-label="Découvrir {esc(p['name'])}">{icon('arrow-up-right')}</a></div>{'<p class="access-label">Conditions de déplacement à vérifier</p>' if p.get('notice') else ''}</div></article>"""
+
+
+def header(active, immersive=False):
+    items = [
+        ("index.html", "Accueil"),
+        ("destinations.html", "Destinations"),
+        ("sejour.html", "Séjour & sorties"),
+        ("tarifs.html", "Tarifs & sources"),
+    ]
+    links = "".join(
+        f'<a href="{url}"'
+        + (' aria-current="page"' if active == url else "")
+        + f">{label}</a>"
+        for url, label in items
+    )
+    return f"""<a class="skip-link" href="#contenu">Aller au contenu</a><header class="site-header {'immersive-header' if immersive else ''}"><div class="wrap header-inner"><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">{icon('list')}<span>Menu</span></button><nav id="main-nav" aria-label="Navigation principale">{links}</nav><a class="header-cta" href="destinations.html">Trouver une escapade {icon('arrow-up-right')}</a></div></header>"""
+
+
+def footer():
+    return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="sejour.html">Séjour & sorties</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frédéric Rayan<br><strong>Minlang Ngba</strong></p><a href="https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/" target="_blank" rel="noopener noreferrer">Voir mon portfolio</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Sources consultées le 1 décembre 2026.</p></div></footer>"""
+
+
+def shell(filename, title, description, body, immersive=False):
+    page = f"""<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{esc(description)}"><meta name="author" content="Frédéric Rayan Minlang Ngba"><meta name="theme-color" content="#101f2a"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:image" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/assets/images/lobe.webp"><title>{esc(title)} | Cameroun Découverte</title><link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><script type="module" src="script.js"></script></head><body>{header(filename,immersive)}<main id="contenu" tabindex="-1">{body}</main>{footer()}</body></html>"""
+    # Une balise par ligne facilite l'inspection du HTML généré pendant l'apprentissage.
+    (ROOT / filename).write_text(page.replace("><", ">\n<") + "\n", "utf8")
+
+
+def filters(group=False):
+    cities = sorted(
+        {p["city"] for p in DATA["places"] if not group or p["group"] == "sejour"}
+    )
+    opts = lambda values: "".join(
+        f'<option value="{esc(v)}">{esc(label)}</option>' for v, label in values
+    )
+    return f"""<form class="filter-panel" id="search-form" action="destinations.html" role="search"><label class="search-field">Rechercher un lieu<input id="q" name="q" type="search" placeholder="Un lieu, une envie…" maxlength="120" autocomplete="off"></label><label>Ville ou point de départ<select id="ville" name="ville"><option value="">Toutes les villes</option>{opts([(v,v) for v in cities])}</select></label><label>Votre envie<select id="categorie" name="categorie"><option value="">Toutes les envies</option>{opts(C.items())}</select></label><button class="button primary" type="submit">Explorer {icon('arrow-right')}</button></form>"""
+
+
+def heading(kicker, title, text):
+    return f'<div class="page-heading wrap"><p class="eyebrow">{kicker}</p><h1>{title}</h1><p>{text}</p></div>'
+
+
+def home():
+    previews = "".join(
+        f'<a class="hero-preview" href="{link(id)}">{image(id)}<span><small>{i:02d} / {esc(L[id]["city"])}</small><strong>{esc(L[id]["name"])}</strong>{icon("arrow-up-right")}</span></a>'
+        for i, id in enumerate(["batanga", "foumban"], 1)
+    )
+    cities = [
+        ("Douala", "Littoral", "mall", "Une énergie urbaine"),
+        ("Yaoundé", "Centre", "anastasie", "La ville côté jardin"),
+        ("Kribi", "Sud", "batanga", "L’appel de l’Atlantique"),
+        ("Ngaoundéré", "Adamaoua", "mont", "Un autre horizon"),
+        ("Bafoussam", "Ouest", "baleng", "Au cœur des hauts plateaux"),
+        ("Bertoua", "Est", "bertoua", "Une porte vers l’Est"),
+    ]
+    citycards = "".join(
+        f'<a class="city-card" href="destinations.html?{urlencode({"ville":city})}">{image(photo)}<span><small>{region}</small><strong>{city}</strong><em>{tagline}</em></span>{icon("arrow-up-right")}</a>'
+        for city, region, photo, tagline in cities
+    )
+    envies = [
+        ("plage", "batanga", "Le bord de mer"),
+        ("foret", "lobeke", "La nature profonde"),
+        ("randonnee", "baleng", "Prendre de la hauteur"),
+        ("rochers", "nkolandom", "Rochers & découvertes"),
+        ("faune", "mefou", "Observer la faune"),
+        ("restaurant", "restaurant", "Le goût du voyage"),
+        ("hotel", "hotel", "Poser ses valises"),
+        ("shopping", "mall", "Une pause urbaine"),
+    ]
+    enviecards = "".join(
+        f'<a class="envie" href="destinations.html?categorie={cat}">{image(photo)}<span>{label}</span>{icon("arrow-up-right")}</a>'
+        for cat, photo, label in envies
+    )
+    return f"""<section class="hero" aria-labelledby="hero-title">{image('lobe','hero-photo',True,'100vw')}<div class="hero-shade"></div><div class="wrap hero-inner"><p class="eyebrow hero-kicker">Un pays. Des mondes à découvrir.</p><h1 id="hero-title">CAMEROUN</h1><div class="hero-lower"><div class="hero-copy"><p class="hero-tagline">Laissez-vous<br>surprendre.</p><p>Le souffle de l’Atlantique, la fraîcheur des hauts plateaux, l’énergie des villes. Votre prochaine découverte commence ici.</p><div class="actions"><a class="button primary" href="destinations.html">Explorer les destinations {icon('arrow-up-right')}</a><a class="light-link" href="sejour.html">Des idées de sorties</a></div></div><div class="hero-previews">{previews}</div></div><p class="hero-caption">À l’image : les chutes de la Lobé, Kribi. <a href="tarifs.html#photo-lobe">Crédit photographique</a></p></div></section><div class="wrap floating-search">{filters()}</div>
+ <section class="wrap section" aria-labelledby="villes"><div class="section-heading"><div><p class="eyebrow">Les premières escales</p><h2 id="villes">Six villes.<br>Mille façons de les vivre.</h2></div><p>Du littoral aux reliefs de l’Adamaoua : choisissez une ville, puis découvrez ses lieux et ses environs.</p></div><div class="city-grid">{citycards}</div></section>
+ <section class="featured-section section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Le détour en vaut la peine</p><h2>Des lieux qui donnent<br>envie de partir.</h2></div><a class="text-link" href="destinations.html">Toutes les destinations {icon('arrow-right')}</a></div><div class="featured-grid">{''.join(card(L[id]) for id in ['lobe','nkolandom','baleng'])}</div></div></section>
+ <section class="wrap section" aria-labelledby="envies"><div class="section-heading"><div><p class="eyebrow">Suivez votre envie</p><h2 id="envies">Quel voyage vous ressemble ?</h2></div><p>Une promenade, un paysage, une bonne table.<br>Explorez à votre rythme.</p></div><div class="envies-grid">{enviecards}</div></section>
+ <section class="experience">{image('ekom','experience-photo',False,'100vw')}<div class="wrap experience-copy"><p class="eyebrow">Les chutes d’Ekom-Nkam · Littoral</p><h2>Il y a des paysages<br>qu’on n’oublie pas.</h2><p>Le Nkam, la forêt, la force de l’eau.<br>Découvrez le lieu et préparez une visite accompagnée.</p><a class="button primary" href="{link('ekom')}">Découvrir Ekom-Nkam {icon('arrow-up-right')}</a><a class="image-credit" href="tarifs.html#photo-ekom">Photo et licence</a></div></section>
+ <section class="wrap section practical-intro"><div><p class="eyebrow">L’envie de partir, les repères en plus</p><h2>Un beau voyage<br>se prépare aussi.</h2></div><div><p>Un billet d’entrée, un guide et une nuit d’hôtel ne couvrent pas les mêmes services. Retrouvez les unités, les conditions et les sources pour construire votre budget.</p><a class="text-link" href="tarifs.html">Consulter les tarifs et les conseils {icon('arrow-right')}</a><p class="small">Guide indépendant créé par Frédéric Rayan Minlang Ngba. Les disponibilités et les conditions se confirment auprès des lieux.</p></div></section>"""
+
+
+def catalogue(sejour=False):
+    places = [p for p in DATA["places"] if not sejour or p["group"] == "sejour"]
+    head = heading(
+        "Séjour & sorties" if sejour else "Les lieux à découvrir",
+        (
+            "Prendre le temps.<br>Profiter du Cameroun."
+            if sejour
+            else "Votre prochaine<br>découverte est ici."
+        ),
+        (
+            "Des idées pour se restaurer, séjourner ou faire une pause en ville. Les prix et disponibilités se confirment auprès des établissements."
+            if sejour
+            else "Cherchez un lieu, choisissez une ville et combinez vos envies. Les localisations précisent ce qui se trouve en ville et dans ses environs."
+        ),
+    )
+    return (
+        head
+        + f"""<section class="wrap catalogue-section" data-catalogue="{'sejour' if sejour else 'all'}">{filters(sejour)}<div class="results-toolbar"><p id="compteur" role="status" aria-live="polite">{len(places)} lieux à découvrir</p><button class="text-link" id="reset-filters" type="button" hidden>Réinitialiser les filtres</button></div><noscript><p class="notice">Toutes les fiches sont affichées. Les filtres combinés et les détails interactifs nécessitent JavaScript ; les tarifs et crédits restent consultables.</p></noscript><div class="place-grid">{''.join(card(p) for p in places)}</div><div class="empty-state" id="no-results" hidden><p class="eyebrow">Un autre chemin vous attend</p><h2>Aucun lieu pour ces critères.</h2><p>Essayez un nom plus court ou retirez la ville ou la catégorie. Certains lieux se trouvent dans les environs d’une ville.</p><button class="button primary" type="button" data-reset>Voir tous les lieux</button></div><p class="catalogue-note">Un tarif manquant ne signifie pas que le lieu est gratuit. Relevé documentaire du 1 décembre 2026 ; consultez les conditions et les sources de chaque fiche.</p>{'<p class="notice">Ces fiches sont des idées de séjour, pas un service de réservation. Les liens externes conduisent aux sources ou aux prestataires identifiés.</p>' if sejour else ''}</section>"""
+    )
+
+
+def tarifs():
+    rows = "".join(
+        f'<tr id="{p["id"]}"><th scope="row"><a href="{link(p["id"])}">{esc(p["name"])}</a><span>{esc(p["city"])} · {esc(p["region"])}</span></th><td><strong>{esc(p["price"]["label"])}</strong><small>Devise : XAF · franc CFA d’Afrique centrale</small></td><td>{esc(p["price"]["conditions"])}</td><td>{ext(p["price"]["sourceUrl"],next(s["label"] for s in p["sources"] if s["url"]==p["price"]["sourceUrl"]))}<small>Consulté le 01/12/2026</small></td></tr>'
+        for p in DATA["places"]
+    )
+    credits = "".join(
+        f'<li id="photo-{p["id"]}"><div>{image(p["id"],sizes="180px")}</div><div><h3>{esc(p["lieu"])}</h3><p>Photographie : {esc(p["author"])}</p><p>{ext(p["sourceUrl"],"Page source")}{ext(p["licenseUrl"],p["license"])}</p><p class="small">{esc(p["modifications"])} Consultation : 01/12/2026.</p></div></li>'
+        for p in PHOTOS
+    )
+    return (
+        heading(
+            "Tarifs, sources & crédits",
+            "Le budget,<br>en toute clarté.",
+            "Les bons repères pour préparer une visite, avec les conditions, les sources et les auteurs des images.",
+        )
+        + f"""<div class="wrap section compact"><nav class="anchor-nav" aria-label="Dans cette page"><a href="#tableau">Tarifs</a><a href="#pratique">Informations pratiques</a><a href="#credits">Crédits photos</a><a href="#projet">Le projet</a></nav><aside class="notice"><strong>Des repères, pas des prix garantis.</strong><p>Les montants sont en FCFA / XAF. Un circuit, une entrée et une nuit d’hôtel ont des unités différentes. Les prix historiques sont signalés ; les autres montants doivent être confirmés auprès du prestataire.</p></aside><section id="tableau"><h2>Tarifs et conditions</h2><p>Le même relevé alimente les cartes, les détails et ce tableau. Sur petit écran, faites défiler le tableau horizontalement.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau des tarifs, défilement horizontal"><table><caption>Consultation documentaire : 1 décembre 2026 · pas de mise à jour automatique</caption><thead><tr><th scope="col">Lieu</th><th scope="col">Prix et unité</th><th scope="col">Ce que le prix couvre</th><th scope="col">Source et date</th></tr></thead><tbody>{rows}</tbody></table></div></section><section id="pratique" class="section"><p class="eyebrow">Avant la visite</p><h2>Des questions simples à poser.</h2><div class="practical-grid"><article><span class="step">01</span><h3>Confirmer l’accès</h3><p>Ouverture, point de rendez-vous, autorisations, accessibilité et état des accès : contactez le lieu avant de vous déplacer.</p></article><article><span class="step">02</span><h3>Préciser la prestation</h3><p>Demandez si le montant couvre l’entrée, le guide, le transport et les éventuels suppléments. Une activité technique nécessite un encadrement adapté.</p></article><article><span class="step">03</span><h3>Vérifier la situation</h3><p>Les conditions de déplacement évoluent selon les zones. Les fiches concernées signalent les recommandations consultées ; vérifiez leur actualité et les consignes locales.</p>{ext('https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite','Conseils aux voyageurs')}</article></div></section><section id="credits"><p class="eyebrow">Les images du voyage</p><h2>Des lieux réels. Des auteurs crédités.</h2><p>Photographies camerounaises téléchargées depuis Wikimedia Commons, conservées localement et optimisées. Pas d’image générée. Les licences restent celles de leurs auteurs, sans partenariat avec ce guide.</p><ul class="credit-list">{credits}</ul><p class="small">Polices : Manrope et Bebas Neue, SIL Open Font License ; icônes Phosphor, licence MIT. Licences incluses dans assets/fonts/ et assets/icons/. Les trois maquettes fournies servent de références de composition ; elles ne sont pas redistribuées comme des photographies du Cameroun.</p></section><section id="projet" class="section about-project"><div><p class="eyebrow">À propos du guide</p><h2>Le Cameroun,<br>à portée de découverte.</h2></div><div><p>Un projet conçu et réalisé par <strong>Frédéric Rayan Minlang Ngba</strong>, avec assistance IA, pour explorer le Cameroun et apprendre à construire un site web accessible, documenté et utile.</p><p>Ce guide indépendant ne vend aucun voyage. Il n’enregistre aucune réservation, n’utilise aucun compte visiteur et n’installe aucun outil de suivi. Les sites externes ont leurs propres conditions. Les horaires non vérifiés et les prix inconnus sont indiqués comme tels.</p><a class="text-link" href="https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/" target="_blank" rel="noopener noreferrer">Découvrir mon portfolio {icon('arrow-up-right')}</a></div></section></div>"""
+    )
+
+
+def detail():
+    return """<div id="detail-root" class="detail-root" aria-live="polite"><div class="page-heading wrap"><p class="eyebrow">Une destination à découvrir</p><h1>Choisissons un lieu.</h1><p id="detail-status">Chargement des informations…</p><a class="button primary" href="destinations.html">Explorer les destinations</a></div></div><noscript><p class="wrap notice">La fiche réutilisable nécessite JavaScript. Retrouvez toutes les images et les informations dans les destinations et le tableau des tarifs.</p></noscript><dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title"><div class="gallery-controls"><h2 id="gallery-title">Photographie du lieu</h2><button class="button secondary" data-close-gallery>Fermer</button></div><img id="gallery-image" alt=""><p id="gallery-caption"></p><div class="gallery-controls"><button class="button secondary" data-gallery-prev>Image précédente</button><button class="button secondary" data-gallery-next>Image suivante</button></div></dialog>"""
+
+
+if __name__ == "__main__":
+    for p in DATA["places"]:
+        assert p["image"] in P, p["id"]
+        assert all((ROOT / P[i]["fichier"]).is_file() for i in p["gallery"]), p["id"]
+    shell(
+        "index.html",
+        "Le Cameroun, tout un voyage",
+        "Explorez les villes et paysages du Cameroun : photos réelles, lieux documentés, tarifs et sources pour préparer votre visite.",
+        home(),
+        True,
+    )
+    shell(
+        "destinations.html",
+        "Destinations et lieux à découvrir",
+        "Cherchez un lieu au Cameroun et filtrez par ville, nature, plage, patrimoine ou activité.",
+        catalogue(),
+    )
+    shell(
+        "sejour.html",
+        "Séjour et sorties",
+        "Hôtels, restauration et pauses urbaines au Cameroun : des idées et des informations à confirmer auprès des lieux.",
+        catalogue(True),
+    )
+    shell(
+        "tarifs.html",
+        "Tarifs, sources et crédits",
+        "Tarifs en FCFA/XAF avec unités et conditions, sources datées et crédits des photographies du Cameroun.",
+        tarifs(),
+    )
+    shell(
+        "lieu.html",
+        "Découvrir un lieu",
+        "Une fiche de lieu, ses photographies, sa localisation, ses informations pratiques et les sources des tarifs.",
+        detail(),
+    )
+    print(f"5 pages produites · {len(L)} lieux · {len(P)} photographies.")

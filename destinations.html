@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cherchez un lieu au Cameroun et filtrez par ville, nature, plage, patrimoine ou activité.">
+<meta name="author" content="Frédéric Rayan Minlang Ngba">
+<meta name="theme-color" content="#101f2a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Destinations et lieux à découvrir">
+<meta property="og:description" content="Cherchez un lieu au Cameroun et filtrez par ville, nature, plage, patrimoine ou activité.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/assets/images/lobe.webp">
+<title>Destinations et lieux à découvrir | Cameroun Découverte</title>
+<link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="script.js">
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header ">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">
+<strong>Cameroun<span>Découverte.</span>
+</strong>
+</a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+<img class="icon" src="assets/icons/list.svg" width="20" height="20" alt="" aria-hidden="true">
+<span>Menu</span>
+</button>
+<nav id="main-nav" aria-label="Navigation principale">
+<a href="index.html">Accueil</a>
+<a href="destinations.html" aria-current="page">Destinations</a>
+<a href="sejour.html">Séjour & sorties</a>
+<a href="tarifs.html">Tarifs & sources</a>
+</nav>
+<a class="header-cta" href="destinations.html">Trouver une escapade <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</header>
+<main id="contenu" tabindex="-1">
+<div class="page-heading wrap">
+<p class="eyebrow">Les lieux à découvrir</p>
+<h1>Votre prochaine<br>découverte est ici.</h1>
+<p>Cherchez un lieu, choisissez une ville et combinez vos envies. Les localisations précisent ce qui se trouve en ville et dans ses environs.</p>
+</div>
+<section class="wrap catalogue-section" data-catalogue="all">
+<form class="filter-panel" id="search-form" action="destinations.html" role="search">
+<label class="search-field">Rechercher un lieu<input id="q" name="q" type="search" placeholder="Un lieu, une envie…" maxlength="120" autocomplete="off">
+</label>
+<label>Ville ou point de départ<select id="ville" name="ville">
+<option value="">Toutes les villes</option>
+<option value="Bafoussam">Bafoussam</option>
+<option value="Bertoua">Bertoua</option>
+<option value="Buéa">Buéa</option>
+<option value="Douala">Douala</option>
+<option value="Foumban">Foumban</option>
+<option value="Kribi">Kribi</option>
+<option value="Limbé">Limbé</option>
+<option value="Ngaoundéré">Ngaoundéré</option>
+<option value="Nkongsamba">Nkongsamba</option>
+<option value="Yaoundé">Yaoundé</option>
+<option value="Ébolowa">Ébolowa</option>
+</select>
+</label>
+<label>Votre envie<select id="categorie" name="categorie">
+<option value="">Toutes les envies</option>
+<option value="plage">Plage</option>
+<option value="nature">Nature</option>
+<option value="randonnee">Randonnée</option>
+<option value="rochers">Rochers &amp; escalade</option>
+<option value="foret">Forêt</option>
+<option value="faune">Observation de la faune</option>
+<option value="zoo">Zoo</option>
+<option value="parc">Parc &amp; jardin</option>
+<option value="restaurant">Gastronomie</option>
+<option value="hotel">Hôtel</option>
+<option value="shopping">Shopping</option>
+<option value="patrimoine">Patrimoine</option>
+<option value="cascade">Cascade</option>
+</select>
+</label>
+<button class="button primary" type="submit">Explorer <img class="icon" src="assets/icons/arrow-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</button>
+</form>
+<div class="results-toolbar">
+<p id="compteur" role="status" aria-live="polite">19 lieux à découvrir</p>
+<button class="text-link" id="reset-filters" type="button" hidden>Réinitialiser les filtres</button>
+</div>
+<noscript>
+<p class="notice">Toutes les fiches sont affichées. Les filtres combinés et les détails interactifs nécessitent JavaScript ; les tarifs et crédits restent consultables.</p>
+</noscript>
+<div class="place-grid">
+<article class="place-card" data-id="lobe">
+<a class="photo-link" href="lieu.html?id=lobe" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/lobe.webp" srcset="assets/images/lobe-640.webp 640w, assets/images/lobe.webp 1920w" sizes="(max-width: 700px) 100vw, 40vw" width="1920" height="1080" alt="Vue horizontale des chutes de la Lobé et de leur végétation à Kribi" loading="lazy" decoding="async">
+<span class="photo-tag">Cascade</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Kribi · Sud</p>
+<h3>
+<a href="lieu.html?id=lobe">Les chutes de la Lobé</a>
+</h3>
+<p class="card-description">L’eau douce rencontre l’Atlantique, dans un paysage de rochers et de végétation.</p>
+<div class="card-bottom">
+<p class="price">2 500 FCFA / personne</p>
+<a class="round-link" href="lieu.html?id=lobe" aria-label="Découvrir Les chutes de la Lobé">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="batanga">
+<a class="photo-link" href="lieu.html?id=batanga" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/batanga.webp" srcset="assets/images/batanga-640.webp 640w, assets/images/batanga.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Sable et végétation de la plage de Grand Batanga au bord de l’Atlantique" loading="lazy" decoding="async">
+<span class="photo-tag">Plage</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Kribi · Sud</p>
+<h3>
+<a href="lieu.html?id=batanga">Les plages de Grand Batanga</a>
+</h3>
+<p class="card-description">Une autre manière de découvrir le littoral kribien : marcher au bord de l’océan, prendre le temps et observer la côte.</p>
+<div class="card-bottom">
+<p class="price">6 000 FCFA / prestation à préciser</p>
+<a class="round-link" href="lieu.html?id=batanga" aria-label="Découvrir Les plages de Grand Batanga">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="mefou">
+<a class="photo-link" href="lieu.html?id=mefou" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/mefou.webp" srcset="assets/images/mefou-640.webp 640w, assets/images/mefou.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Chimpanzé du sanctuaire de la Méfou au Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Observation de la faune</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Yaoundé · Centre</p>
+<h3>
+<a href="lieu.html?id=mefou">Le sanctuaire de la Méfou</a>
+</h3>
+<p class="card-description">Une découverte de la forêt et des primates recueillis par Ape Action Africa.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=mefou" aria-label="Découvrir Le sanctuaire de la Méfou">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="zoo">
+<a class="photo-link" href="lieu.html?id=zoo" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/zoo.webp" srcset="assets/images/zoo-640.webp 640w, assets/images/zoo.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="640" alt="Entrée du parc zoo-botanique de Mvog-Betsi à Yaoundé" loading="lazy" decoding="async">
+<span class="photo-tag">Zoo</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Yaoundé · Centre</p>
+<h3>
+<a href="lieu.html?id=zoo">Le zoo de Mvog-Betsi</a>
+</h3>
+<p class="card-description">Une halte urbaine entre jardin botanique et découverte animale.</p>
+<div class="card-bottom">
+<p class="price">500 FCFA / adulte · repère 2025</p>
+<a class="round-link" href="lieu.html?id=zoo" aria-label="Découvrir Le zoo de Mvog-Betsi">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="mont">
+<a class="photo-link" href="lieu.html?id=mont" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/mont.webp" srcset="assets/images/mont-640.webp 640w, assets/images/mont.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="422" alt="Vue panoramique du mont Ngaoundéré et de son rocher sommital, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Randonnée</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Ngaoundéré · Adamaoua</p>
+<h3>
+<a href="lieu.html?id=mont">Le mont Ngaoundéré</a>
+</h3>
+<p class="card-description">Le relief rocheux qui marque l’horizon de Ngaoundéré donne à voir une autre géographie du Cameroun.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=mont" aria-label="Découvrir Le mont Ngaoundéré">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+<p class="access-label">Conditions de déplacement à vérifier</p>
+</div>
+</article>
+<article class="place-card" data-id="metche">
+<a class="photo-link" href="lieu.html?id=metche" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/metche.webp" srcset="assets/images/metche-640.webp 640w, assets/images/metche.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="795" alt="Cascade des chutes de la Métché dans la région de l’Ouest, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Cascade</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Bafoussam · Ouest</p>
+<h3>
+<a href="lieu.html?id=metche">Les chutes de la Métché</a>
+</h3>
+<p class="card-description">Une cascade à découvrir avec une attention particulière à son histoire.</p>
+<div class="card-bottom">
+<p class="price">Circuit dès 15 000 FCFA / personne</p>
+<a class="round-link" href="lieu.html?id=metche" aria-label="Découvrir Les chutes de la Métché">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="lobeke">
+<a class="photo-link" href="lieu.html?id=lobeke" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/lobeke.webp" srcset="assets/images/lobeke-640.webp 640w, assets/images/lobeke.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="720" alt="Clairière du parc national de Lobéké au cœur de la forêt tropicale" loading="lazy" decoding="async">
+<span class="photo-tag">Forêt</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Bertoua · Est</p>
+<h3>
+<a href="lieu.html?id=lobeke">Le parc national de Lobéké</a>
+</h3>
+<p class="card-description">Les clairières et la forêt de Lobéké font partie du Trinational de la Sangha, inscrit au patrimoine mondial.</p>
+<div class="card-bottom">
+<p class="price">Séjour sur devis</p>
+<a class="round-link" href="lieu.html?id=lobeke" aria-label="Découvrir Le parc national de Lobéké">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+<p class="access-label">Conditions de déplacement à vérifier</p>
+</div>
+</article>
+<article class="place-card" data-id="bertoua">
+<a class="photo-link" href="lieu.html?id=bertoua" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/bertoua.webp" srcset="assets/images/bertoua-640.webp 640w, assets/images/bertoua.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="785" alt="Entrée de la cathédrale Sainte-Famille de Bertoua, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Patrimoine</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Bertoua · Est</p>
+<h3>
+<a href="lieu.html?id=bertoua">La cathédrale Sainte-Famille</a>
+</h3>
+<p class="card-description">Une halte architecturale dans la capitale régionale de l’Est.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=bertoua" aria-label="Découvrir La cathédrale Sainte-Famille">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="nkolandom">
+<a class="photo-link" href="lieu.html?id=nkolandom" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/nkolandom.webp" srcset="assets/images/nkolandom-640.webp 640w, assets/images/nkolandom.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Rochers et collines boisées de Nkolandom près d’Ebolowa, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Rochers &amp; escalade</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Ébolowa · Sud</p>
+<h3>
+<a href="lieu.html?id=nkolandom">Les rochers et grottes de Nkolandom</a>
+</h3>
+<p class="card-description">Un paysage de grands rochers et de grottes, au sein du Centre touristique de Nkolandom.</p>
+<div class="card-bottom">
+<p class="price">Grottes : 1 500 FCFA / personne</p>
+<a class="round-link" href="lieu.html?id=nkolandom" aria-label="Découvrir Les rochers et grottes de Nkolandom">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="hotel">
+<a class="photo-link" href="lieu.html?id=hotel" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/hotel.webp" srcset="assets/images/hotel-640.webp 640w, assets/images/hotel.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="638" alt="Façade de l’hôtel Akwa Palace à Douala" loading="lazy" decoding="async">
+<span class="photo-tag">Hôtel</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Douala · Littoral</p>
+<h3>
+<a href="lieu.html?id=hotel">L’hôtel Akwa Palace</a>
+</h3>
+<p class="card-description">Une adresse du centre de Douala pour poser ses valises et rejoindre les quartiers commerçants.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=hotel" aria-label="Découvrir L’hôtel Akwa Palace">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="restaurant">
+<a class="photo-link" href="lieu.html?id=restaurant" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/restaurant.webp" srcset="assets/images/restaurant-640.webp 640w, assets/images/restaurant.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="720" alt="Terrasses des restaurants et tourne-dos face au littoral de Kribi" loading="lazy" decoding="async">
+<span class="photo-tag">Gastronomie</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Kribi · Sud</p>
+<h3>
+<a href="lieu.html?id=restaurant">Les tables et tourne-dos de Kribi</a>
+</h3>
+<p class="card-description">Prolonger une promenade par un repas : la photo documente des restaurants à Kribi.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer · selon le menu</p>
+<a class="round-link" href="lieu.html?id=restaurant" aria-label="Découvrir Les tables et tourne-dos de Kribi">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="mall">
+<a class="photo-link" href="lieu.html?id=mall" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/mall.webp" srcset="assets/images/mall-640.webp 640w, assets/images/mall.webp 960w" sizes="(max-width: 700px) 100vw, 40vw" width="960" height="540" alt="Façade et entrée du centre commercial Douala Grand Mall" loading="lazy" decoding="async">
+<span class="photo-tag">Shopping</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Douala · Littoral</p>
+<h3>
+<a href="lieu.html?id=mall">Le Douala Grand Mall</a>
+</h3>
+<p class="card-description">Une pause urbaine entre boutiques, restauration et loisirs.</p>
+<div class="card-bottom">
+<p class="price">Budget selon vos achats</p>
+<a class="round-link" href="lieu.html?id=mall" aria-label="Découvrir Le Douala Grand Mall">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="baleng">
+<a class="photo-link" href="lieu.html?id=baleng" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/baleng.webp" srcset="assets/images/baleng-640.webp 640w, assets/images/baleng.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="801" alt="Eau et végétation du lac de cratère Baleng près de Bafoussam, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Randonnée</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Bafoussam · Ouest</p>
+<h3>
+<a href="lieu.html?id=baleng">Le lac Baleng</a>
+</h3>
+<p class="card-description">Un lac de cratère pour changer de rythme dans les environs de Bafoussam.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=baleng" aria-label="Découvrir Le lac Baleng">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="foumban">
+<a class="photo-link" href="lieu.html?id=foumban" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/foumban.webp" srcset="assets/images/foumban-640.webp 640w, assets/images/foumban.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="906" alt="Façade en briques du palais du sultan des Bamoun à Foumban, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Patrimoine</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Foumban · Ouest</p>
+<h3>
+<a href="lieu.html?id=foumban">Le palais royal de Foumban</a>
+</h3>
+<p class="card-description">Une étape pour découvrir l’architecture du palais et le patrimoine du pays bamoun.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=foumban" aria-label="Découvrir Le palais royal de Foumban">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="ekom">
+<a class="photo-link" href="lieu.html?id=ekom" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/ekom.webp" srcset="assets/images/ekom-640.webp 640w, assets/images/ekom.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Les deux cascades des chutes d’Ekom-Nkam dans la forêt près de Melong, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Cascade</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Nkongsamba · Littoral</p>
+<h3>
+<a href="lieu.html?id=ekom">Les chutes d’Ekom-Nkam</a>
+</h3>
+<p class="card-description">Le fleuve Nkam et la forêt composent ici un grand paysage de cascade.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=ekom" aria-label="Découvrir Les chutes d’Ekom-Nkam">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+<p class="access-label">Conditions de déplacement à vérifier</p>
+</div>
+</article>
+<article class="place-card" data-id="mont-cameroun">
+<a class="photo-link" href="lieu.html?id=mont-cameroun" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/mont-cameroun.webp" srcset="assets/images/mont-cameroun-640.webp 640w, assets/images/mont-cameroun.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Versant du mont Cameroun sous un ciel bleu vu depuis Buea, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Randonnée</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Buéa · Sud-Ouest</p>
+<h3>
+<a href="lieu.html?id=mont-cameroun">Le mont Cameroun</a>
+</h3>
+<p class="card-description">Un massif volcanique emblématique du pays.</p>
+<div class="card-bottom">
+<p class="price">Circuit sur devis</p>
+<a class="round-link" href="lieu.html?id=mont-cameroun" aria-label="Découvrir Le mont Cameroun">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+<p class="access-label">Conditions de déplacement à vérifier</p>
+</div>
+</article>
+<article class="place-card" data-id="phare">
+<a class="photo-link" href="lieu.html?id=phare" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/phare.webp" srcset="assets/images/phare-640.webp 640w, assets/images/phare.webp 900w" sizes="(max-width: 700px) 100vw, 40vw" width="900" height="1200" alt="Le phare blanc et rouge de Kribi sous un ciel bleu, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Patrimoine</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Kribi · Sud</p>
+<h3>
+<a href="lieu.html?id=phare">Le phare de Kribi</a>
+</h3>
+<p class="card-description">Un repère de la côte pour une promenade architecturale à Kribi.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=phare" aria-label="Découvrir Le phare de Kribi">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+<article class="place-card" data-id="limbe">
+<a class="photo-link" href="lieu.html?id=limbe" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/limbe.webp" srcset="assets/images/limbe-640.webp 640w, assets/images/limbe.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="675" alt="Rivière et végétation du jardin botanique de Limbé, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Parc &amp; jardin</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Limbé · Sud-Ouest</p>
+<h3>
+<a href="lieu.html?id=limbe">Le jardin botanique de Limbé</a>
+</h3>
+<p class="card-description">Un jardin pour découvrir un autre visage végétal du littoral.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=limbe" aria-label="Découvrir Le jardin botanique de Limbé">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+<p class="access-label">Conditions de déplacement à vérifier</p>
+</div>
+</article>
+<article class="place-card" data-id="anastasie">
+<a class="photo-link" href="lieu.html?id=anastasie" tabindex="-1" aria-hidden="true">
+<img class="" src="assets/images/anastasie.webp" srcset="assets/images/anastasie-640.webp 640w, assets/images/anastasie.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Allée bordée d’arbres dans le bois Sainte-Anastasie de Yaoundé, Cameroun" loading="lazy" decoding="async">
+<span class="photo-tag">Parc &amp; jardin</span>
+</a>
+<div class="card-body">
+<p class="eyebrow">Yaoundé · Centre</p>
+<h3>
+<a href="lieu.html?id=anastasie">Le bois Sainte-Anastasie</a>
+</h3>
+<p class="card-description">Un espace végétalisé de la capitale pour envisager une pause entre deux découvertes urbaines.</p>
+<div class="card-bottom">
+<p class="price">Tarif à confirmer</p>
+<a class="round-link" href="lieu.html?id=anastasie" aria-label="Découvrir Le bois Sainte-Anastasie">
+<img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+</a>
+</div>
+</div>
+</article>
+</div>
+<div class="empty-state" id="no-results" hidden>
+<p class="eyebrow">Un autre chemin vous attend</p>
+<h2>Aucun lieu pour ces critères.</h2>
+<p>Essayez un nom plus court ou retirez la ville ou la catégorie. Certains lieux se trouvent dans les environs d’une ville.</p>
+<button class="button primary" type="button" data-reset>Voir tous les lieux</button>
+</div>
+<p class="catalogue-note">Un tarif manquant ne signifie pas que le lieu est gratuit. Relevé documentaire du 1 décembre 2026 ; consultez les conditions et les sources de chaque fiche.</p>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-top">
+<div>
+<a class="brand" href="index.html">
+<strong>Cameroun<span>Découverte.</span>
+</strong>
+</a>
+<p>Des paysages qui restent.<br>Des repères pour partir informé.</p>
+</div>
+<div>
+<h2>Explorer</h2>
+<a href="destinations.html">Destinations</a>
+<a href="sejour.html">Séjour & sorties</a>
+<a href="tarifs.html">Tarifs & sources</a>
+</div>
+<div>
+<h2>Le guide</h2>
+<a href="tarifs.html#projet">À propos du projet</a>
+<a href="tarifs.html#credits">Photographies & crédits</a>
+<a href="tarifs.html#pratique">Préparer sa visite</a>
+</div>
+<div>
+<h2>Imaginé et réalisé par</h2>
+<p>Frédéric Rayan<br>
+<strong>Minlang Ngba</strong>
+</p>
+<a href="https://minlangrayan-ship-i.github.io/rayan-minlang-portfolio/" target="_blank" rel="noopener noreferrer">Voir mon portfolio</a>
+</div>
+</div>
+<div class="wrap footer-bottom">
+<p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p>
+<p>Sources consultées le 1 décembre 2026.</p>
+</div>
+</footer>
+</body>
+</html>
