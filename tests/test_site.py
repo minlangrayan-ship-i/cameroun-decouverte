@@ -29,9 +29,12 @@ class Links(HTMLParser):
 
 class SiteTests(unittest.TestCase):
     def test_links_and_anchors(self):
-        pages = {p.name: Links(p.read_text("utf8")) for p in ROOT.glob("*.html")}
+        files = list(ROOT.glob("*.html")) + list((ROOT / "lieux").glob("*.html"))
+        pages = {
+            p.relative_to(ROOT).as_posix(): Links(p.read_text("utf8")) for p in files
+        }
         ids = {p["id"] for p in DATA["places"]}
-        self.assertEqual(len(pages), 5)
+        self.assertEqual(len(pages), 6 + len(DATA["places"]))
         for name, page in pages.items():
             self.assertEqual(len(page.ids), len(set(page.ids)), name)
             for href in page.links:

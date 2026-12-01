@@ -6,16 +6,24 @@
 <meta name="description" content="Explorez les villes et paysages du Cameroun : photos réelles, lieux documentés, tarifs et sources pour préparer votre visite.">
 <meta name="author" content="Frederic Rayan Minlang Ngba">
 <meta name="theme-color" content="#101f2a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com 'sha256-Kc7KDMhNvjIv/tpNgvnXJ++5XDHvfLTGJegD/kAY3L8='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://www.youtube.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://minlangrayan-ship-i.github.io/cameroun-decouverte/index.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Cameroun Découverte">
+<meta property="og:url" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/index.html">
 <meta property="og:title" content="Le Cameroun, tout un voyage">
 <meta property="og:description" content="Explorez les villes et paysages du Cameroun : photos réelles, lieux documentés, tarifs et sources pour préparer votre visite.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/assets/images/lobe.webp">
+<meta property="og:image" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/assets/images/ekom-video-poster.webp">
+<meta property="og:image:alt" content="Chutes d’Ekom-Nkam, saison des pluies">
+<meta name="twitter:card" content="summary_large_image">
 <title>Le Cameroun, tout un voyage | Cameroun Découverte</title>
 <link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Le Cameroun, tout un voyage", "description": "Explorez les villes et paysages du Cameroun : photos réelles, lieux documentés, tarifs et sources pour préparer votre visite.", "url": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/index.html", "inLanguage": "fr", "isPartOf": {"@type": "WebSite", "name": "Cameroun Découverte", "url": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/"}, "author": {"@type": "Person", "name": "Frederic Rayan Minlang Ngba", "url": "https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/"}}</script>
 <script type="module" src="script.js">
 </script>
 </head>
@@ -35,6 +43,7 @@
 <a href="index.html" aria-current="page">Accueil</a>
 <a href="destinations.html">Destinations</a>
 <a href="sejour.html">Séjour & sorties</a>
+<a href="preparer.html">Préparer</a>
 <a href="tarifs.html">Tarifs & sources</a>
 </nav>
 <a class="header-cta" href="destinations.html">Trouver une escapade <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
@@ -43,7 +52,9 @@
 </header>
 <main id="contenu" tabindex="-1">
 <section class="hero" aria-labelledby="hero-title">
-<img class="hero-photo" src="assets/images/lobe.webp" srcset="assets/images/lobe-640.webp 640w, assets/images/lobe.webp 1920w" sizes="(max-width: 540px) 1700px, 100vw" width="1920" height="1080" alt="Vue horizontale des chutes de la Lobé et de leur végétation à Kribi" fetchpriority="high" loading="eager" decoding="async">
+<img class="hero-photo" src="assets/images/ekom-video-poster.webp" srcset="assets/images/ekom-video-poster-640.webp 640w, assets/images/ekom-video-poster.webp 1280w" sizes="100vw" width="1280" height="720" alt="Chutes d’Ekom-Nkam entourées de forêt, filmées en septembre 2013" fetchpriority="high">
+<video id="hero-video" class="hero-video" muted loop playsinline preload="none" aria-hidden="true">
+</video>
 <div class="hero-shade">
 </div>
 <div class="wrap hero-inner">
@@ -60,7 +71,7 @@
 </div>
 </div>
 <div class="hero-previews">
-<a class="hero-preview" href="lieu.html?id=batanga">
+<a class="hero-preview" href="lieux/batanga.html">
 <img class="" src="assets/images/batanga.webp" srcset="assets/images/batanga-640.webp 640w, assets/images/batanga.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Sable et végétation de la plage de Grand Batanga au bord de l’Atlantique" loading="lazy" decoding="async">
 <span>
 <small>01 / Kribi</small>
@@ -68,7 +79,7 @@
 <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
 </span>
 </a>
-<a class="hero-preview" href="lieu.html?id=foumban">
+<a class="hero-preview" href="lieux/foumban.html">
 <img class="" src="assets/images/foumban.webp" srcset="assets/images/foumban-640.webp 640w, assets/images/foumban.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="906" alt="Façade en briques du palais du sultan des Bamoun à Foumban, Cameroun" loading="lazy" decoding="async">
 <span>
 <small>02 / Foumban</small>
@@ -78,7 +89,12 @@
 </a>
 </div>
 </div>
-<p class="hero-caption">À l’image : les chutes de la Lobé, Kribi. <a href="tarifs.html#photo-lobe">Crédit photographique</a>
+<div class="hero-media-control">
+<button id="video-toggle" type="button" class="video-toggle" hidden>Activer le paysage animé</button>
+<span id="video-status" class="sr-only" role="status">
+</span>
+</div>
+<p class="hero-caption">Ekom-Nkam · archive de septembre 2013. <a href="tarifs.html#credits-video">Image et vidéo : GuillaumeG</a>
 </p>
 </div>
 </section>
@@ -199,57 +215,57 @@
 </div>
 <div class="featured-grid">
 <article class="place-card" data-id="lobe">
-<a class="photo-link" href="lieu.html?id=lobe" tabindex="-1" aria-hidden="true">
+<a class="photo-link" href="lieux/lobe.html" tabindex="-1" aria-hidden="true">
 <img class="" src="assets/images/lobe.webp" srcset="assets/images/lobe-640.webp 640w, assets/images/lobe.webp 1920w" sizes="(max-width: 700px) 100vw, 40vw" width="1920" height="1080" alt="Vue horizontale des chutes de la Lobé et de leur végétation à Kribi" loading="lazy" decoding="async">
 <span class="photo-tag">Cascade</span>
 </a>
 <div class="card-body">
 <p class="eyebrow">Kribi · Sud</p>
 <h3>
-<a href="lieu.html?id=lobe">Les chutes de la Lobé</a>
+<a href="lieux/lobe.html">Les chutes de la Lobé</a>
 </h3>
 <p class="card-description">L’eau douce rencontre l’Atlantique, dans un paysage de rochers et de végétation.</p>
 <div class="card-bottom">
 <p class="price">2 500 FCFA / personne</p>
-<a class="round-link" href="lieu.html?id=lobe" aria-label="Découvrir Les chutes de la Lobé">
+<a class="round-link" href="lieux/lobe.html" aria-label="Découvrir Les chutes de la Lobé">
 <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
 </a>
 </div>
 </div>
 </article>
 <article class="place-card" data-id="nkolandom">
-<a class="photo-link" href="lieu.html?id=nkolandom" tabindex="-1" aria-hidden="true">
+<a class="photo-link" href="lieux/nkolandom.html" tabindex="-1" aria-hidden="true">
 <img class="" src="assets/images/nkolandom.webp" srcset="assets/images/nkolandom-640.webp 640w, assets/images/nkolandom.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="900" alt="Rochers et collines boisées de Nkolandom près d’Ebolowa, Cameroun" loading="lazy" decoding="async">
 <span class="photo-tag">Rochers &amp; escalade</span>
 </a>
 <div class="card-body">
 <p class="eyebrow">Ébolowa · Sud</p>
 <h3>
-<a href="lieu.html?id=nkolandom">Les rochers et grottes de Nkolandom</a>
+<a href="lieux/nkolandom.html">Les rochers et grottes de Nkolandom</a>
 </h3>
 <p class="card-description">Un paysage de grands rochers et de grottes, au sein du Centre touristique de Nkolandom.</p>
 <div class="card-bottom">
 <p class="price">Grottes : 1 500 FCFA / personne</p>
-<a class="round-link" href="lieu.html?id=nkolandom" aria-label="Découvrir Les rochers et grottes de Nkolandom">
+<a class="round-link" href="lieux/nkolandom.html" aria-label="Découvrir Les rochers et grottes de Nkolandom">
 <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
 </a>
 </div>
 </div>
 </article>
 <article class="place-card" data-id="baleng">
-<a class="photo-link" href="lieu.html?id=baleng" tabindex="-1" aria-hidden="true">
+<a class="photo-link" href="lieux/baleng.html" tabindex="-1" aria-hidden="true">
 <img class="" src="assets/images/baleng.webp" srcset="assets/images/baleng-640.webp 640w, assets/images/baleng.webp 1200w" sizes="(max-width: 700px) 100vw, 40vw" width="1200" height="801" alt="Eau et végétation du lac de cratère Baleng près de Bafoussam, Cameroun" loading="lazy" decoding="async">
 <span class="photo-tag">Randonnée</span>
 </a>
 <div class="card-body">
 <p class="eyebrow">Bafoussam · Ouest</p>
 <h3>
-<a href="lieu.html?id=baleng">Le lac Baleng</a>
+<a href="lieux/baleng.html">Le lac Baleng</a>
 </h3>
 <p class="card-description">Un lac de cratère pour changer de rythme dans les environs de Bafoussam.</p>
 <div class="card-bottom">
 <p class="price">Tarif à confirmer</p>
-<a class="round-link" href="lieu.html?id=baleng" aria-label="Découvrir Le lac Baleng">
+<a class="round-link" href="lieux/baleng.html" aria-label="Découvrir Le lac Baleng">
 <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
 </a>
 </div>
@@ -315,7 +331,7 @@
 <p class="eyebrow">Les chutes d’Ekom-Nkam · Littoral</p>
 <h2>Il y a des paysages<br>qu’on n’oublie pas.</h2>
 <p>Le Nkam, la forêt, la force de l’eau.<br>Découvrez le lieu et préparez une visite accompagnée.</p>
-<a class="button primary" href="lieu.html?id=ekom">Découvrir Ekom-Nkam <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
+<a class="button primary" href="lieux/ekom.html">Découvrir Ekom-Nkam <img class="icon" src="assets/icons/arrow-up-right.svg" width="20" height="20" alt="" aria-hidden="true">
 </a>
 <a class="image-credit" href="tarifs.html#photo-ekom">Photo et licence</a>
 </div>
@@ -329,6 +345,9 @@
 <p>Un billet d’entrée, un guide et une nuit d’hôtel ne couvrent pas les mêmes services. Retrouvez les unités, les conditions et les sources pour construire votre budget.</p>
 <a class="text-link" href="tarifs.html">Consulter les tarifs et les conseils <img class="icon" src="assets/icons/arrow-right.svg" width="20" height="20" alt="" aria-hidden="true">
 </a>
+<p>
+<a class="text-link" href="preparer.html">Composer une sortie et estimer les coûts →</a>
+</p>
 <p class="small">Guide indépendant créé par Frederic Rayan Minlang Ngba. Les disponibilités et les conditions se confirment auprès des lieux.</p>
 </div>
 </section>

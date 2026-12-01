@@ -1,6 +1,6 @@
 # Cameroun Découverte
 
-Un guide visuel indépendant du Cameroun, créé par **Frederic Rayan Minlang Ngba**, avec assistance IA. Site vitrine public, sans compte, sans réservation et sans outil de suivi.
+Un guide visuel indépendant du Cameroun, créé par **Frederic Rayan Minlang Ngba**, avec assistance IA. Site vitrine public, sans compte, sans réservation et sans outil de suivi interne. Le lecteur YouTube, activé volontairement, relève ensuite des conditions de YouTube.
 
 - Site : https://minlangrayan-ship-i.github.io/cameroun-decouverte/
 - LinkedIn : https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/
@@ -26,7 +26,16 @@ index.html                 Accueil immersif, villes, envies, sélection
 destinations.html          Catalogue complet et filtres combinables
 sejour.html                Hôtels, restauration et pauses urbaines
 tarifs.html                Tableau, conseils, sources et crédits
-lieu.html                  Fiche réutilisable : ?id=lobe
+lieu.html                  Ancienne fiche réutilisable : ?id=lobe
+lieux/*.html               19 fiches statiques indexables, générées
+preparer.html              Idées de sorties et calcul documentaire du budget
+data/preparation.json      Sélections préparées en Python, sans copie des prix
+data/medias.json           Vidéo de fond : fichiers, auteur, licence et couverture
+editorial/source-watch.json Configuration du suivi des sources, hors site publié
+scripts/catalogue.py       Validation, génération, sources et décisions éditoriales
+scripts/sections.py        Gabarits complémentaires du préparateur et des fiches
+planner.js / budget.js     Interface et calcul des unités dans le navigateur
+media.js                   Lecteurs au clic et paysage animé conditionnel
 style.css                  Design system, composants et responsive
 script.js                  Navigation, filtres, URL, fiches et galerie
 data/lieux.json            Source unique des informations des lieux
@@ -46,13 +55,13 @@ Le navigateur utilise seulement **HTML, CSS et JavaScript natif**. Python interv
 
 ## Pages et parcours
 
-- **Accueil** : chutes de la Lobé en grand format, deux aperçus de lieux, recherche par texte/ville/envie, six villes principales, sélection de trois lieux, huit entrées par envie, encart Ekom-Nkam et introduction aux informations pratiques. Les liens de ville et de catégorie préremplissent les filtres.
+- **Accueil** : Ekom-Nkam en grand format, avec image immédiate et boucle vidéo conditionnelle, deux aperçus de lieux, recherche par texte/ville/envie, six villes principales, sélection de trois lieux, huit entrées par envie, encart Ekom-Nkam et introduction aux informations pratiques. Les liens de ville et de catégorie préremplissent les filtres.
 - **Destinations** : 19 lieux au relevé initial. Recherche insensible aux accents et à la casse ; tous les mots cherchés doivent correspondre. Ville et catégorie se combinent avec le texte. Compteur, réinitialisation et état sans résultat. Les paramètres `q`, `ville`, `categorie` restent dans l'URL pour partager une recherche. Un critère inconnu produit un état sans résultat explicite.
 - **Séjour & sorties** : même logique pour les quatre fiches de séjour et de sorties urbaines. Le site oriente vers les sources et les prestataires ; il n'effectue pas de réservation.
 - **Lieu** : nom, photo, ville, région, localisation documentée, catégories, présentation, activités, points pratiques, tarif et conditions, sources datées, lien cartographique par nom et trois suggestions. Lobé possède deux photographies ; les autres fiches n'inventent pas de galerie supplémentaire. Agrandissement dans une boîte de dialogue : boutons, flèches du clavier, Échap et retour du focus.
 - **Tarifs & sources** : 19 lignes alimentées par les mêmes données que les cartes et les fiches ; tableau défilable sur téléphone, conseils pratiques, 20 photographies créditées et présentation du créateur.
 
-Les fiches inconnues ou incomplètes proposent un retour au catalogue. Une erreur de chargement JSON affiche un message explicite. Sans JavaScript, l'accueil, les cartes, le tableau et les crédits restent lisibles ; les filtres combinés, le menu déroulant mobile et les fiches dynamiques demandent JavaScript. Le pied de page conserve ses liens de navigation.
+Les fiches inconnues ou incomplètes proposent un retour au catalogue. Une erreur de chargement JSON affiche un message explicite. Sans JavaScript, l'accueil, les cartes, le tableau et les crédits restent lisibles ; les filtres combinés et le menu déroulant mobile demandent JavaScript. Les nouvelles fiches `lieux/*.html` sont entièrement lisibles sans JavaScript ; celui-ci ajoute les interactions de galerie et le lecteur au clic. Le pied de page conserve ses liens de navigation.
 
 ## Modifier les lieux et les tarifs
 
@@ -65,6 +74,7 @@ Les fiches inconnues ou incomplètes proposent un retour au catalogue. Une erreu
 7. Reconstruire avec Python 3.11 ou plus récent, puis tester :
 
 ```powershell
+python scripts/catalogue.py generate
 python scripts/build.py
 python -m unittest discover -s tests
 ```
@@ -73,7 +83,7 @@ Le générateur emploie la bibliothèque standard de Python ; aucun `pip install
 
 **Distinctions conservées** : l'offre ORTOC à partir de 15 000 FCFA/personne concerne un circuit à plusieurs lieux, minimum cinq personnes, pas le seul accès à la Métché. À Nkolandom, 1 500 FCFA/personne concerne les grottes ; l'escalade n'est pas incluse. Le relevé du zoo est historique, daté de 2025. Les 2 500 FCFA à la Lobé désignent une prestation de Kribi Paradise, pas un droit d'entrée officiel. Le prix de Grand Batanga conserve une unité non précisée par le prestataire. L'ancien montant hôtelier non reconfirmé n'est plus présenté comme actuel.
 
-Il n'y a pas de filtre de budget : une nuit, une prestation et une entrée ne sont pas directement comparables. Un montant inconnu ne signifie jamais gratuit.
+Le préparateur compare le budget à un **sous-total documentaire** calculé selon les unités ; il ne filtre pas les cartes du catalogue à partir de montants incomparables. Un montant inconnu ne signifie jamais gratuit. Une proposition sous le budget peut encore nécessiter des dépenses non chiffrées.
 
 ## Ajouter une photographie
 
@@ -108,14 +118,103 @@ Les résultats détaillés figurent dans [le bilan](docs/BILAN.md), [le rapport 
 
 Le dépôt public contient les sources lisibles, sans identifiant de déploiement ni clé API. La première version a été conservée dans un commit initial avant la refonte ; une copie séparée est également conservée sur la machine.
 
-Dans GitHub, **Settings → Pages → Source : GitHub Actions**. Le workflow `Publication Cameroun Découverte` se lance à chaque push sur `main` et manuellement. Il reconstruit les pages, exécute les tests Python et prépare un artefact limité aux cinq pages, au CSS, au JavaScript, aux deux fichiers JSON et aux ressources locales. Les caches privés, documents de travail, dépendances et tests ne sont pas publiés dans cet artefact.
+Dans GitHub, **Settings → Pages → Source : GitHub Actions**. Le workflow `Publication Cameroun Découverte` se lance à chaque push sur `main` et manuellement. Il reconstruit les pages, exécute les tests Python et prépare un artefact limité aux six pages principales, aux 19 fiches, au CSS, aux modules JavaScript, aux quatre JSON publics, au sitemap, à robots.txt et aux ressources locales. Les caches privés, documents de travail, dépendances et tests ne sont pas publiés dans cet artefact.
 
 Les autorisations du job de publication sont limitées à `contents: read`, `pages: write`, `id-token: write`. Les identifiants restent gérés par GitHub Actions. Aucun secret n'est nécessaire côté navigateur. Les chemins relatifs fonctionnent dans `/cameroun-decouverte/` et une recherche partageable ressemble à `destinations.html?ville=Kribi&categorie=plage`.
 
-Pour publier sous un autre nom, ajuster l'URL du site dans les métadonnées OG du générateur et dans cette documentation. GitHub Pages n'offre pas d'API de réservation : ne pas ajouter de faux formulaire d'envoi réussi.
+Pour publier sous un autre nom, ajuster `SITE` dans le générateur, l’URL canonique des anciennes fiches dans `script.js` et cette documentation. GitHub Pages n'offre pas d'API de réservation : ne pas ajouter de faux formulaire d'envoi réussi.
 
 ## Limites documentées
 
 Le catalogue est une sélection, pas un inventaire exhaustif du Cameroun. Beaucoup de lieux ne publient pas de prix ou d'horaires vérifiables. Certains liens cartographiques sont des recherches par nom, sans point d'entrée confirmé. Les visites, autorisations, disponibilités et conditions de déplacement se vérifient auprès des lieux et des sources actuelles. Les contenus ne sont pas mis à jour automatiquement.
 
-La fiche réutilisable nécessite JavaScript ; son aperçu social reste générique sur un hébergement purement statique. Le site ne propose ni paiement, ni réservation, ni avis inventé, ni partenariat revendiqué.
+L’ancienne route `lieu.html?id=...` nécessite JavaScript et désigne la fiche statique correspondante comme canonique. Les nouveaux liens utilisent les fiches `lieux/*.html`, avec descriptions, sources, métadonnées sociales et données structurées produites avant publication. Le site ne propose ni paiement, ni réservation, ni avis inventé, ni partenariat revendiqué.
+
+
+## Maintenance Python et contrôle éditorial
+
+Python 3.11+ et sa bibliothèque standard suffisent ; aucun serveur Python ne tourne sur GitHub Pages.
+
+```powershell
+python scripts/catalogue.py validate
+python scripts/catalogue.py sources
+python scripts/catalogue.py generate
+python scripts/build.py
+python -m unittest discover -s tests -v
+node tests/budget.mjs
+python scripts/prepare_site.py
+```
+
+- `validate` contrôle les identifiants, champs, catégories, références, chemins locaux, crédits, dates, coordonnées et unités. Rapport : `.runtime/reports/validation.json`. Une vérification de plus de 180 jours produit un avertissement ; une date future ou une anomalie structurelle bloque la génération.
+- `sources` consulte les sources configurées et autorisées par leurs règles robots. Trois pages disposent d’une extraction textuelle bornée ; les seize autres restent en contrôle manuel, faute d’API de prix documentée ou de structure suffisamment fiable. Les états `accessible`, `price_detected`, `potential_change`, `manual_review`, `unavailable` sont distincts. **HTTP 200 ne valide jamais un prix.** Les propositions conservent l’ancien montant, l’unité, les conditions, l’extrait détecté et la date. Historique horodaté dans `.runtime/reports/history/` ; aucune modification automatique du catalogue.
+- `generate` valide puis produit `data/preparation.json` : références des lieux, ville, catégories, ordre indicatif, raisons et limites. Pas de second catalogue de prix. `catalogueHash` identifie la version source.
+- `build` génère les pages statiques et le sitemap depuis les données centrales ; les textes et attributs HTML sont échappés.
+
+Pour examiner une proposition :
+
+```powershell
+python scripts/catalogue.py review --place batanga --decision approve_for_manual_edit --note "Montant, unité et inclusions vérifiés auprès du prestataire"
+```
+
+Cette commande **enregistre une décision**, sans changer le prix publié ni prétendre avoir effectué la vérification à votre place. Relire la source, documenter le contrôle puis modifier explicitement `data/lieux.json` si justifié. `reject` conserve une proposition refusée dans le rapport. La prochaine collecte archive d’abord son propre instantané ; conserver également les rapports de décisions utiles avant de remplacer le rapport courant.
+
+Ajouter une source : l’inscrire dans `sources` du lieu avec URL HTTPS et date de consultation, puis dans `editorial/source-watch.json` si un suivi est souhaité. Préférer une API publique ou des données structurées lorsqu’elles deviennent disponibles ; conserver `method: manual` sinon. Une extraction bornée exige `anchor`, `amountPattern` avec capture du montant, `expectedUnit` et éventuellement `unitPattern`. Une unité non détectée demande un examen humain. Les prestations incluses ne sont pas certifiées par une expression régulière.
+
+Le workflow manuel **Contrôle éditorial du catalogue** fournit les rapports en artefact GitHub Actions pendant 30 jours. Il n’écrit pas de commit et ne publie aucun nouveau prix. Son jeton n’a que la permission `contents: read`.
+
+## Préparer une sortie et calculer un budget
+
+Accès par **Préparer**, l’accueil ou « Ajouter à mon budget » sur une fiche. Critères : ville, envies, temps disponible, personnes, nuits, chambres et budget facultatif. Les sélections préparées par Python sont filtrées en JavaScript. Une idée côtière ordonne le phare, la Lobé et Grand Batanga du centre de Kribi vers le sud ; les autres idées sont des escales individuelles. Les lieux portant une alerte de déplacement ne sont pas automatiquement recommandés ; ils restent consultables et sélectionnables explicitement.
+
+Les coordonnées GPS et temps routiers ne sont actuellement pas suffisamment établis dans le catalogue. **La durée choisie est un objectif, pas une compatibilité garantie** : cette limite reste affichée sur chaque idée. Aucun kilométrage à vol d’oiseau n’est converti en temps de route.
+
+Calcul : `person` × personnes ; `group` une fois ; `activity` une fois par activité sélectionnée ; `room_night` × nuits × chambres. La capacité des chambres n’est pas supposée. Un circuit valide et éligible exclut les visites qu’il couvre pour éviter de les compter deux fois. Sous le minimum de participants, le montant reste non calculable. Les valeurs historiques sont séparées ; les montants inconnus, unités ambiguës et devis restent inconnus. Transport, restauration et suppléments sans données adaptées sont exclus, avec explication visible. Actuellement aucun coût hôtelier actuel n’est assez fiable pour produire un sous-total de nuits.
+
+## Ajouter une vidéo de présentation
+
+Dans `videos` de la fiche de `data/lieux.json`, ajouter :
+
+```json
+{
+  "youtubeId": "ovpmUgT0lhg",
+  "title": "KRIBI : DÉCOUVERTE DES CHUTES DE LA LOBÉ",
+  "author": "INFOS 237 NEWS",
+  "place": "lobe",
+  "publishedAt": "2024-05-31",
+  "description": "Présentation du paysage des chutes de la Lobé.",
+  "checkedAt": "2026-12-01"
+}
+```
+
+Vérifier le lieu réellement présenté, le titre et la chaîne auprès de YouTube ; `publishedAt` peut rester absent si inconnu. Le titre n’est pas repris comme une affirmation touristique du guide. Les trois vidéos retenues concernent la Lobé (2024), Ekom-Nkam (2021) et le palais de Foumban (2025). Leurs dates et leur caractère d’archives restent visibles.
+
+Avant le clic, seule une photographie locale créditée du lieu apparaît ; elle est explicitement distinguée d’une miniature extraite de la vidéo. Au clic : chargement unique de l’API officielle, lecteur `youtube-nocookie.com`, commandes natives, plein écran, titre accessible, sans lecture automatique. Le lien YouTube est toujours disponible. Les erreurs et refus d’intégration rétablissent l’aperçu avec un message et possibilité de réessayer. Aucun fichier YouTube n’est téléchargé ni redistribué.
+
+Référence : [API officielle du lecteur YouTube](https://developers.google.com/youtube/iframe_api_reference). Le mode d’intégration amélioré ne supprime pas les échanges avec YouTube après activation.
+
+## Paysage animé, performance et droits
+
+Le manifeste `data/medias.json` décrit le plan réel d’Ekom-Nkam filmé par **GuillaumeG le 18 septembre 2013**, [fichier source Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ekom_Nkam_01.webm), sous [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Le plan original dure **8,292 secondes** ; il n’a pas été artificiellement prolongé pour atteindre 10 à 20 secondes. Image extraite, son retiré, redimensionnement 1280 × 720 et compression ; adaptations sous la même licence. Crédits sur `tarifs.html#credits-video`.
+
+WebM : 410 283 octets ; MP4 H.264 : 614 166 octets. L’image WebP est immédiate. Aucun attribut `src` n’est placé sur `<video>` au chargement initial. JavaScript choisit un seul format après le chargement de la page, uniquement sur grand écran sans réduction des animations ni économie de données déclarée. Sur mobile, une activation volontaire reste possible. Pause/reprise, pause hors écran et onglet masqué ; modification des préférences : retour à l’image fixe et retrait de la source. Une erreur de lecture conserve l’image.
+
+Pour remplacer la vidéo, vérifier d’abord le lieu et la licence, conserver le fichier original et ses crédits, produire les variantes optimisées et leur image de couverture, puis mettre à jour le manifeste. Le transcodage n’est pas nécessaire à la construction du site ; FFmpeg n’est qu’un outil ponctuel de préparation des médias.
+
+## SEO et sécurité
+
+19 fiches préconstruites lisibles sans JavaScript, titres et descriptions propres, URL canoniques HTTPS, Open Graph, carte sociale, JSON-LD `WebPage`, `TouristAttraction` et fil d’Ariane. Aucun faux avis, prix garanti ou classement. `sitemap.xml` comporte 24 URL canoniques. Le `robots.txt` du projet est fourni ; sur GitHub Pages sous un sous-dossier, seuls les réglages robots à la racine du domaine ont autorité. Soumettre le sitemap dans une propriété Search Console autorisée est une action de suivi possible ; aucune indexation ou position n’est promise.
+
+La CSP restreint les ressources à l’origine du site et aux hôtes indispensables au lecteur officiel après activation. Le JSON-LD reçoit un hachage CSP. Pas de clé API, mot de passe ou identifiant de déploiement dans l’artefact public. Données dynamiques affichées par `textContent`, HTML généré échappé, URL externes HTTPS. Les originaux et outils privés restent dans `.runtime`, ignoré par Git et exclu de l’artefact. Le dépôt étant public, son code reste consultable et copiable.
+
+Références : [HTTPS GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https), [prévention DOM XSS OWASP](https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html).
+
+## Vérifier les ajouts
+
+Avec le serveur local lancé :
+
+```powershell
+npm run test:budget
+npm run test:ajouts
+```
+
+Les budgets Python et JavaScript sont comparés sur six cas communs, dont forfait, chambre, données inconnues, ancien tarif et circuit. Les tests navigateur vérifient les trois dimensions, le préparateur, les chargements vidéo conditionnels, les lecteurs officiels et le refus d’intégration simulé. Les captures réelles et limites sont répertoriées dans [le bilan des ajouts](docs/AJOUTS-PYTHON-VIDEOS.md).

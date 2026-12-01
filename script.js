@@ -1,4 +1,6 @@
 /* JavaScript natif, sans dépendance. Les pages et cartes restent de vrais liens HTML. */
+import { presentationVideos, setupBackground } from './media.js';
+import { setupPlanner } from './planner.js';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -219,7 +221,7 @@ function createPhoto(
   if (eager) img.fetchPriority = "high";
   return img;
 }
-const placeURL = (id) => `lieu.html?${new URLSearchParams({ id })}`;
+const placeURL = (id) => `lieux/${encodeURIComponent(id)}.html`;
 
 function relatedCard(place, categories, photos) {
   const article = element("article", "", "place-card");
@@ -305,7 +307,7 @@ function setupGallery(place, photos, container) {
 function renderDetail(data, photoData) {
   const root = $("#detail-root");
   if (!root) return;
-  const id = new URLSearchParams(location.search).get("id");
+  const id = new URLSearchParams(location.search).get("id") || root.dataset.id;
   const place = data.places.find((p) => p.id === id);
   if (!place) {
     root.replaceChildren();
@@ -330,6 +332,8 @@ function renderDetail(data, photoData) {
   const photos = new Map(photoData.map((photo) => [photo.id, photo]));
   document.title = `${place.name} | Cameroun Découverte`;
   $('meta[name="description"]').content = place.description;
+  $('link[rel="canonical"]').href = `https://minlangrayan-ship-i.github.io/cameroun-decouverte/lieux/${place.id}.html`;
+  $('meta[name="robots"]').content = 'index,follow';
   const wrap = element("div", "", "wrap");
   const breadcrumb = element("nav", "", "breadcrumbs");
   breadcrumb.setAttribute("aria-label", "Fil d’Ariane");
@@ -407,6 +411,8 @@ function renderDetail(data, photoData) {
     ),
   );
   setupGallery(place, photos, photoSection);
+  const videos = presentationVideos(place, mainPhoto);
+  if (videos) article.append(videos);
   const sourceList = element("ul", "", "source-list");
   place.sources.forEach((source) => {
     const item = element("li");
@@ -420,6 +426,7 @@ function renderDetail(data, photoData) {
   const aside = element("aside", "", "detail-aside");
   aside.setAttribute("aria-label", "Localisation et tarif");
   aside.append(
+    internalLink('Ajouter à mon budget', `preparer.html?lieu=${place.id}`, 'button secondary'),
     element("h2", "Préparer votre visite"),
     element("p", place.price.label, "detail-price"),
     element("p", "FCFA / XAF · franc CFA d’Afrique centrale", "small"),
@@ -529,3 +536,5 @@ async function initData() {
   }
 }
 initData();
+setupPlanner();
+setupBackground();

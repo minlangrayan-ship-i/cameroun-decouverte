@@ -1,0 +1,128 @@
+[
+  {
+    "placeId": "lobe",
+    "url": "https://www.kribiparadise.com/",
+    "method": "bounded_text",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source.",
+    "anchor": "Chutes de la Lobé",
+    "amountPattern": "([0-9][0-9\\s\\u00a0\\u202f]{1,10})\\s*(?:FCFA|F\\s*CFA|XAF)",
+    "expectedUnit": "personne",
+    "unitPattern": "/\\s*pers"
+  },
+  {
+    "placeId": "batanga",
+    "url": "https://www.kribiparadise.com/",
+    "method": "bounded_text",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source.",
+    "anchor": "Plages Grand Batanga",
+    "amountPattern": "([0-9][0-9\\s\\u00a0\\u202f]{1,10})\\s*(?:FCFA|F\\s*CFA|XAF)",
+    "expectedUnit": "prestation à préciser",
+    "unitPattern": null
+  },
+  {
+    "placeId": "mefou",
+    "url": "https://www.apeactionafrica.org/visit-our-sanctuary",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "zoo",
+    "url": "https://www.cameroon-tribune.cm/article.html/72025/fr.html/details_2",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "mont",
+    "url": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoundere.jpg",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "metche",
+    "url": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "lobeke",
+    "url": "https://whc.unesco.org/fr/list/1380",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "bertoua",
+    "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Bertoua.jpg",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "nkolandom",
+    "url": "https://ctnkolandom.cm/tarifs-des-attractions",
+    "method": "bounded_text",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source.",
+    "anchor": "Grottes",
+    "amountPattern": "([0-9][0-9\\s\\u00a0\\u202f]{1,10})\\s*(?:FCFA|F\\s*CFA|XAF)",
+    "expectedUnit": "personne / grottes",
+    "unitPattern": null
+  },
+  {
+    "placeId": "hotel",
+    "url": "https://hotel-akwa-palace.com/",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "restaurant",
+    "url": "https://commons.wikimedia.org/wiki/File:Restaurants_et_tourne-dos_de_Kribi.jpg",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "mall",
+    "url": "https://www.doualagrandmall.com/",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "baleng",
+    "url": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "foumban",
+    "url": "https://conseilregionalouest.cm/sites-touristiques-a-visiter-a-louest-cameroun/",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "ekom",
+    "url": "https://tourismeouestcameroun.com/detente-loisirs/randonnee-nature/",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "mont-cameroun",
+    "url": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_on_a_sunny_day_05.jpg",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "phare",
+    "url": "https://commons.wikimedia.org/wiki/File:Phare_de_KRIBI._08.jpg",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "limbe",
+    "url": "https://commons.wikimedia.org/wiki/File:A_River_through_the_limbe_Botanical_Garden_01.jpg",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  },
+  {
+    "placeId": "anastasie",
+    "url": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie_%C3%A0_Yaound%C3%A9.jpg",
+    "method": "manual",
+    "note": "Vérifier identité, unité, inclusions, date et conditions auprès de la source."
+  }
+]

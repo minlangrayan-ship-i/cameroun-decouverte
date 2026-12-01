@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01T18:36:23.075Z",
+  "results": [
+    {
+      "device": "desktop",
+      "conditions": "4 Mbit/s, latence 150 ms, processeur ralenti ×4, cache neuf",
+      "lcp": 1564,
+      "cls": 0.0035525559413580243,
+      "load": 2692.4000000953674,
+      "media": [
+        {
+          "name": "http://127.0.0.1:4189/assets/videos/ekom-nkam.webm",
+          "bytes": 410583
+        }
+      ]
+    },
+    {
+      "device": "mobile",
+      "conditions": "4 Mbit/s, latence 150 ms, processeur ralenti ×4, cache neuf",
+      "lcp": 1320,
+      "cls": 0.0006219479254676128,
+      "load": 2087.899999976158,
+      "media": []
+    }
+  ]
+}

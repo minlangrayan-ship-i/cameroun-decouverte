@@ -21,6 +21,7 @@
   --accent-dark: #865018;
   --wrap: 1320px;
 }
+
 * {
   box-sizing: border-box;
 }
@@ -1961,7 +1962,8 @@ td .icon {
     align-items: flex-start;
     gap: 4px;
   }
-  .hero .button, .hero .light-link {
+  .hero .button,
+  .hero .light-link {
     font-size: 0.8rem;
   }
 }
@@ -1978,5 +1980,332 @@ td .icon {
   .button:hover,
   .place-card:hover {
     transform: none;
+  }
+}
+
+/* Vidéo décorative : l'image reste dessous pendant le chargement ou en cas d'échec. */
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.hero-video.is-playing {
+  opacity: 1;
+}
+.hero-media-control {
+  margin-top: 24px;
+  min-height: 44px;
+}
+.video-toggle {
+  border: 1px solid #ffffff99;
+  border-radius: 30px;
+  background: #0b202ee6;
+  color: white;
+  padding: 10px 18px;
+  min-height: 44px;
+  font-size: 0.8rem;
+}
+.video-toggle:hover {
+  background: #24404d;
+}
+.video-frame {
+  aspect-ratio: 16/9;
+  position: relative;
+  background: var(--navy);
+  overflow: hidden;
+  border-radius: 16px;
+  margin: 18px 0;
+}
+.video-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+.video-preview {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  display: block;
+  color: white;
+  background: var(--navy);
+}
+.video-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.72;
+  transition: opacity 0.2s;
+}
+.video-preview:hover img {
+  opacity: 0.9;
+}
+.video-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #10232fec;
+  padding: 14px 22px;
+  border: 1px solid #ffffff99;
+  border-radius: 40px;
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+.video-card {
+  margin-top: 28px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+}
+.video-card > p {
+  margin-top: 12px;
+}
+.video-state {
+  min-height: 44px;
+}
+
+/* Le préparateur utilise des cartes éditoriales et garde les hypothèses près des chiffres. */
+.planner-layout {
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 42px;
+  align-items: start;
+  padding-bottom: 100px;
+}
+.planner-controls {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+  display: grid;
+  gap: 20px;
+}
+.planner-controls h2 {
+  font-size: 2rem;
+}
+.planner-controls label {
+  display: grid;
+  gap: 7px;
+  font-size: 0.83rem;
+  font-weight: 700;
+}
+.planner-controls select,
+.planner-controls input:not([type="checkbox"]) {
+  min-height: 46px;
+  padding: 10px;
+  border: 1px solid #b9c3c4;
+  border-radius: 9px;
+  color: var(--ink);
+  background: white;
+  width: 100%;
+  min-width: 0;
+}
+.planner-controls fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.planner-controls legend {
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+.interest-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.interest-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  font-weight: 500;
+}
+input[type="checkbox"] {
+  accent-color: #173f4a;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.number-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+#planner-status {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+#planner-results {
+  display: grid;
+  gap: 24px;
+}
+.idea-card {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+}
+.idea-card > img {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+}
+.idea-content {
+  padding: 26px;
+}
+.idea-content h2 {
+  font-size: 2.2rem;
+  margin-top: 12px;
+}
+.idea-content ol {
+  padding-left: 22px;
+  font-size: 0.9rem;
+}
+.idea-content > p:not(.eyebrow) {
+  font-size: 0.85rem;
+  margin-top: 14px;
+}
+.idea-content .button {
+  margin-top: 20px;
+}
+.idea-cost {
+  font-weight: 800;
+}
+.budget-panel {
+  background: var(--navy);
+  color: #f8faf8;
+  border-radius: 20px;
+  padding: 34px;
+  margin-top: 36px;
+  scroll-margin-top: 120px;
+}
+.budget-panel h2 {
+  font-size: 2.6rem;
+  margin: 14px 0 24px;
+}
+.budget-panel h3 {
+  font-size: 1rem;
+}
+.budget-panel .eyebrow {
+  color: var(--accent);
+}
+.budget-panel .small {
+  color: #dae2df;
+  font-size: 0.8rem;
+}
+.budget-panel .notice {
+  background: #243845;
+  border-color: #60737d;
+  color: #f8faf8;
+  margin-top: 20px;
+}
+.budget-panel .text-link {
+  color: var(--accent);
+}
+.budget-total {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 800;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.budget-line {
+  padding: 24px 0;
+  border-top: 1px solid #68757b;
+  display: grid;
+  gap: 10px;
+}
+.budget-line:first-of-type {
+  margin-top: 24px;
+}
+.budget-line p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+.budget-line button {
+  justify-self: start;
+}
+.planner-extra {
+  margin-top: 24px;
+  border: 1px solid var(--line);
+  padding: 22px;
+  border-radius: 14px;
+  background: white;
+}
+.planner-extra summary {
+  cursor: pointer;
+  font-weight: 800;
+  min-height: 34px;
+}
+#extra-places {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+#extra-places label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.85rem;
+  min-height: 36px;
+}
+@media (max-width: 1100px) {
+  .planner-layout {
+    grid-template-columns: 275px minmax(0, 1fr);
+    gap: 25px;
+  }
+  .idea-card {
+    grid-template-columns: 1fr;
+  }
+  .idea-card > img {
+    height: 240px;
+    min-height: 0;
+  }
+  .header-cta {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  .planner-layout {
+    grid-template-columns: 1fr;
+  }
+  .planner-controls {
+    padding: 22px;
+  }
+  .interest-options {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .budget-panel {
+    padding: 25px;
+  }
+  .video-card {
+    padding: 16px;
+  }
+}
+@media (max-width: 480px) {
+  .interest-options {
+    grid-template-columns: 1fr 1fr;
+  }
+  .idea-content {
+    padding: 22px;
+  }
+  .video-play {
+    font-size: 0.78rem;
+    padding: 12px 16px;
   }
 }

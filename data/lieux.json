@@ -58,7 +58,13 @@
         "unit": "personne",
         "label": "2 500 FCFA / personne",
         "conditions": "Prestation affichée par Kribi Paradise ; durée, transport et inclusions à confirmer. Ce n’est pas un droit d’entrée officiel.",
-        "sourceUrl": "https://www.kribiparadise.com/"
+        "sourceUrl": "https://www.kribiparadise.com/",
+        "basis": "person",
+        "kind": "service",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "lobe",
@@ -67,7 +73,19 @@
         "lobe-detail"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Chutes de la Lobé Kribi Cameroun"
+      "mapQuery": "Chutes de la Lobé Kribi Cameroun",
+      "coordinates": null,
+      "videos": [
+        {
+          "youtubeId": "ovpmUgT0lhg",
+          "title": "KRIBI : DÉCOUVERTE DES CHUTES DE LA LOBÉ",
+          "author": "INFOS 237 NEWS",
+          "place": "lobe",
+          "publishedAt": "2024-05-31",
+          "description": "Un reportage consacré aux chutes de la Lobé à Kribi ; utile pour découvrir leur paysage, sans valeur de tarif ou de conseil de baignade.",
+          "checkedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "batanga",
@@ -98,13 +116,19 @@
         }
       ],
       "price": {
-        "status": "published",
+        "status": "reconfirm",
         "amount": 6000,
         "currency": "XAF",
         "unit": "prestation à préciser",
         "label": "6 000 FCFA / prestation à préciser",
         "conditions": "Offre Grand Batanga du prestataire. L’unité exacte et les inclusions ne sont pas publiées clairement ; ce n’est pas le prix général d’accès à la plage.",
-        "sourceUrl": "https://www.kribiparadise.com/"
+        "sourceUrl": "https://www.kribiparadise.com/",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "batanga",
@@ -112,7 +136,9 @@
         "batanga"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Grand Batanga Cameroun"
+      "mapQuery": "Grand Batanga Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "mefou",
@@ -150,7 +176,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://www.apeactionafrica.org/visit-our-sanctuary"
+        "sourceUrl": "https://www.apeactionafrica.org/visit-our-sanctuary",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "mefou",
@@ -158,7 +190,9 @@
         "mefou"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Parc de la Méfou Cameroun"
+      "mapQuery": "Parc de la Méfou Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "zoo",
@@ -195,7 +229,15 @@
         "unit": "adulte",
         "label": "500 FCFA / adulte · repère 2025",
         "conditions": "Reportage du 04/08/2025 : adulte 500, élèves 300, photos +500 FCFA. Montants historiques, à reconfirmer ; aucune garantie de tarif actuel.",
-        "sourceUrl": "https://www.cameroon-tribune.cm/article.html/72025/fr.html/details_2"
+        "sourceUrl": "https://www.cameroon-tribune.cm/article.html/72025/fr.html/details_2",
+        "basis": "person",
+        "kind": "entry",
+        "includes": [],
+        "supplements": [
+          "Photographies : 500 XAF dans la source historique"
+        ],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "zoo",
@@ -203,7 +245,9 @@
         "zoo"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Zoo de Mvog-Betsi Yaoundé Cameroun"
+      "mapQuery": "Zoo de Mvog-Betsi Yaoundé Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "mont",
@@ -246,7 +290,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoundere.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoundere.jpg",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "mont",
@@ -255,7 +305,9 @@
       ],
       "checkedAt": "2026-12-01",
       "notice": "Dans les conseils français consultés, la Vina est déconseillée sauf raison impérative. Vérifier les recommandations applicables avant tout déplacement.",
-      "mapQuery": "Mont Ngaoundéré Cameroun"
+      "mapQuery": "Mont Ngaoundéré Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "metche",
@@ -292,7 +344,18 @@
         "unit": "personne / circuit",
         "label": "Circuit dès 15 000 FCFA / personne",
         "conditions": "Circuit ORTOC Bafoussam et environs, minimum cinq personnes, droits de visite et guide inclus. Transport à confirmer. Ce montant n’est pas le billet des seules chutes.",
-        "sourceUrl": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/"
+        "sourceUrl": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/",
+        "basis": "person",
+        "kind": "circuit",
+        "includes": [
+          "Visites du circuit et guide, selon ORTOC"
+        ],
+        "supplements": [],
+        "minimumParticipants": 5,
+        "covers": [
+          "metche",
+          "baleng"
+        ]
       },
       "group": "destination",
       "image": "metche",
@@ -300,7 +363,9 @@
         "metche"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Chutes de la Métché Cameroun"
+      "mapQuery": "Chutes de la Métché Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "lobeke",
@@ -344,7 +409,13 @@
         "unit": null,
         "label": "Séjour sur devis",
         "conditions": "Aucun prix unique d’entrée retenu. Demander un devis distinguant accès, guide, transport et séjour.",
-        "sourceUrl": "https://whc.unesco.org/fr/list/1380"
+        "sourceUrl": "https://whc.unesco.org/fr/list/1380",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "lobeke",
@@ -353,7 +424,9 @@
       ],
       "checkedAt": "2026-12-01",
       "notice": "L’axe Bertoua–Yokadouma traverse des zones déconseillées dans les conseils français consultés. Cette fiche est documentaire ; faire confirmer les conditions d’accès actuelles.",
-      "mapQuery": "Parc national de Lobéké Cameroun"
+      "mapQuery": "Parc national de Lobéké Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "bertoua",
@@ -388,7 +461,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Bertoua.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Bertoua.jpg",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "bertoua",
@@ -396,7 +475,9 @@
         "bertoua"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Cathédrale Sainte-Famille Bertoua Cameroun"
+      "mapQuery": "Cathédrale Sainte-Famille Bertoua Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "nkolandom",
@@ -434,7 +515,15 @@
         "unit": "personne / grottes",
         "label": "Grottes : 1 500 FCFA / personne",
         "conditions": "Visite des grottes : nationaux/touristes 1 500 FCFA, élèves/étudiants 1 000 FCFA. Escalade non incluse et non tarifée ici.",
-        "sourceUrl": "https://ctnkolandom.cm/tarifs-des-attractions"
+        "sourceUrl": "https://ctnkolandom.cm/tarifs-des-attractions",
+        "basis": "person",
+        "kind": "entry",
+        "includes": [
+          "Visite des grottes uniquement"
+        ],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "nkolandom",
@@ -442,7 +531,9 @@
         "nkolandom"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Centre touristique de Nkolandom Cameroun"
+      "mapQuery": "Centre touristique de Nkolandom Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "hotel",
@@ -477,7 +568,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://hotel-akwa-palace.com/"
+        "sourceUrl": "https://hotel-akwa-palace.com/",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "sejour",
       "image": "hotel",
@@ -485,7 +582,9 @@
         "hotel"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Akwa Palace Douala Cameroun"
+      "mapQuery": "Akwa Palace Douala Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "restaurant",
@@ -520,7 +619,13 @@
         "unit": null,
         "label": "Tarif à confirmer · selon le menu",
         "conditions": "Chaque établissement fixe ses prix ; aucune carte chiffrée vérifiée.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurants_et_tourne-dos_de_Kribi.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurants_et_tourne-dos_de_Kribi.jpg",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "sejour",
       "image": "restaurant",
@@ -528,7 +633,9 @@
         "restaurant"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Restaurants Kribi Cameroun"
+      "mapQuery": "Restaurants Kribi Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "mall",
@@ -565,7 +672,13 @@
         "unit": null,
         "label": "Budget selon vos achats",
         "conditions": "Achats, repas et loisirs facturés séparément. Aucun tarif général ne doit être déduit des prix des enseignes.",
-        "sourceUrl": "https://www.doualagrandmall.com/"
+        "sourceUrl": "https://www.doualagrandmall.com/",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "sejour",
       "image": "mall",
@@ -573,7 +686,9 @@
         "mall"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Douala Grand Mall Cameroun"
+      "mapQuery": "Douala Grand Mall Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "baleng",
@@ -615,7 +730,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/"
+        "sourceUrl": "https://tourismeouestcameroun.com/idees-sejours/decouverte-debafoussam-environs/",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "baleng",
@@ -623,7 +744,9 @@
         "baleng"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Lac Baleng Cameroun"
+      "mapQuery": "Lac Baleng Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "foumban",
@@ -659,7 +782,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://conseilregionalouest.cm/sites-touristiques-a-visiter-a-louest-cameroun/"
+        "sourceUrl": "https://conseilregionalouest.cm/sites-touristiques-a-visiter-a-louest-cameroun/",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "foumban",
@@ -667,7 +796,19 @@
         "foumban"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Palais royal de Foumban Cameroun"
+      "mapQuery": "Palais royal de Foumban Cameroun",
+      "coordinates": null,
+      "videos": [
+        {
+          "youtubeId": "drZRwdccyjw",
+          "title": "FOUMBAN ET SON PALAIS ROYAL REGION OUEST CAMEROUN",
+          "author": "TRAVEL YOURSELF AU TOUR DU MONDE",
+          "place": "foumban",
+          "publishedAt": "2025-05-06",
+          "description": "Une présentation du palais royal de Foumban et de son environnement patrimonial.",
+          "checkedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "ekom",
@@ -710,7 +851,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://tourismeouestcameroun.com/detente-loisirs/randonnee-nature/"
+        "sourceUrl": "https://tourismeouestcameroun.com/detente-loisirs/randonnee-nature/",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "ekom",
@@ -719,7 +866,19 @@
       ],
       "checkedAt": "2026-12-01",
       "notice": "Les conseils français consultés recommandent une visite en groupe et un départ avant la nuit. Vérifier la situation et l’organisation avant de partir.",
-      "mapQuery": "Chutes Ekom-Nkam Cameroun"
+      "mapQuery": "Chutes Ekom-Nkam Cameroun",
+      "coordinates": null,
+      "videos": [
+        {
+          "youtubeId": "jr42yEe-TQA",
+          "title": "Les CHUTES d' EKOM NKAM, 80m! 🇨🇲 PLUS GRANDES CHUTES du CAMEROUN, Film TARZAN tourné ici!😍",
+          "author": "Saintiche",
+          "place": "ekom",
+          "publishedAt": "2021-08-15",
+          "description": "Un récit de découverte des chutes d’Ekom-Nkam et de leur paysage. Archive : les accès et conditions actuels sont à vérifier séparément ; les affirmations du titre appartiennent à son auteur.",
+          "checkedAt": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "mont-cameroun",
@@ -761,7 +920,13 @@
         "unit": null,
         "label": "Circuit sur devis",
         "conditions": "Pas de prix confirmé. La possibilité même du déplacement doit être vérifiée avant tout devis.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_on_a_sunny_day_05.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_on_a_sunny_day_05.jpg",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "mont-cameroun",
@@ -770,7 +935,9 @@
       ],
       "checkedAt": "2026-12-01",
       "notice": "Le déplacement au mont Cameroun est déconseillé dans les conseils français consultés. Cette fiche ne recommande pas une ascension dans les conditions actuelles.",
-      "mapQuery": "Mont Cameroun Buéa Cameroun"
+      "mapQuery": "Mont Cameroun Buéa Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "phare",
@@ -805,7 +972,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phare_de_KRIBI._08.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phare_de_KRIBI._08.jpg",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "phare",
@@ -813,7 +986,9 @@
         "phare"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Phare de Kribi Cameroun"
+      "mapQuery": "Phare de Kribi Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "limbe",
@@ -855,7 +1030,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_River_through_the_limbe_Botanical_Garden_01.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_River_through_the_limbe_Botanical_Garden_01.jpg",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "destination",
       "image": "limbe",
@@ -864,7 +1045,9 @@
       ],
       "checkedAt": "2026-12-01",
       "notice": "Le Sud-Ouest est déconseillé sauf raison impérative dans les conseils français consultés. Vérifier les conditions applicables avant d’envisager une visite.",
-      "mapQuery": "Limbe Botanic Garden Cameroun"
+      "mapQuery": "Limbe Botanic Garden Cameroun",
+      "coordinates": null,
+      "videos": []
     },
     {
       "id": "anastasie",
@@ -900,7 +1083,13 @@
         "unit": null,
         "label": "Tarif à confirmer",
         "conditions": "Aucun montant actuel suffisamment établi. Confirmer l’accès, les horaires et les prestations avant la visite.",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie_%C3%A0_Yaound%C3%A9.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie_%C3%A0_Yaound%C3%A9.jpg",
+        "basis": null,
+        "kind": "unspecified",
+        "includes": [],
+        "supplements": [],
+        "minimumParticipants": 1,
+        "covers": []
       },
       "group": "sejour",
       "image": "anastasie",
@@ -908,7 +1097,10 @@
         "anastasie"
       ],
       "checkedAt": "2026-12-01",
-      "mapQuery": "Bois Sainte Anastasie Yaoundé Cameroun"
+      "mapQuery": "Bois Sainte Anastasie Yaoundé Cameroun",
+      "coordinates": null,
+      "videos": []
     }
-  ]
+  ],
+  "schemaVersion": 2
 }

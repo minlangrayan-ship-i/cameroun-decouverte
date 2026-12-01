@@ -1,0 +1,22 @@
+name: Contrôle éditorial du catalogue
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python scripts/catalogue.py validate
+      - run: python scripts/catalogue.py sources
+      - name: Conserver le rapport pour examen humain
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: controles-editoriaux
+          path: .runtime/reports
+          retention-days: 30

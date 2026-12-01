@@ -1,0 +1,27 @@
+{
+  "background": {
+    "id": "ekom-nkam",
+    "placeId": "ekom",
+    "title": "Chutes d’Ekom-Nkam, saison des pluies",
+    "author": "GuillaumeG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ekom_Nkam_01.webm",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "recordedAt": "2013-09-18",
+    "checkedAt": "2026-12-01",
+    "duration": 8.292,
+    "poster": "assets/images/ekom-video-poster.webp",
+    "posterSmall": "assets/images/ekom-video-poster-640.webp",
+    "sources": [
+      {
+        "src": "assets/videos/ekom-nkam.webm",
+        "type": "video/webm"
+      },
+      {
+        "src": "assets/videos/ekom-nkam.mp4",
+        "type": "video/mp4"
+      }
+    ],
+    "modifications": "Extrait original de 8,3 secondes, son supprimé, redimensionnement 1280 × 720, compression WebM et MP4 ; image de couverture extraite. Adaptations diffusées sous CC BY-SA 3.0."
+  }
+}

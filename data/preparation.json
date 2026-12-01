@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "catalogueHash": "9006143d59133fd99f995a21e4b7f8aa4a87fb35b6005db8388fc825be3c1580",
+  "generatedAt": "2026-12-01",
+  "ideas": [
+    {
+      "id": "lobe",
+      "city": "Kribi",
+      "placeIds": [
+        "lobe"
+      ],
+      "title": "Les chutes de la Lobé",
+      "categories": [
+        "cascade",
+        "nature"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "batanga",
+      "city": "Kribi",
+      "placeIds": [
+        "batanga"
+      ],
+      "title": "Les plages de Grand Batanga",
+      "categories": [
+        "plage",
+        "nature"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "mefou",
+      "city": "Yaoundé",
+      "placeIds": [
+        "mefou"
+      ],
+      "title": "Le sanctuaire de la Méfou",
+      "categories": [
+        "faune",
+        "foret",
+        "nature"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "zoo",
+      "city": "Yaoundé",
+      "placeIds": [
+        "zoo"
+      ],
+      "title": "Le zoo de Mvog-Betsi",
+      "categories": [
+        "zoo",
+        "parc",
+        "faune"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "metche",
+      "city": "Bafoussam",
+      "placeIds": [
+        "metche"
+      ],
+      "title": "Les chutes de la Métché",
+      "categories": [
+        "cascade",
+        "nature",
+        "patrimoine"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "bertoua",
+      "city": "Bertoua",
+      "placeIds": [
+        "bertoua"
+      ],
+      "title": "La cathédrale Sainte-Famille",
+      "categories": [
+        "patrimoine"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "nkolandom",
+      "city": "Ébolowa",
+      "placeIds": [
+        "nkolandom"
+      ],
+      "title": "Les rochers et grottes de Nkolandom",
+      "categories": [
+        "rochers",
+        "nature",
+        "patrimoine"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "baleng",
+      "city": "Bafoussam",
+      "placeIds": [
+        "baleng"
+      ],
+      "title": "Le lac Baleng",
+      "categories": [
+        "randonnee",
+        "nature"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "foumban",
+      "city": "Foumban",
+      "placeIds": [
+        "foumban"
+      ],
+      "title": "Le palais royal de Foumban",
+      "categories": [
+        "patrimoine"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "phare",
+      "city": "Kribi",
+      "placeIds": [
+        "phare"
+      ],
+      "title": "Le phare de Kribi",
+      "categories": [
+        "patrimoine"
+      ],
+      "duration": "flexible",
+      "durationVerified": false,
+      "reasons": [
+        "Lieu rattaché à la ville choisie.",
+        "Les catégories correspondent aux envies sélectionnées."
+      ],
+      "accessWarning": "Durée de visite et temps d'accès à confirmer. Cette idée ne constitue pas un itinéraire garanti."
+    },
+    {
+      "id": "cote-kribi",
+      "city": "Kribi",
+      "placeIds": [
+        "phare",
+        "lobe",
+        "batanga"
+      ],
+      "title": "Du phare aux paysages du littoral",
+      "categories": [
+        "patrimoine",
+        "cascade",
+        "plage",
+        "nature"
+      ],
+      "duration": "journee",
+      "durationVerified": false,
+      "reasons": [
+        "Un même littoral, du centre de Kribi vers le sud.",
+        "Ordre géographique indicatif ; vérifier les accès localement."
+      ],
+      "accessWarning": "Temps d'accès routiers et durée des visites non établis. Prévoir transport et organisation avec un prestataire."
+    }
+  ],
+  "methodology": "Correspondance de ville et catégories ; coûts issus du catalogue. Aucune durée routière déduite d'une distance à vol d'oiseau."
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minlangrayan-ship-i.github.io/cameroun-decouverte/sitemap.xml

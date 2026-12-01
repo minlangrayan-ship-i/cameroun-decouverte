@@ -2,7 +2,8 @@
 Les textes et attributs sont échappés : une donnée ne devient jamais du code HTML.
 """
 
-import json, html
+import json, html, hashlib, base64
+from sections import planner, static_detail
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -12,6 +13,8 @@ PHOTOS = json.loads((ROOT / "data/photos.json").read_text("utf8"))
 P = {p["id"]: p for p in PHOTOS}
 L = {p["id"]: p for p in DATA["places"]}
 C = DATA["categories"]
+SITE = "https://minlangrayan-ship-i.github.io/cameroun-decouverte/"
+MEDIA = json.loads((ROOT / "data/medias.json").read_text("utf8"))["background"]
 
 
 def esc(value):
@@ -41,7 +44,7 @@ def image(id, cls="", eager=False, sizes="(max-width: 700px) 100vw, 40vw"):
 
 
 def link(id):
-    return "lieu.html?" + urlencode({"id": id})
+    return "lieux/" + id + ".html"
 
 
 def ext(url, label):
@@ -53,10 +56,13 @@ def card(p):
 
 
 def header(active, immersive=False):
+    if active.startswith("lieux/"):
+        active = "destinations.html"
     items = [
         ("index.html", "Accueil"),
         ("destinations.html", "Destinations"),
         ("sejour.html", "Séjour & sorties"),
+        ("preparer.html", "Préparer"),
         ("tarifs.html", "Tarifs & sources"),
     ]
     links = "".join(
@@ -72,11 +78,63 @@ def footer():
     return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="sejour.html">Séjour & sorties</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frederic Rayan<br><strong>Minlang Ngba</strong></p><a href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Sources consultées le 1 décembre 2026.</p></div></footer>"""
 
 
-def shell(filename, title, description, body, immersive=False):
+def shell(filename, title, description, body, immersive=False, place=None):
+    canonical = SITE + filename
+    structured = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": title,
+        "description": description,
+        "url": canonical,
+        "inLanguage": "fr",
+        "isPartOf": {"@type": "WebSite", "name": "Cameroun Découverte", "url": SITE},
+        "author": {
+            "@type": "Person",
+            "name": "Frederic Rayan Minlang Ngba",
+            "url": "https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/",
+        },
+    }
+    photo = P[place["image"]]["fichier"] if place else MEDIA["poster"]
+    if place:
+        structured["mainEntity"] = {
+            "@type": "TouristAttraction",
+            "name": place["name"],
+            "description": place["description"],
+            "image": SITE + photo,
+            "address": {
+                "@type": "PostalAddress",
+                "description": place["location"],
+                "addressRegion": place["region"],
+                "addressCountry": "CM",
+            },
+        }
+        structured["breadcrumb"] = {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Accueil", "item": SITE},
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Destinations",
+                    "item": SITE + "destinations.html",
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": place["name"],
+                    "item": canonical,
+                },
+            ],
+        }
+    ld = json.dumps(structured, ensure_ascii=False).replace("<", "\\u003c")
+    digest = base64.b64encode(hashlib.sha256(ld.encode()).digest()).decode()
+    csp = f"default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com 'sha256-{digest}'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://www.youtube.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    base = '<base href="../">' if filename.startswith("lieux/") else ""
     page = f"""<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{esc(description)}"><meta name="author" content="Frederic Rayan Minlang Ngba"><meta name="theme-color" content="#101f2a"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:image" content="https://minlangrayan-ship-i.github.io/cameroun-decouverte/assets/images/lobe.webp"><title>{esc(title)} | Cameroun Découverte</title><link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><script type="module" src="script.js"></script></head><body>{header(filename,immersive)}<main id="contenu" tabindex="-1">{body}</main>{footer()}</body></html>"""
-    # Une balise par ligne facilite l'inspection du HTML généré pendant l'apprentissage.
-    (ROOT / filename).write_text(page.replace("><", ">\n<") + "\n", "utf8")
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{base}<meta name="description" content="{esc(description)}"><meta name="author" content="Frederic Rayan Minlang Ngba"><meta name="theme-color" content="#101f2a"><meta http-equiv="Content-Security-Policy" content="{csp}"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="{'noindex,follow' if filename=='lieu.html' else 'index,follow'}"><link rel="canonical" href="{canonical}"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Cameroun Découverte"><meta property="og:url" content="{canonical}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:image" content="{SITE+photo}"><meta property="og:image:alt" content="{esc(place['name'] if place else MEDIA['title'])}"><meta name="twitter:card" content="summary_large_image"><title>{esc(title)} | Cameroun Découverte</title><link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><script type="application/ld+json">{ld}</script><script type="module" src="script.js"></script></head><body>{header(filename,immersive)}<main id="contenu" tabindex="-1">{body}</main>{footer()}</body></html>"""
+    output = ROOT / filename
+    output.parent.mkdir(exist_ok=True)
+    output.write_text(page.replace("><", ">\n<") + "\n", "utf8")
 
 
 def filters(group=False):
@@ -124,12 +182,12 @@ def home():
         f'<a class="envie" href="destinations.html?categorie={cat}">{image(photo)}<span>{label}</span>{icon("arrow-up-right")}</a>'
         for cat, photo, label in envies
     )
-    return f"""<section class="hero" aria-labelledby="hero-title">{image('lobe','hero-photo',True,'100vw')}<div class="hero-shade"></div><div class="wrap hero-inner"><p class="eyebrow hero-kicker">Un pays. Des mondes à découvrir.</p><h1 id="hero-title">CAMEROUN</h1><div class="hero-lower"><div class="hero-copy"><p class="hero-tagline">Laissez-vous<br>surprendre.</p><p>Le souffle de l’Atlantique, la fraîcheur des hauts plateaux, l’énergie des villes. Votre prochaine découverte commence ici.</p><div class="actions"><a class="button primary" href="destinations.html">Explorer les destinations {icon('arrow-up-right')}</a><a class="light-link" href="sejour.html">Des idées de sorties</a></div></div><div class="hero-previews">{previews}</div></div><p class="hero-caption">À l’image : les chutes de la Lobé, Kribi. <a href="tarifs.html#photo-lobe">Crédit photographique</a></p></div></section><div class="wrap floating-search">{filters()}</div>
+    return f"""<section class="hero" aria-labelledby="hero-title"><img class="hero-photo" src="{MEDIA['poster']}" srcset="{MEDIA['posterSmall']} 640w, {MEDIA['poster']} 1280w" sizes="100vw" width="1280" height="720" alt="Chutes d’Ekom-Nkam entourées de forêt, filmées en septembre 2013" fetchpriority="high"><video id="hero-video" class="hero-video" muted loop playsinline preload="none" aria-hidden="true"></video><div class="hero-shade"></div><div class="wrap hero-inner"><p class="eyebrow hero-kicker">Un pays. Des mondes à découvrir.</p><h1 id="hero-title">CAMEROUN</h1><div class="hero-lower"><div class="hero-copy"><p class="hero-tagline">Laissez-vous<br>surprendre.</p><p>Le souffle de l’Atlantique, la fraîcheur des hauts plateaux, l’énergie des villes. Votre prochaine découverte commence ici.</p><div class="actions"><a class="button primary" href="destinations.html">Explorer les destinations {icon('arrow-up-right')}</a><a class="light-link" href="sejour.html">Des idées de sorties</a></div></div><div class="hero-previews">{previews}</div></div><div class="hero-media-control"><button id="video-toggle" type="button" class="video-toggle" hidden>Activer le paysage animé</button><span id="video-status" class="sr-only" role="status"></span></div><p class="hero-caption">Ekom-Nkam · archive de septembre 2013. <a href="tarifs.html#credits-video">Image et vidéo : GuillaumeG</a></p></div></section><div class="wrap floating-search">{filters()}</div>
  <section class="wrap section" aria-labelledby="villes"><div class="section-heading"><div><p class="eyebrow">Les premières escales</p><h2 id="villes">Six villes.<br>Mille façons de les vivre.</h2></div><p>Du littoral aux reliefs de l’Adamaoua : choisissez une ville, puis découvrez ses lieux et ses environs.</p></div><div class="city-grid">{citycards}</div></section>
  <section class="featured-section section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Le détour en vaut la peine</p><h2>Des lieux qui donnent<br>envie de partir.</h2></div><a class="text-link" href="destinations.html">Toutes les destinations {icon('arrow-right')}</a></div><div class="featured-grid">{''.join(card(L[id]) for id in ['lobe','nkolandom','baleng'])}</div></div></section>
  <section class="wrap section" aria-labelledby="envies"><div class="section-heading"><div><p class="eyebrow">Suivez votre envie</p><h2 id="envies">Quel voyage vous ressemble ?</h2></div><p>Une promenade, un paysage, une bonne table.<br>Explorez à votre rythme.</p></div><div class="envies-grid">{enviecards}</div></section>
  <section class="experience">{image('ekom','experience-photo',False,'100vw')}<div class="wrap experience-copy"><p class="eyebrow">Les chutes d’Ekom-Nkam · Littoral</p><h2>Il y a des paysages<br>qu’on n’oublie pas.</h2><p>Le Nkam, la forêt, la force de l’eau.<br>Découvrez le lieu et préparez une visite accompagnée.</p><a class="button primary" href="{link('ekom')}">Découvrir Ekom-Nkam {icon('arrow-up-right')}</a><a class="image-credit" href="tarifs.html#photo-ekom">Photo et licence</a></div></section>
- <section class="wrap section practical-intro"><div><p class="eyebrow">L’envie de partir, les repères en plus</p><h2>Un beau voyage<br>se prépare aussi.</h2></div><div><p>Un billet d’entrée, un guide et une nuit d’hôtel ne couvrent pas les mêmes services. Retrouvez les unités, les conditions et les sources pour construire votre budget.</p><a class="text-link" href="tarifs.html">Consulter les tarifs et les conseils {icon('arrow-right')}</a><p class="small">Guide indépendant créé par Frederic Rayan Minlang Ngba. Les disponibilités et les conditions se confirment auprès des lieux.</p></div></section>"""
+ <section class="wrap section practical-intro"><div><p class="eyebrow">L’envie de partir, les repères en plus</p><h2>Un beau voyage<br>se prépare aussi.</h2></div><div><p>Un billet d’entrée, un guide et une nuit d’hôtel ne couvrent pas les mêmes services. Retrouvez les unités, les conditions et les sources pour construire votre budget.</p><a class="text-link" href="tarifs.html">Consulter les tarifs et les conseils {icon('arrow-right')}</a><p><a class="text-link" href="preparer.html">Composer une sortie et estimer les coûts →</a></p><p class="small">Guide indépendant créé par Frederic Rayan Minlang Ngba. Les disponibilités et les conditions se confirment auprès des lieux.</p></div></section>"""
 
 
 def catalogue(sejour=False):
@@ -168,7 +226,7 @@ def tarifs():
             "Le budget,<br>en toute clarté.",
             "Les bons repères pour préparer une visite, avec les conditions, les sources et les auteurs des images.",
         )
-        + f"""<div class="wrap section compact"><nav class="anchor-nav" aria-label="Dans cette page"><a href="#tableau">Tarifs</a><a href="#pratique">Informations pratiques</a><a href="#credits">Crédits photos</a><a href="#projet">Le projet</a></nav><aside class="notice"><strong>Des repères, pas des prix garantis.</strong><p>Les montants sont en FCFA / XAF. Un circuit, une entrée et une nuit d’hôtel ont des unités différentes. Les prix historiques sont signalés ; les autres montants doivent être confirmés auprès du prestataire.</p></aside><section id="tableau"><h2>Tarifs et conditions</h2><p>Le même relevé alimente les cartes, les détails et ce tableau. Sur petit écran, faites défiler le tableau horizontalement.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau des tarifs, défilement horizontal"><table><caption>Consultation documentaire : 1 décembre 2026 · pas de mise à jour automatique</caption><thead><tr><th scope="col">Lieu</th><th scope="col">Prix et unité</th><th scope="col">Ce que le prix couvre</th><th scope="col">Source et date</th></tr></thead><tbody>{rows}</tbody></table></div></section><section id="pratique" class="section"><p class="eyebrow">Avant la visite</p><h2>Des questions simples à poser.</h2><div class="practical-grid"><article><span class="step">01</span><h3>Confirmer l’accès</h3><p>Ouverture, point de rendez-vous, autorisations, accessibilité et état des accès : contactez le lieu avant de vous déplacer.</p></article><article><span class="step">02</span><h3>Préciser la prestation</h3><p>Demandez si le montant couvre l’entrée, le guide, le transport et les éventuels suppléments. Une activité technique nécessite un encadrement adapté.</p></article><article><span class="step">03</span><h3>Vérifier la situation</h3><p>Les conditions de déplacement évoluent selon les zones. Les fiches concernées signalent les recommandations consultées ; vérifiez leur actualité et les consignes locales.</p>{ext('https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite','Conseils aux voyageurs')}</article></div></section><section id="credits"><p class="eyebrow">Les images du voyage</p><h2>Des lieux réels. Des auteurs crédités.</h2><p>Photographies camerounaises téléchargées depuis Wikimedia Commons, conservées localement et optimisées. Pas d’image générée. Les licences restent celles de leurs auteurs, sans partenariat avec ce guide.</p><ul class="credit-list">{credits}</ul><p class="small">Polices : Manrope et Bebas Neue, SIL Open Font License ; icônes Phosphor, licence MIT. Licences incluses dans assets/fonts/ et assets/icons/. Les trois maquettes fournies servent de références de composition ; elles ne sont pas redistribuées comme des photographies du Cameroun.</p></section><section id="projet" class="section about-project"><div><p class="eyebrow">À propos du guide</p><h2>Le Cameroun,<br>à portée de découverte.</h2></div><div><p>Un projet conçu et réalisé par <strong>Frederic Rayan Minlang Ngba</strong>, avec assistance IA, pour explorer le Cameroun et apprendre à construire un site web accessible, documenté et utile.</p><p>Ce guide indépendant ne vend aucun voyage. Il n’enregistre aucune réservation, n’utilise aucun compte visiteur et n’installe aucun outil de suivi. Les sites externes ont leurs propres conditions. Les horaires non vérifiés et les prix inconnus sont indiqués comme tels.</p><a class="text-link" href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Découvrir mon profil LinkedIn {icon('arrow-up-right')}</a></div></section></div>"""
+        + f"""<div class="wrap section compact"><nav class="anchor-nav" aria-label="Dans cette page"><a href="#tableau">Tarifs</a><a href="#pratique">Informations pratiques</a><a href="#credits">Crédits photos</a><a href="#projet">Le projet</a></nav><aside class="notice"><strong>Des repères, pas des prix garantis.</strong><p>Les montants sont en FCFA / XAF. Un circuit, une entrée et une nuit d’hôtel ont des unités différentes. Les prix historiques sont signalés ; les autres montants doivent être confirmés auprès du prestataire.</p></aside><section id="tableau"><h2>Tarifs et conditions</h2><p>Le même relevé alimente les cartes, les détails et ce tableau. Sur petit écran, faites défiler le tableau horizontalement.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Tableau des tarifs, défilement horizontal"><table><caption>Consultation documentaire : 1 décembre 2026 · pas de mise à jour automatique</caption><thead><tr><th scope="col">Lieu</th><th scope="col">Prix et unité</th><th scope="col">Ce que le prix couvre</th><th scope="col">Source et date</th></tr></thead><tbody>{rows}</tbody></table></div></section><section id="pratique" class="section"><p class="eyebrow">Avant la visite</p><h2>Des questions simples à poser.</h2><div class="practical-grid"><article><span class="step">01</span><h3>Confirmer l’accès</h3><p>Ouverture, point de rendez-vous, autorisations, accessibilité et état des accès : contactez le lieu avant de vous déplacer.</p></article><article><span class="step">02</span><h3>Préciser la prestation</h3><p>Demandez si le montant couvre l’entrée, le guide, le transport et les éventuels suppléments. Une activité technique nécessite un encadrement adapté.</p></article><article><span class="step">03</span><h3>Vérifier la situation</h3><p>Les conditions de déplacement évoluent selon les zones. Les fiches concernées signalent les recommandations consultées ; vérifiez leur actualité et les consignes locales.</p>{ext('https://www.diplomatie.gouv.fr/fr/information-par-pays/cameroun/conseils-aux-voyageurs-securite','Conseils aux voyageurs')}</article></div></section><section id="credits"><p class="eyebrow">Les images du voyage</p><h2>Des lieux réels. Des auteurs crédités.</h2><p>Photographies camerounaises téléchargées depuis Wikimedia Commons, conservées localement et optimisées. Pas d’image générée. Les licences restent celles de leurs auteurs, sans partenariat avec ce guide.</p><ul class="credit-list">{credits}</ul><p class="small">Polices : Manrope et Bebas Neue, SIL Open Font License ; icônes Phosphor, licence MIT. Licences incluses dans assets/fonts/ et assets/icons/. Les trois maquettes fournies servent de références de composition ; elles ne sont pas redistribuées comme des photographies du Cameroun.</p></section><section id="credits-video" class="section"><p class="eyebrow">Le paysage en mouvement</p><h2>Une archive d’Ekom-Nkam.</h2><p>Vidéo et image de couverture : GuillaumeG · 18 septembre 2013 · {ext(MEDIA['sourceUrl'],'Fichier original sur Wikimedia Commons')} · {ext(MEDIA['licenseUrl'],MEDIA['license'])}</p><p>{esc(MEDIA['modifications'])}</p><p>Cette archive illustre le paysage, pas les conditions d’accès actuelles. Boucle de 8,3 secondes, plus courte que les 10 à 20 secondes envisagées afin de conserver le plan original. Sur mobile, en économie de données ou avec réduction des animations, le fichier vidéo n’est pas téléchargé sans activation volontaire.</p><h3>Vidéos de présentation YouTube</h3><p>Le lecteur officiel est chargé uniquement à votre demande. Avant votre clic, l’aperçu est une photo locale du lieu, pas une image extraite de la vidéo. YouTube applique ses propres conditions et règles de confidentialité après activation ; les vidéos restent la propriété de leurs auteurs.</p></section><section id="projet" class="section about-project"><div><p class="eyebrow">À propos du guide</p><h2>Le Cameroun,<br>à portée de découverte.</h2></div><div><p>Un projet conçu et réalisé par <strong>Frederic Rayan Minlang Ngba</strong>, avec assistance IA, pour explorer le Cameroun et apprendre à construire un site web accessible, documenté et utile.</p><p>Ce guide indépendant ne vend aucun voyage. Il n’enregistre aucune réservation, n’utilise aucun compte visiteur et n’installe aucun outil de suivi. Les sites externes ont leurs propres conditions. Les horaires non vérifiés et les prix inconnus sont indiqués comme tels.</p><a class="text-link" href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Découvrir mon profil LinkedIn {icon('arrow-up-right')}</a></div></section></div>"""
     )
 
 
@@ -211,4 +269,35 @@ if __name__ == "__main__":
         "Une fiche de lieu, ses photographies, sa localisation, ses informations pratiques et les sources des tarifs.",
         detail(),
     )
-    print(f"5 pages produites · {len(L)} lieux · {len(P)} photographies.")
+    shell(
+        "preparer.html",
+        "Préparer une sortie et son budget",
+        "Des idées de sorties au Cameroun selon vos envies, avec calcul des coûts documentés, unités et dépenses à confirmer.",
+        planner(DATA),
+    )
+    dialog = detail()[detail().index("<dialog") :]
+    for place in DATA["places"]:
+        shell(
+            link(place["id"]),
+            place["name"] + " · " + place["city"],
+            place["description"],
+            static_detail(place, P[place["image"]], image, ext, C) + dialog,
+            place=place,
+        )
+    urls = [
+        "index.html",
+        "destinations.html",
+        "sejour.html",
+        "preparer.html",
+        "tarifs.html",
+    ] + [link(p["id"]) for p in DATA["places"]]
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join("<url><loc>" + SITE + u + "</loc></url>" for u in urls)
+        + "</urlset>",
+        "utf8",
+    )
+    (ROOT / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\nSitemap: " + SITE + "sitemap.xml\n", "utf8"
+    )
+    print(f"6 pages principales + {len(L)} fiches indexables · {len(P)} photographies.")
