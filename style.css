@@ -1,0 +1,120 @@
+/* 1. Réglages communs : la taille inclut les bordures et les espacements. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #17283e; background: #f5f7fb; line-height: 1.6; }
+img { display: block; max-width: 100%; }
+a { color: #174e87; text-underline-offset: 4px; }
+a:hover { color: #10365d; }
+a:focus-visible, select:focus-visible, .table-scroll:focus-visible { outline: 3px solid #a25400; outline-offset: 4px; }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { line-height: 1.16; }
+h1 { font-family: Georgia, serif; font-size: 3.25rem; letter-spacing: -1.5px; }
+h2 { font-size: 2rem; letter-spacing: -.5px; }
+.container { width: min(1120px, 90%); margin: auto; }
+.section { padding: 56px 0; }
+.eyebrow { color: #245c93; font-size: .875rem; font-weight: bold; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+.small { font-size: .875rem; color: #526174; line-height: 1.55; }
+.block { display: block; font-weight: normal; margin-top: 6px; }
+.skip { position: absolute; left: 16px; top: -90px; background: white; padding: 12px; z-index: 3; }
+.skip:focus { top: 10px; }
+
+/* 2. En-tête : Flexbox répartit le logo et les liens sur une ligne. */
+.header { background: white; border-bottom: 1px solid #e0e6ee; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 92px; }
+.logo { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: #17283e; text-decoration: none; font-size: 1.25rem; font-weight: bold; line-height: 1.1; }
+.logo-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #174e87; color: white; font-family: Georgia, serif; font-size: 1.65rem; }
+.logo-sub { color: #245c93; font-weight: normal; }
+nav { display: flex; flex-wrap: wrap; gap: 24px; }
+nav a { text-decoration: none; color: #415166; padding: 9px 0; border-bottom: 2px solid transparent; }
+nav a[aria-current="page"] { color: #174e87; border-color: #174e87; font-weight: bold; }
+
+/* 3. Accueil : l'image reste locale et le dégradé améliore le contraste. */
+.hero { background: linear-gradient(90deg, rgba(10,32,55,.91), rgba(10,32,55,.22)), url("images/lobe.jpg") center 54% / cover; color: white; padding: 64px 0 30px; min-height: 490px; }
+.hero .eyebrow { color: #ffcf83; }
+.hero h1 { font-size: 4.5rem; margin-bottom: 20px; }
+.hero p { max-width: 530px; font-size: 1.125rem; }
+.hero .hero-caption { margin: 40px 0 0; font-size: .875rem; }
+.button { display: inline-block; padding: 12px 22px; background: #ffbd59; border-radius: 5px; color: #17283e; text-decoration: none; font-weight: bold; }
+.button:hover { background: #ffcf83; color: #17283e; }
+.hero-link { display: inline-block; color: white; margin-left: 22px; }
+.hero-link:hover { color: #ffcf83; }
+.button-blue { background: #174e87; color: white; }
+.button-blue:hover { background: #10365d; color: white; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 26px; }
+.section-heading h2 { margin-bottom: 0; }
+.section-heading > p { font-size: .95rem; color: #526174; margin-bottom: 0; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.city-card { background: white; border-radius: 9px; overflow: hidden; color: #17283e; text-decoration: none; border: 1px solid #dde5ee; }
+.city-card img { width: 100%; height: 175px; object-fit: cover; }
+.city-card > span { display: flex; justify-content: space-between; align-items: center; padding: 15px 18px; }
+.city-card strong { font-size: 1.125rem; }
+.city-card small { color: #526174; font-size: .875rem; }
+.city-card:hover { border-color: #174e87; }
+.info-banner { background: #e6eef7; border-radius: 9px; padding: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 35px; }
+.info-banner h2 { margin-bottom: 0; }
+.info-banner p:last-child { margin-bottom: 0; }
+.compact { max-width: 780px; text-align: center; }
+
+/* 4. Fiches : une même classe réutilise la présentation pour chaque lieu. */
+.page-heading { max-width: 850px; margin-bottom: 30px; }
+.page-heading h1 { margin-bottom: 18px; }
+.page-heading > p:last-child { color: #526174; font-size: 1.125rem; }
+.filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; background: white; padding: 18px 22px; border: 1px solid #dde5ee; border-radius: 8px; }
+.filter-bar label { font-weight: bold; }
+select { font: inherit; color: #17283e; padding: 9px 42px 9px 12px; border: 1px solid #aebccd; border-radius: 4px; appearance: none; background: white url("images/chevron.svg") no-repeat right 12px center / 14px; }
+.filter-bar p { margin: 0 0 0 auto; color: #526174; }
+.intro-note { margin: 18px 0 24px; }
+.card { background: white; overflow: hidden; border-radius: 9px; border: 1px solid #dde5ee; display: flex; flex-direction: column; }
+.card > img { width: 100%; height: 205px; object-fit: cover; }
+.card-body { padding: 23px; display: flex; flex-direction: column; flex: 1; }
+.card h2 { font-size: 1.4rem; margin-bottom: 10px; }
+.card .eyebrow { font-size: .875rem; margin-bottom: 10px; }
+.location { color: #526174; font-size: .875rem; }
+.price { font-weight: bold; color: #174e87; margin-top: auto; padding-top: 8px; }
+.text-link { font-weight: bold; }
+.card .text-link { font-size: .875rem; }
+.notice { background: #e9f0f8; padding: 22px 26px; border-left: 4px solid #245c93; border-radius: 4px; margin: 28px 0; }
+.notice p { margin: 8px 0 0; }
+
+/* 5. Tableau : le conteneur défile sans élargir toute la page. */
+.table-scroll { overflow-x: auto; background: white; border: 1px solid #dde5ee; border-radius: 7px; }
+table { width: 100%; border-collapse: collapse; min-width: 850px; font-size: .95rem; }
+caption { text-align: left; padding: 15px 20px; color: #526174; }
+th, td { padding: 18px; text-align: left; vertical-align: top; border-top: 1px solid #dde5ee; }
+thead { color: white; background: #174e87; }
+tbody th { width: 24%; }
+td:nth-child(2) { width: 21%; color: #174e87; }
+td:nth-child(3) { width: 35%; }
+tr:target { background: #fff2d9; }
+.credits { padding-top: 50px; }
+.credit-list { padding-left: 22px; }
+.credit-list li { margin-bottom: 12px; }
+.footer { background: #102b46; color: white; margin-top: 12px; }
+.footer-inner { display: flex; justify-content: space-between; align-items: start; gap: 25px; padding: 30px 0; }
+.footer p { margin: 0; font-size: .875rem; }
+.footer a { color: white; }
+
+/* 6. Responsive : on adapte le nombre de colonnes à la largeur disponible. */
+@media (max-width: 950px) {
+  .topbar { flex-direction: column; align-items: flex-start; padding: 20px 0; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .section-heading { display: block; }
+  .section-heading > p { margin-top: 16px; }
+}
+@media (max-width: 600px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 1.75rem; }
+  .hero { min-height: auto; padding-top: 42px; }
+  .hero h1 { font-size: 3.25rem; }
+  .hero-link { display: block; margin: 16px 0 0; }
+  .hero .hero-caption { margin-top: 28px; }
+  nav { gap: 8px 18px; }
+  nav a { font-size: .9375rem; }
+  .grid, .info-banner { grid-template-columns: 1fr; }
+  .section { padding: 36px 0; }
+  .info-banner { padding: 26px; gap: 15px; }
+  .filter-bar { align-items: stretch; }
+  .filter-bar label, .filter-bar select { width: 100%; }
+  .filter-bar p { margin: 0; }
+  .footer-inner { flex-direction: column; }
+}

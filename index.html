@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explorez Douala, Yaoundé, Kribi, Ngaoundéré, Bafoussam et Bertoua : lieux touristiques, idées de sorties, photos et tarifs sourcés pour préparer une visite.">
+  <title>Le Cameroun, à portée de découverte | Cameroun Découverte</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <div class="container topbar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">C</span> Cameroun<span class="logo-sub">Découverte</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="destinations.html">À découvrir</a>
+        <a href="sejour.html">Séjour & sorties</a>
+        <a href="tarifs.html">Tarifs & sources</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <!-- Une photo réelle du Cameroun sert de fond ; le dégradé rend le texte lisible. -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Nature, villes et rencontres</p>
+        <h1>Le Cameroun.<br>Tout un voyage.</h1>
+        <p>De l’Atlantique aux hauts plateaux, découvre des lieux qui méritent le détour.</p>
+        <a class="button" href="destinations.html">Explorer les lieux</a>
+        <a class="hero-link" href="tarifs.html">Préparer mon budget</a>
+        <p class="hero-caption">À l’image : les chutes de la Lobé, Kribi.</p>
+      </div>
+    </section>
+    <section class="container section" aria-labelledby="villes">
+      <div class="section-heading">
+        <div><p class="eyebrow">Choisis ton escale</p><h2 id="villes">Six villes, autant d’horizons.</h2></div>
+        <p>Des idées dans les villes et leurs environs.<br>Le lieu exact est précisé sur chaque fiche.</p>
+      </div>
+      <div class="grid city-grid">
+        <a class="city-card" href="sejour.html?ville=Douala">
+          <img src="images/mall.jpg" alt="Douala : Le Douala Grand Mall" width="600" height="400" loading="lazy">
+          <span><strong>Douala</strong><small>Littoral</small></span>
+        </a>
+        <a class="city-card" href="destinations.html?ville=Yaound%C3%A9">
+          <img src="images/zoo.jpg" alt="Yaoundé : Le zoo de Mvog-Betsi" width="600" height="400" loading="lazy">
+          <span><strong>Yaoundé</strong><small>Centre</small></span>
+        </a>
+        <a class="city-card" href="destinations.html?ville=Kribi">
+          <img src="images/batanga.jpg" alt="Kribi : Les plages de Grand Batanga" width="600" height="400" loading="lazy">
+          <span><strong>Kribi</strong><small>Sud</small></span>
+        </a>
+        <a class="city-card" href="destinations.html?ville=Ngaound%C3%A9r%C3%A9">
+          <img src="images/mont.jpg" alt="Ngaoundéré : Le mont Ngaoundéré" width="600" height="400" loading="lazy">
+          <span><strong>Ngaoundéré</strong><small>Adamaoua</small></span>
+        </a>
+        <a class="city-card" href="destinations.html?ville=Bafoussam">
+          <img src="images/metche.jpg" alt="Bafoussam : Les chutes de la Métché" width="600" height="400" loading="lazy">
+          <span><strong>Bafoussam</strong><small>Ouest</small></span>
+        </a>
+        <a class="city-card" href="destinations.html?ville=Bertoua">
+          <img src="images/bertoua.jpg" alt="Bertoua : La cathédrale Sainte-Famille" width="600" height="400" loading="lazy">
+          <span><strong>Bertoua</strong><small>Est</small></span>
+        </a>
+      </div>
+    </section>
+    <section class="container info-banner" aria-labelledby="envies">
+      <div><p class="eyebrow">À chacun son itinéraire</p><h2 id="envies">Un bord de mer, une forêt,<br>ou une bonne table ?</h2></div>
+      <div><p>Plages, rochers, safari, zoo, parcs, hôtels, restaurants et shopping : retrouve les adresses et leurs sources.</p><a class="text-link" href="sejour.html">Découvrir les idées de séjour</a></div>
+    </section>
+    <section class="container section compact" aria-labelledby="budget">
+      <p class="eyebrow">Voyager en étant informé</p>
+      <h2 id="budget">Des prix accompagnés de leurs conditions.</h2>
+      <p>Un billet, une excursion et une nuit d’hôtel ne couvrent pas les mêmes services. Notre tableau précise les unités, les sources et les montants à reconfirmer.</p>
+      <a class="button button-blue" href="tarifs.html">Consulter les tarifs</a>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Cameroun Découverte</strong><br>Un pays, mille façons de s’émerveiller.</p>
+      <p>Projet étudiant · Informations relevées le 01/12/2026<br><a href="tarifs.html#credits">Crédits photos</a> · <a href="tarifs.html">Sources et conditions des tarifs</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+```
+
+## destinations.html
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez des lieux du Cameroun, leurs photos et leurs informations pratiques, avec des sources externes et des tarifs présentés avec leurs conditions.">
+  <title>Le détour en vaut la peine. | Cameroun Découverte</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <div class="container topbar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">C</span> Cameroun<span class="logo-sub">Découverte</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="destinations.html" aria-current="page">À découvrir</a>
+        <a href="sejour.html">Séjour & sorties</a>
+        <a href="tarifs.html">Tarifs & sources</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu" class="container section">
+    <div class="page-heading"><p class="eyebrow">Les lieux à découvrir</p><h1>Le détour en vaut la peine.</h1><p>Plages, sommets, forêts et patrimoine : compose ton itinéraire à travers le Cameroun.</p></div>
+    <!-- Le filtre utilise les attributs data-ville présents sur chaque article. -->
+    <div class="filter-bar" id="filtres" hidden>
+      <label for="ville">Ville ou point de départ</label>
+      <select id="ville">
+        <option value="toutes">Toutes les villes</option>
+          <option value="Kribi">Kribi</option>
+          <option value="Yaoundé">Yaoundé</option>
+          <option value="Ngaoundéré">Ngaoundéré</option>
+          <option value="Bafoussam">Bafoussam</option>
+          <option value="Bertoua">Bertoua</option>
+          <option value="Ébolowa">Ébolowa</option>
+      </select>
+      <p id="compteur" role="status" aria-live="polite">9 lieux affichés</p>
+    </div>
+    <noscript><p class="notice">Toutes les fiches sont affichées. Active JavaScript pour filtrer par ville.</p></noscript>
+    <p class="small intro-note">Tarifs relevés le 01/12/2026, à reconfirmer auprès du prestataire. Les photos peuvent être anciennes.</p>
+    <div class="grid cards">
+      <article class="card lieu" data-ville="Kribi" id="lobe">
+        <img src="images/lobe.jpg" alt="Les chutes de la Lobé" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Cascade</p>
+          <h2>Les chutes de la Lobé</h2>
+          <p class="location">Kribi · région du Sud</p>
+          <p>Une rencontre spectaculaire entre rivière, rochers et océan. Une escale emblématique du littoral kribien.</p>
+          <p class="price">2 500 FCFA / pers.</p>
+          <p class="small">Prestation proposée par Kribi Paradise. Ce montant ne constitue pas un droit d’entrée officiel ; inclusions à vérifier.</p>
+          <a class="text-link" href="tarifs.html#lobe">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Kribi" id="batanga">
+        <img src="images/batanga.jpg" alt="Les plages de Grand Batanga" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Plage</p>
+          <h2>Les plages de Grand Batanga</h2>
+          <p class="location">Près de Kribi · région du Sud</p>
+          <p>Du sable, des cocotiers et l’Atlantique : une parenthèse au bord de l’eau, au sud de Kribi.</p>
+          <p class="price">6 000 FCFA / prestation</p>
+          <p class="small">Offre de Kribi Paradise, et non tarif général d’accès à la plage. L’unité de facturation et les inclusions restent à confirmer.</p>
+          <a class="text-link" href="tarifs.html#batanga">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Yaoundé" id="mefou">
+        <img src="images/mefou.jpg" alt="Le sanctuaire de la Méfou" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Parc · Primates</p>
+          <h2>Le sanctuaire de la Méfou</h2>
+          <p class="location">Au sud de Yaoundé · région du Centre</p>
+          <p>Une visite forestière consacrée aux primates recueillis par Ape Action Africa et à leur protection.</p>
+          <p class="price">Tarif à confirmer</p>
+          <p class="small">Sanctuaire situé hors de Yaoundé. Contacter l’équipe avant de venir pour confirmer l’accès et le prix.</p>
+          <a class="text-link" href="tarifs.html#mefou">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Yaoundé" id="zoo">
+        <img src="images/zoo.jpg" alt="Le zoo de Mvog-Betsi" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Zoo · Botanique</p>
+          <h2>Le zoo de Mvog-Betsi</h2>
+          <p class="location">Yaoundé · région du Centre</p>
+          <p>Un jardin zoo-botanique de la capitale, à découvrir pour son cadre végétal et sa vocation pédagogique.</p>
+          <p class="price">500 FCFA / adulte</p>
+          <p class="small">Tarif rapporté en août 2025 : 300 FCFA pour les élèves, photos +500 FCFA. Prix et offre actuelle à confirmer.</p>
+          <a class="text-link" href="tarifs.html#zoo">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Ngaoundéré" id="mont">
+        <img src="images/mont.jpg" alt="Le mont Ngaoundéré" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Montagne · Randonnée</p>
+          <h2>Le mont Ngaoundéré</h2>
+          <p class="location">Ngaoundéré · région de l’Adamaoua</p>
+          <p>Une silhouette rocheuse caractéristique de la ville : une idée de sortie pour découvrir les paysages de l’Adamaoua.</p>
+          <p class="price">Tarif à confirmer</p>
+          <p class="small">Se renseigner localement sur l’itinéraire et l’accompagnement. Une randonnée ne constitue pas une offre d’escalade technique.</p>
+          <a class="text-link" href="tarifs.html#mont">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Bafoussam" id="metche">
+        <img src="images/metche.jpg" alt="Les chutes de la Métché" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Cascade · Patrimoine</p>
+          <h2>Les chutes de la Métché</h2>
+          <p class="location">Environs de Bafoussam · région de l’Ouest</p>
+          <p>Une cascade entourée de végétation, à découvrir dans le respect de son histoire et des pratiques locales.</p>
+          <p class="price">Circuit dès 15 000 FCFA / pers.</p>
+          <p class="small">Prix du circuit ORTOC « Bafoussam &amp; environs », pour au moins 5 personnes. Ce n’est pas le billet des chutes seules.</p>
+          <a class="text-link" href="tarifs.html#metche">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Bertoua" id="lobeke">
+        <img src="images/lobeke.jpg" alt="Le parc national de Lobéké" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Forêt · Safari</p>
+          <h2>Le parc national de Lobéké</h2>
+          <p class="location">Sud-est du Cameroun · accès via Bertoua</p>
+          <p>Des clairières au cœur de la forêt pour observer la faune avec l’équipe du parc. Les rencontres animales restent imprévisibles.</p>
+          <p class="price">Séjour sur devis</p>
+          <p class="small">Le parc est éloigné de Bertoua : poursuivre via Yokadouma et Mambélé. Transport, encadrement et séjour se préparent à l’avance.</p>
+          <a class="text-link" href="tarifs.html#lobeke">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Bertoua" id="bertoua">
+        <img src="images/bertoua.jpg" alt="La cathédrale Sainte-Famille" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Architecture · Culture</p>
+          <h2>La cathédrale Sainte-Famille</h2>
+          <p class="location">Bertoua · région de l’Est</p>
+          <p>Une halte architecturale dans Bertoua, avant de poursuivre la découverte de la région de l’Est.</p>
+          <p class="price">Modalités à confirmer</p>
+          <p class="small">Lieu de culte : demander les horaires de visite et l’autorisation pour les photographies.</p>
+          <a class="text-link" href="tarifs.html#bertoua">Voir la source et les conditions</a>
+        </div>
+      </article>
+      <article class="card lieu" data-ville="Ébolowa" id="nkolandom">
+        <img src="images/nkolandom.jpg" alt="Les rochers de Nkolandom" width="960" height="640" loading="lazy">
+        <div class="card-body">
+          <p class="eyebrow">Rochers · Escalade</p>
+          <h2>Les rochers de Nkolandom</h2>
+          <p class="location">Près d’Ébolowa · région du Sud</p>
+          <p>Un complément à l’itinéraire : rochers, grottes et activités du Centre touristique de Nkolandom.</p>
+          <p class="price">Grottes : 1 500 FCFA / pers.</p>
+          <p class="small">Visite des grottes : élèves/étudiants 1 000 FCFA. Pour l’escalade, demander un devis et les conditions d’encadrement au centre.</p>
+          <a class="text-link" href="tarifs.html#nkolandom">Voir la source et les conditions</a>
+        </div>
+      </article>
+    </div>
+    <aside class="notice"><strong>Pour aller plus loin</strong><p>Nkolandom, près d’Ébolowa, complète la sélection pour les rochers et l’escalade. Le tarif affiché concerne les grottes ; une activité technique demande un devis distinct. Lobéké se rejoint par un trajet de plusieurs étapes depuis Bertoua.</p></aside>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Cameroun Découverte</strong><br>Un pays, mille façons de s’émerveiller.</p>
+      <p>Projet étudiant · Informations relevées le 01/12/2026<br><a href="tarifs.html#credits">Crédits photos</a> · <a href="tarifs.html">Sources et conditions des tarifs</a></p>
+    </div>
+  </footer>
+</body>
+</html>
