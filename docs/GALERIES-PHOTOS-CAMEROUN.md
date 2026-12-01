@@ -92,6 +92,7 @@ Pour une vidéo, compléter `places[].videos` dans `data/lieux.json` : `youtubeI
 - 18 tests Python : liens et ancres des 26 pages, images locales, cohérence des données, exclusions, dates d’archives, références des photos, budgets et validation des sources.
 - 6 comparaisons de calcul Python / JavaScript.
 - 30 scénarios de régression dans Edge, dont recherche, navigation mobile, 19 fiches, clavier, erreurs et absence de JavaScript ; 15 états contrôlés avec axe, sans violation détectée après stabilisation des transitions.
+- 14 scénarios supplémentaires du préparateur et des médias existants : budgets, trois formats d’écran, lecture et pause du fond, absence de téléchargement vidéo en mode réduit/mobile, remplacement après échec, lecteurs des vidéos déjà présentes, refus d’intégration simulé et fiches sans JavaScript.
 - 14 scénarios de galerie dans Edge : trois dimensions, filtres combinés, rechargement, URL, état vide, toutes les images, crédits, visionneuse, focus, pagination, absence de JavaScript et réduction des animations. Six états galerie/dialogue contrôlés avec axe sans violation détectée. Ces contrôles automatiques ne valent pas une certification complète d’accessibilité.
 - Les deux nouvelles vidéos ont réellement atteint l’état de lecture YouTube dans Edge, et non seulement l’état « lecteur prêt ». Aucune requête YouTube avant le clic dans deux contextes vierges ; intégration Méfou sur ordinateur et Grand Batanga sur téléphone, attribut de plein écran vérifié. Les tests ne prouvent pas la disponibilité permanente ni le fonctionnement sur tous les appareils.
 
@@ -104,4 +105,10 @@ Rapports : `docs/tests-navigateur.json`, `docs/tests-galerie.json`. Captures ré
 - [Vidéo Méfou intégrée](captures-galerie/video-mefou-desktop.jpg)
 - [Vidéo Grand Batanga intégrée sur téléphone](captures-galerie/video-batanga-mobile.jpg)
 
-La publication et les vérifications de la version en ligne sont consignées dans le rapport `docs/tests-galerie-public.json` lorsqu’il est présent.
+## Version publiée et vérifiée
+
+[Ouvrir la galerie publique](https://minlangrayan-ship-i.github.io/cameroun-decouverte/galerie.html).
+
+Déploiement GitHub Pages réussi pour le commit `98001d4d8c6e5d738c041f7082033c79fd719bda`. Le contrôle public a comparé **134 ressources** aux fichiers locaux : pages, scripts, styles, données et les deux variantes des 48 photos ; toutes répondent en HTTPS avec le contenu attendu. Le site s’ouvre sans authentification et HTTPS est imposé.
+
+Les **14 scénarios de galerie ont également réussi à l’adresse publique**, avec les six états axe sans violation détectée, aucun fichier du site manquant et aucune erreur JavaScript liée à l’application. La lecture réelle des nouvelles vidéos Méfou et Grand Batanga a été confirmée en ligne. Rapports : `docs/publication-galerie.json` et `docs/tests-galerie-public.json`. Les captures ci-dessus ont été actualisées depuis cette version publique. YouTube conserve la maîtrise de la disponibilité de ses vidéos.
