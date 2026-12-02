@@ -75,6 +75,7 @@ Les rapports distinguent les contrats d’interface **simulés** du résultat du
 - Tests navigateur des trois formats, recherche et liens, navigation, absence de JavaScript, 11 pages de ville et données SEO.
 - Contrôles de la façade TikTok : zéro requête avant activation, fermeture, focus, pause, erreur simulée, nouvelle tentative et rejet de messages étrangers.
 - Contrôle réel : lecteur chargé et erreur du fournisseur observée ; lecture non confirmée.
+- Sur la nouvelle page de Yaoundé, la présentation YouTube de la Méfou a réellement démarré dans Edge sur téléphone ; rapport `docs/verification-youtube-ville.json`.
 - Contrôles axe sur six états accueil/ville, sans violation détectée dans ces états. Ils ne constituent pas une certification complète d’accessibilité.
 
 Rapport : `docs/tests-tiktok.json`. Les tests publics, lorsqu’ils sont présents, sont enregistrés séparément dans `docs/tests-tiktok-public.json`.
@@ -83,3 +84,18 @@ Rapport : `docs/tests-tiktok.json`. Les tests publics, lorsqu’ils sont présen
 - [Accueil sur téléphone](captures-tiktok/accueil-mobile.jpg)
 - [Page de ville sur téléphone](captures-tiktok/ville-mobile.jpg)
 - [Lecteur réel sur téléphone et résultat observé](captures-tiktok/lecteur-reel-mobile.jpg)
+
+## Publication vérifiée
+
+Version publiée sur GitHub Pages pour le commit `adcb8dfef1846b1f046f04dde7b3555de17edd7e` :
+
+- [Accueil et présentation du Cameroun](https://minlangrayan-ship-i.github.io/cameroun-decouverte/#cameroun-video)
+- [Exemple de page de ville : Yaoundé](https://minlangrayan-ship-i.github.io/cameroun-decouverte/villes/yaounde.html)
+
+**147 ressources publiques** ont été comparées aux fichiers locaux : pages, données, scripts, styles et photographies. Toutes répondent en HTTPS avec le contenu attendu ; le site s’ouvre sans authentification et HTTPS reste imposé. Rapport : `docs/publication-tiktok.json`.
+
+Les **11 scénarios de présentation et de ville** ont été exécutés à nouveau sur le site public, avec zéro erreur JavaScript liée à l’application et zéro violation axe dans les six états examinés. Les captures ont été actualisées depuis cette version publique. Les scénarios de contrat simulé sont identifiés comme tels.
+
+Le test réel public confirme également la **limite de lecture TikTok** : erreur 3001 et refus média HTTP 403, avec `playback: false`. Les contrôles d’interface réussis ne sont donc pas présentés comme une validation de la lecture vidéo. Les liens directs, l’erreur explicite et la nouvelle tentative restent disponibles.
+
+Les deux éléments restant à compléter sont une lecture TikTok effectivement vérifiée depuis un appareil/réseau accepté par le fournisseur et les liens de présentations spécifiques des villes. Aucun abonnement payant, secret ou compte visiteur n’est nécessaire au fonctionnement du site statique ; les restrictions propres à TikTok ne sont pas levées par cette intégration.

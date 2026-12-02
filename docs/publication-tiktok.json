@@ -1,0 +1,894 @@
+{
+  "checkedAt": "2026-12-02T08:24:00.870010+00:00",
+  "site": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "commit": "adcb8dfef1846b1f046f04dde7b3555de17edd7e",
+  "httpsEnforced": true,
+  "publicWithoutAuthentication": true,
+  "photos": 48,
+  "resources": 147,
+  "passed": true,
+  "results": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "destinations.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "sejour.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "preparer.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "tarifs.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieu.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "galerie.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "script.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "gallery.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "tiktok.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "media.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "planner.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "budget.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/lieux.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/preparation.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/medias.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/photos.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/villes.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/anastasie.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/baleng.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/batanga.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/bertoua.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/ekom.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/foumban.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/hotel.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/limbe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/lobe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/lobeke.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mall.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mefou.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/metche.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mont-cameroun.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mont.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/nkolandom.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/phare.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/restaurant.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/zoo.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/bafoussam.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/bertoua.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/buea.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/douala.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/ebolowa.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/foumban.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/kribi.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/limbe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/ngaoundere.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/nkongsamba.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/yaounde.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobe.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobe-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobe-detail.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobe-detail-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/batanga.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/batanga-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mefou.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mefou-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/zoo.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/zoo-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobeke.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobeke-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mall.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mall-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/hotel.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/hotel-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/restaurant.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/restaurant-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mont.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mont-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/metche.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/metche-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/bertoua.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/bertoua-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/nkolandom.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/nkolandom-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/baleng.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/baleng-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/foumban.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/foumban-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mont-cameroun.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mont-cameroun-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/phare.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/phare-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/limbe.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/limbe-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/anastasie.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/anastasie-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/douala-pont-wouri.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/douala-pont-wouri-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/yaounde-lac-municipal.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/yaounde-lac-municipal-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/yaounde-bois-sainte-anastasie.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/yaounde-bois-sainte-anastasie-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-plage.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-plage-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-londji.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-londji-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ngaoundere-lac-tison.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ngaoundere-lac-tison-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ngaoundere-chutes-vina.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ngaoundere-chutes-vina-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/bafoussam-lac-baleng.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/bafoussam-lac-baleng-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobeke-buffle.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/lobeke-buffle-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom-nkam-chutes.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom-nkam-chutes-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom-nkam-drone.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom-nkam-drone-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mont-cameroun-randonnee.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/mont-cameroun-randonnee-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/waza-girafes.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/waza-girafes-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/limbe-jardin-botanique.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/limbe-jardin-botanique-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-lobe-vue-2.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-lobe-vue-2-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-lobe-vue-3.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-lobe-vue-3-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-plages-vue-2.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-plages-vue-2-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-plages-vue-3.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-plages-vue-3-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-batanga-vue-2.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-batanga-vue-2-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-batanga-vue-3.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/kribi-batanga-vue-3-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/nkolandom-vue-2.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/nkolandom-vue-2-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/nkolandom-vue-3.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/nkolandom-vue-3-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/baleng-vue-3.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/baleng-vue-3-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/tison-vue-2.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/tison-vue-2-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/tison-vue-3.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/tison-vue-3-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/metche-vue-2.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/metche-vue-2-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/metche-vue-3.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/metche-vue-3-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom-vue-2.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/images/ekom-vue-2-640.webp",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    }
+  ]
+}

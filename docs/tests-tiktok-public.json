@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-02T08:23:36.650Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "tests": [
+    "Accueil desktop : façade locale, zéro demande TikTok, accès aux villes et accessibilité",
+    "Ville desktop : titre, lieux, filtres, médias existants et navigation",
+    "Accueil mobile : façade locale, zéro demande TikTok, accès aux villes et accessibilité",
+    "Ville mobile : titre, lieux, filtres, médias existants et navigation",
+    "Accueil tablette : façade locale, zéro demande TikTok, accès aux villes et accessibilité",
+    "Ville tablette : titre, lieux, filtres, médias existants et navigation",
+    "11 pages de ville : contenu réel, images, liens et données SEO propres",
+    "Sans JavaScript : présentation, liens TikTok et 11 villes accessibles",
+    "Contrat simulé : clic, pause, fermeture, remise en place et focus",
+    "Contrat simulé : erreur TikTok, lien de secours et nouvelle tentative",
+    "Lecteur TikTok réel : chargement volontaire, choix de cookies, lecture ou erreur honnête"
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "name": "accueil desktop",
+      "violations": []
+    },
+    {
+      "name": "ville desktop",
+      "violations": []
+    },
+    {
+      "name": "accueil mobile",
+      "violations": []
+    },
+    {
+      "name": "ville mobile",
+      "violations": []
+    },
+    {
+      "name": "accueil tablette",
+      "violations": []
+    },
+    {
+      "name": "ville tablette",
+      "violations": []
+    }
+  ],
+  "provider": {
+    "state": "error",
+    "playback": false,
+    "message": "TikTok signale un problème de lecture (code 3001). Le lien « Voir sur TikTok » reste disponible ; vous pouvez aussi réessayer.",
+    "statuses": [
+      {
+        "host": "v16-webapp-prime.tiktok.com",
+        "status": 403
+      },
+      {
+        "host": "v19-webapp-prime.tiktok.com",
+        "status": 403
+      }
+    ]
+  }
+}
