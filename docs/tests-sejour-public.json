@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02T10:55:48.608Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "passed": true,
+  "failure": null,
+  "results": [
+    "desktop : préparation, adresses et accessibilité",
+    "mobile : préparation, adresses et accessibilité",
+    "tablette : préparation, adresses et accessibilité",
+    "Ancien lien : ville, catégorie et recherche conservées",
+    "Visites : ajout, unités du budget et rechargement",
+    "Catalogue complet conservé, lien de préparation et menu mobile",
+    "Sans JavaScript : adresses et retour depuis l’ancienne URL",
+    "Données indisponibles : erreur explicite et adresses préservées"
+  ],
+  "accessibility": [
+    {
+      "viewport": "desktop",
+      "violations": []
+    },
+    {
+      "viewport": "mobile",
+      "violations": []
+    },
+    {
+      "viewport": "tablette",
+      "violations": []
+    }
+  ],
+  "errors": []
+}

@@ -44,3 +44,21 @@ python scripts/prepare_site.py
 Les tests navigateur utilisent Microsoft Edge sur cet ordinateur. Les résultats se trouvent dans `tests-sejour.json` (local) et `tests-sejour-public.json` (site publié), et les captures réelles dans `captures-sejour/`. Trois dimensions sont couvertes : 1440 × 1000, 768 × 1024 et 390 × 844. L’analyse axe est un contrôle automatisé ciblé et ne vaut pas certification complète d’accessibilité.
 
 Les essais vérifient également le catalogue complet, le menu mobile, la consultation sans JavaScript et une indisponibilité JSON simulée avec maintien des liens d’adresses.
+
+## Résultats du 2 décembre 2026
+
+- 23 tests Python réussis et 6 cas de budget comparés entre Python et JavaScript.
+- 30 scénarios de régression dans Edge ; aucune erreur JavaScript, aucune ressource locale manquante et aucune violation axe dans les 15 états contrôlés.
+- 8 scénarios ciblés réussis en local, puis les mêmes 8 sur le site public. Les trois dimensions passent l’analyse axe sans violation détectée.
+- 43 pages et ressources publiques contrôlées en HTTPS, sans connexion : contenus identiques à la version locale. Résultats dans [publication-sejour.json](publication-sejour.json).
+- Déploiement GitHub Pages terminé avec succès pour le commit `9a87813fe467290505cdb87cf8ad4fd32c67c12f` : [exécution de publication](https://github.com/minlangrayan-ship-i/cameroun-decouverte/actions/runs/46865782142).
+
+Accès : [Destinations](https://minlangrayan-ship-i.github.io/cameroun-decouverte/destinations.html) et [Préparer mon séjour](https://minlangrayan-ship-i.github.io/cameroun-decouverte/preparer.html).
+
+Captures réelles de la version publique :
+
+| Vue | Ordinateur | Téléphone | Tablette |
+| --- | --- | --- | --- |
+| Introduction | [Capture](captures-sejour/introduction-desktop.jpg) | [Capture](captures-sejour/introduction-mobile.jpg) | [Capture](captures-sejour/introduction-tablette.jpg) |
+| Adresse ajoutée | [Capture](captures-sejour/adresses-desktop.jpg) | [Capture](captures-sejour/adresses-mobile.jpg) | [Capture](captures-sejour/adresses-tablette.jpg) |
+| Page entière | [Capture](captures-sejour/preparer-desktop.jpg) | [Capture](captures-sejour/preparer-mobile.jpg) | [Capture](captures-sejour/preparer-tablette.jpg) |
