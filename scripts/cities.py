@@ -60,7 +60,20 @@ def home_presentation(city_data, image):
         f'<a href="videos.html#video-{id}"><span class="eyebrow">{esc(videos[id]["region"])}</span><strong>{esc(videos[id]["title"])}</strong><span>{videos[id]["durationSeconds"]} secondes · découvrir ↗</span></a>'
         for id in city_data.get("homeDiscoveryVideos", [])
     )
-    return f"""<section class="wrap section country-presentation" id="cameroun-video" aria-labelledby="country-video-title"><div class="country-presentation-copy"><p class="eyebrow">Un autre regard sur le pays</p><h2 id="country-video-title">Le Cameroun,<br>en mouvement.</h2><p>Un regard de vidéaste sur les paysages du pays, avant de choisir votre prochaine escale.</p><p>Découvrez le film de HT_Visual que Frederic Rayan a sélectionné pour présenter le Cameroun.</p><a class="button secondary" href="videos.html">Explorer les {len(videos)} vidéos sélectionnées →</a><p class="small">Les images, le montage et la musique restent chez leurs ayants droit. Les lecteurs officiels se chargent au clic ; aucun extrait n’est téléchargé ou remonté ici.</p></div><div>{''.join(tiktok_card(videos[id],image) for id in city_data['homeVideos'])}</div></section><section class="wrap video-discoveries" aria-labelledby="more-video-title"><h2 id="more-video-title">D’autres escales du créateur.</h2><div class="video-discovery-links">{previews}</div></section>"""
+    initial_id = city_data["homeVideos"][0]
+    choices = city_data["homeVideos"] + [
+        id for id in city_data["libraryVideos"] if id != initial_id
+    ]
+    picker = f"""<div class="home-video-picker" hidden>
+<label class="home-video-select-label">Choisir parmi les {len(choices)} vidéos<select id="home-video-select">{''.join('<option value="'+esc(id)+'">'+esc(videos[id]['title'])+' · '+str(videos[id]['durationSeconds'])+' s</option>' for id in choices)}</select></label>
+<div class="home-video-choices" role="group" aria-label="Choisir une vidéo du créateur">{''.join('<button type="button" class="home-video-choice" data-home-video="'+esc(id)+'" aria-pressed="'+('true' if id == initial_id else 'false')+'"><strong>'+esc(videos[id]['title'])+'</strong><span>'+esc(videos[id]['region'])+' · '+str(videos[id]['durationSeconds'])+' s</span></button>' for id in choices)}</div>
+<p id="home-video-status" class="small" role="status">{len(choices)} vidéos à parcourir. Choisissez une présentation, puis chargez son lecteur.</p></div>"""
+    templates = "".join(
+        f'<template data-home-video-template="{esc(id)}">{tiktok_card(videos[id],image)}</template>'
+        for id in choices
+        if id != initial_id
+    )
+    return f"""<section class="wrap section country-presentation" id="cameroun-video" aria-labelledby="country-video-title"><div class="country-presentation-copy"><p class="eyebrow">Les regards de HT_Visual</p><h2 id="country-video-title">Le Cameroun,<br>en mouvement.</h2><p>Tagidor, Manengouba, Rhumsiki, le Noun… Parcourez les lieux et les paysages du créateur directement ici.</p>{picker}<a class="button secondary" href="videos.html">Explorer les {len(videos)} vidéos dans la galerie →</a><p class="small">Les images, le montage et la musique restent chez leurs ayants droit. Les lecteurs officiels se chargent au clic ; aucun extrait n’est téléchargé ou remonté ici.</p></div><div id="home-video-player">{tiktok_card(videos[initial_id],image)}</div>{templates}</section><section class="wrap video-discoveries" aria-labelledby="more-video-title"><h2 id="more-video-title">D’autres escales du créateur.</h2><div class="video-discovery-links">{previews}</div></section>"""
 
 
 def city_page(city, data, city_data, image, card, ext, photos):

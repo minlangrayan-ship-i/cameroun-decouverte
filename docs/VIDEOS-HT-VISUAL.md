@@ -23,7 +23,7 @@ Les URL originales, auteurs, dates, durées et justifications sont conservés da
 
 ## Pages concernées
 
-- **Accueil** : le film national reste en place, avec un accès visible à la sélection complète et trois escales vers Tagidor, Manengouba et Rhumsiki.
+- **Accueil** : les huit présentations peuvent être choisies directement sur la page, par boutons sur ordinateur ou liste déroulante sur mobile. Le lecteur précédent est fermé au changement ; aucune connexion TikTok ne démarre avant le clic de lecture. Le film national est sélectionné initialement. L’accès à la galerie complète et les trois escales restent disponibles.
 - **Galerie** : accès aux deux bibliothèques, photographies et vidéos.
 - **Vidéos de découverte** : recherche par lieu ou texte, filtre régional, compteur, état vide, réinitialisation et affichage progressif. Les critères sont conservés dans l’URL. Un lien direct vers une carte initialement masquée la révèle.
 - **Bafoussam** : compléments de découverte dans l’Ouest, avec Tagidor explicitement situé à Bangou et une publication régionale dont le site exact manque.
@@ -62,6 +62,7 @@ python scripts/validate_presentations.py
 python -m unittest discover -s tests -q
 node tests/budget.mjs
 node tests/video-library.mjs
+node tests/home-videos.mjs
 python scripts/prepare_site.py
 ```
 
@@ -96,3 +97,11 @@ Captures réelles de l’interface publique, sans republication de plans du cré
 | Escales de l’accueil | [Capture](captures-videos/escales-accueil-desktop.jpg) | [Capture](captures-videos/escales-accueil-mobile.jpg) | [Capture](captures-videos/escales-accueil-tablette.jpg) |
 
 [Complément régional sur Nkongsamba, téléphone](captures-videos/nkongsamba-mobile.jpg).
+
+## Huit vidéos directement sur l’accueil
+
+Le sélecteur corrige la visibilité de la sélection : les autres publications peuvent être consultées sans quitter l’accueil. Les cartes inactives sont conservées dans des gabarits HTML inertes, puis une seule carte est affichée. Les mêmes objets sont réutilisés et l’initialisation des lecteurs est protégée contre les doublons. Les boutons conservent le focus, le choix actif est annoncé et les vidéos ne se lancent pas au changement de sélection.
+
+Sans JavaScript, le film initial et le lien vers les huit publications de la galerie restent accessibles. Les essais spécifiques sont consignés dans `tests-videos-accueil.json` et, après contrôle en ligne, `tests-videos-accueil-public.json`. Les captures se trouvent dans `captures-videos-accueil/`.
+
+Le contrôle local couvre les huit choix sur trois formats, l’usage au clavier, le maintien du focus, l’absence de demandes TikTok avant lecture, la fermeture du lecteur précédent et l’absence de doubles gestionnaires. Les trois analyses axe ne détectent pas de violation. L’essai réel depuis l’accueil a rencontré une erreur TikTok 3001 pour Manengouba lors de cette session ; il n’est pas présenté comme une lecture réussie. Cette vidéo avait avancé pendant les essais précédents de la galerie, ce qui confirme la variabilité déjà documentée sans garantir la lecture dans une nouvelle session.

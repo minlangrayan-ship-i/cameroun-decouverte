@@ -2409,6 +2409,16 @@ input[type="checkbox"] {
 #cameroun-video, #presentation-ville { scroll-margin-top: 110px; }
 .country-presentation-copy h2 { font-size: clamp(3rem, 5vw, 5rem); }
 .country-presentation-copy > p:not(.eyebrow) { line-height: 1.8; margin: 24px 0; }
+.home-video-picker { margin-block: 28px; }
+.home-video-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.home-video-choice { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; min-height: 90px; padding: 14px; color: var(--ink); background: white; border: 1px solid #bec9c8; border-radius: 10px; transition: background .2s, border-color .2s; }
+.home-video-choice strong { font-size: .82rem; line-height: 1.5; }
+.home-video-choice span { font-size: .68rem; }
+.home-video-choice[aria-pressed="true"] { background: #193744; color: white; border-color: #193744; }
+.home-video-choice:hover { border-color: #865018; }
+.home-video-select-label { display: none; }
+#home-video-status { margin-top: 16px; }
+#home-video-player { min-width: 0; width: 100%; max-width: 430px; justify-self: center; }
 .tiktok-card { padding: 24px; border: 1px solid #dfe3dd; border-radius: 12px; background: white; color: var(--ink); max-width: 430px; }
 .tiktok-card h3 { font-family: inherit; font-size: 1.12rem; line-height: 1.4; margin: 0 0 12px; }
 .tiktok-card > p { line-height: 1.65; margin: 16px 0; }
@@ -2479,6 +2489,9 @@ input[type="checkbox"] {
   .video-library-grid .tiktok-card { max-width: 430px; width: 100%; justify-self: center; }
 }
 @media (max-width: 800px) {
+  .home-video-choices { display: none; }
+  .home-video-select-label { display: grid; gap: 10px; font-size: .85rem; font-weight: 700; }
+  #home-video-select { width: 100%; min-width: 0; min-height: 50px; color: var(--ink); background: white; border: 1px solid #bec9c8; border-radius: 10px; padding: 12px; }
   .country-presentation, .city-heading { grid-template-columns: 1fr; gap: 32px; }
   .country-presentation > div:last-child { width: 100%; max-width: 360px; justify-self: center; }
   .city-heading h1 { font-size: clamp(3.5rem, 13vw, 5rem); overflow-wrap: anywhere; }

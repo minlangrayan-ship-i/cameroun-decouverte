@@ -14,7 +14,8 @@
     "test:tiktok": "node tests/tiktok.mjs",
     "test:budget": "node tests/budget.mjs",
     "test:sejour": "node tests/planning.mjs",
-    "test:videos": "node tests/video-library.mjs"
+    "test:videos": "node tests/video-library.mjs",
+    "test:videos-accueil": "node tests/home-videos.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",

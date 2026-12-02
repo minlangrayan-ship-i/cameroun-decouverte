@@ -234,6 +234,7 @@ npm run test:ajouts
 npm run test:galerie
 npm run test:tiktok
 npm run test:videos
+npm run test:videos-accueil
 ```
 
 Les budgets Python et JavaScript sont comparés sur six cas communs, dont forfait, chambre, données inconnues, ancien tarif et circuit. Les tests navigateur vérifient les trois dimensions, le préparateur, les chargements vidéo conditionnels, les lecteurs officiels et le refus d’intégration simulé. Les captures réelles et limites sont répertoriées dans [le bilan des ajouts](docs/AJOUTS-PYTHON-VIDEOS.md).

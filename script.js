@@ -3,7 +3,7 @@ import { presentationVideos, setupBackground } from './media.js';
 import { setupPlanner } from './planner.js';
 import { createPhotoViewer, setupPhotoLibrary } from './gallery.js';
 import { setupTikTokPlayers } from './tiktok.js';
-import { setupVideoLibrary } from './video-library.js';
+import { setupVideoLibrary, setupHomeVideoPicker } from './video-library.js';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -511,6 +511,7 @@ setupBackground();
 setupPhotoLibrary();
 setupTikTokPlayers();
 setupVideoLibrary();
+setupHomeVideoPicker();
 
 // Les pages de ville gardent leurs liens vidéo lisibles si les données ne chargent pas.
 async function setupCityMedia() {

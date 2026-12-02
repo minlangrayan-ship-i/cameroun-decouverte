@@ -3,10 +3,12 @@
 const ORIGIN = 'https://www.tiktok.com';
 let active = null;
 
-export function setupTikTokPlayers() {
-  document.querySelectorAll('[data-tiktok-post]').forEach(card => {
+export function setupTikTokPlayers(root = document) {
+  root.querySelectorAll('[data-tiktok-post]').forEach(card => {
+    if (card.dataset.playerInitialized === 'true') return;
     const id = card.dataset.tiktokPost;
     if (!/^\d{18,20}$/.test(id)) return;
+    card.dataset.playerInitialized = 'true';
     const preview = card.querySelector('.tiktok-preview');
     const frameBox = card.querySelector('.tiktok-frame');
     const status = card.querySelector('.tiktok-state');

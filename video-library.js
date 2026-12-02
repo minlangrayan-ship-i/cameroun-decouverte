@@ -1,4 +1,40 @@
 /* Catalogue vidéo statique : les filtres ne demandent aucune donnée à TikTok. */
+import { setupTikTokPlayers } from './tiktok.js';
+
+export function setupHomeVideoPicker() {
+  const picker = document.querySelector('.home-video-picker');
+  const mount = document.querySelector('#home-video-player');
+  if (!picker || !mount) return;
+  const select = picker.querySelector('select');
+  const cards = new Map([[select.value, mount.firstElementChild]]);
+  document.querySelectorAll('[data-home-video-template]').forEach(template => {
+    cards.set(template.dataset.homeVideoTemplate, template.content.firstElementChild.cloneNode(true));
+  });
+  let current = select.value;
+  function choose(id) {
+    if (id === current || !cards.has(id)) return;
+    const previous = cards.get(current);
+    // Fermer le lecteur précédent avant de détacher la carte ; aucune vidéo
+    // ne continue en arrière-plan et le focus reste sur le contrôle de choix.
+    previous.hidden = true;
+    document.dispatchEvent(new CustomEvent('tiktok:filter'));
+    const card = cards.get(id);
+    card.hidden = false;
+    mount.replaceChildren(card);
+    setupTikTokPlayers(mount);
+    current = select.value = id;
+    picker.querySelectorAll('[data-home-video]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.homeVideo === id));
+    });
+    picker.querySelector('[role=status]').textContent = `${card.querySelector('h3').textContent} : présentation sélectionnée. Chargez le lecteur pour la regarder.`;
+  }
+  select.addEventListener('change', () => choose(select.value));
+  picker.querySelectorAll('[data-home-video]').forEach(button => {
+    button.addEventListener('click', () => choose(button.dataset.homeVideo));
+  });
+  picker.hidden = false;
+}
+
 export function setupVideoLibrary() {
   const library = document.querySelector('[data-video-library]');
   if (!library) return;

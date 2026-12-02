@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-02T11:35:55.723Z",
+  "base": "http://127.0.0.1:4189/",
+  "tests": [
+    "desktop : huit choix sur place, zéro demande TikTok et accessibilité",
+    "mobile : huit choix sur place, zéro demande TikTok et accessibilité",
+    "tablette : huit choix sur place, zéro demande TikTok et accessibilité",
+    "Clavier, initialisation unique et fermeture du lecteur lors du changement (lecteur simulé)",
+    "Sans JavaScript : présentation initiale et accès à toute la galerie conservés",
+    "Lecture réelle depuis l’accueil : Manengouba sur téléphone"
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "name": "desktop",
+      "violations": []
+    },
+    {
+      "name": "mobile",
+      "violations": []
+    },
+    {
+      "name": "tablette",
+      "violations": []
+    }
+  ],
+  "provider": {
+    "id": "manengouba-ht-visual",
+    "state": "error",
+    "media": null,
+    "playback": false,
+    "message": "TikTok signale un problème de lecture (code 3001). Le lien « Voir sur TikTok » reste disponible ; vous pouvez aussi réessayer."
+  }
+}
