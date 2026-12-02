@@ -78,3 +78,21 @@ Les résultats sont enregistrés séparément dans `tests-videos.json` et `tests
 - Les huit lecteurs ont été essayés dans Edge. **Sept vidéos ont réellement avancé au-delà de deux secondes**, avec un élément vidéo chargé et sans erreur média. Tagidor échoue avec des refus HTTP 403 et l’erreur TikTok 3001 ; son lien externe et les commandes de secours restent présents.
 
 Ce résultat actualise les premiers essais, où la vidéo nationale ne démarrait pas non plus. Les restrictions peuvent varier selon la publication, la session ou le réseau. Une lecture observée pendant ce contrôle ne garantit pas une disponibilité permanente chez TikTok.
+
+## Publication et vérification en ligne
+
+La version `d583dc3af5ff71e234a508c5999d15653f9b4574` est publiée sur GitHub Pages ; [le déploiement s’est terminé avec succès](https://github.com/minlangrayan-ship-i/cameroun-decouverte/actions/runs/46871569981).
+
+Les **47 pages et ressources contrôlées** répondent en HTTPS sans connexion et correspondent aux fichiers locaux : [rapport de publication](publication-videos.json).
+
+Les **huit scénarios** ont été exécutés à nouveau sur le site public. Les trois formats de bibliothèque passent les contrôles de filtres et d’accessibilité ciblée ; aucune erreur JavaScript liée à l’application n’a été observée. Le contrôle réel retrouve **sept lectures avec un avancement au-delà de deux secondes**, contre un refus média pour Tagidor (HTTP 403 / erreur 3001). Le résultat par publication figure dans [tests-videos-public.json](tests-videos-public.json).
+
+Captures réelles de l’interface publique, sans republication de plans du créateur :
+
+| Interface | Ordinateur | Téléphone | Tablette |
+| --- | --- | --- | --- |
+| Bibliothèque | [Capture](captures-videos/bibliotheque-desktop.jpg) | [Capture](captures-videos/bibliotheque-mobile.jpg) | [Capture](captures-videos/bibliotheque-tablette.jpg) |
+| Façade Tagidor | [Capture](captures-videos/tagidor-desktop.jpg) | [Capture](captures-videos/tagidor-mobile.jpg) | [Capture](captures-videos/tagidor-tablette.jpg) |
+| Escales de l’accueil | [Capture](captures-videos/escales-accueil-desktop.jpg) | [Capture](captures-videos/escales-accueil-mobile.jpg) | [Capture](captures-videos/escales-accueil-tablette.jpg) |
+
+[Complément régional sur Nkongsamba, téléphone](captures-videos/nkongsamba-mobile.jpg).

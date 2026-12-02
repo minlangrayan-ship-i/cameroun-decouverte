@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-02T11:29:59.025Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "tests": [
+    "Bibliothèque desktop : filtres, pagination, liens et accessibilité",
+    "Bibliothèque mobile : filtres, pagination, liens et accessibilité",
+    "Bibliothèque tablette : filtres, pagination, liens et accessibilité",
+    "Contexte régional : Bafoussam, Foumban et Nkongsamba",
+    "Accueil, galerie et lien direct vers une vidéo initialement masquée",
+    "Contrat simulé : un seul lecteur et fermeture après filtrage",
+    "Sans JavaScript : huit publications originales et leurs localisations",
+    "Nouvelles publications réelles : lecteur, commandes, titre et résultat de lecture"
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "name": "desktop",
+      "violations": []
+    },
+    {
+      "name": "mobile",
+      "violations": []
+    },
+    {
+      "name": "tablette",
+      "violations": []
+    }
+  ],
+  "provider": [
+    {
+      "id": "tagidor-ht-visual",
+      "state": "error",
+      "playback": false,
+      "media": null,
+      "message": "TikTok signale un problème de lecture (code 3001). Le lien « Voir sur TikTok » reste disponible ; vous pouvez aussi réessayer.",
+      "statuses": [
+        {
+          "host": "v16-webapp-prime.tiktok.com",
+          "status": 403
+        },
+        {
+          "host": "v19-webapp-prime.tiktok.com",
+          "status": 403
+        }
+      ]
+    },
+    {
+      "id": "manengouba-ht-visual",
+      "state": "playing",
+      "playback": true,
+      "media": {
+        "currentTime": 2.240726,
+        "readyState": 4,
+        "error": null
+      },
+      "message": "Lecture TikTok en cours.",
+      "statuses": []
+    },
+    {
+      "id": "rhumsiki-ht-visual",
+      "state": "playing",
+      "playback": true,
+      "media": {
+        "currentTime": 2.21922,
+        "readyState": 4,
+        "error": null
+      },
+      "message": "Lecture TikTok en cours.",
+      "statuses": []
+    },
+    {
+      "id": "noun-ht-visual",
+      "state": "playing",
+      "playback": true,
+      "media": {
+        "currentTime": 2.226858,
+        "readyState": 4,
+        "error": null
+      },
+      "message": "Lecture TikTok en cours.",
+      "statuses": []
+    },
+    {
+      "id": "montagnes-ouest-ht-visual",
+      "state": "playing",
+      "playback": true,
+      "media": {
+        "currentTime": 2.200091,
+        "readyState": 4,
+        "error": null
+      },
+      "message": "Lecture TikTok en cours.",
+      "statuses": []
+    },
+    {
+      "id": "visiter-cameroun-ht-visual",
+      "state": "playing",
+      "playback": true,
+      "media": {
+        "currentTime": 2.159456,
+        "readyState": 4,
+        "error": null
+      },
+      "message": "Lecture TikTok en cours.",
+      "statuses": []
+    },
+    {
+      "id": "voyage-cameroun-ht-visual",
+      "state": "playing",
+      "playback": true,
+      "media": {
+        "currentTime": 2.217962,
+        "readyState": 4,
+        "error": null
+      },
+      "message": "Lecture TikTok en cours.",
+      "statuses": []
+    },
+    {
+      "id": "cameroun-ht-visual",
+      "state": "playing",
+      "playback": true,
+      "media": {
+        "currentTime": 2.22742,
+        "readyState": 4,
+        "error": null
+      },
+      "message": "Lecture TikTok en cours.",
+      "statuses": []
+    }
+  ]
+}
