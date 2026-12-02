@@ -105,3 +105,9 @@ Le sélecteur corrige la visibilité de la sélection : les autres publications 
 Sans JavaScript, le film initial et le lien vers les huit publications de la galerie restent accessibles. Les essais spécifiques sont consignés dans `tests-videos-accueil.json` et, après contrôle en ligne, `tests-videos-accueil-public.json`. Les captures se trouvent dans `captures-videos-accueil/`.
 
 Le contrôle local couvre les huit choix sur trois formats, l’usage au clavier, le maintien du focus, l’absence de demandes TikTok avant lecture, la fermeture du lecteur précédent et l’absence de doubles gestionnaires. Les trois analyses axe ne détectent pas de violation. L’essai réel depuis l’accueil a rencontré une erreur TikTok 3001 pour Manengouba lors de cette session ; il n’est pas présenté comme une lecture réussie. Cette vidéo avait avancé pendant les essais précédents de la galerie, ce qui confirme la variabilité déjà documentée sans garantir la lecture dans une nouvelle session.
+
+Le sélecteur est publié avec le commit `549fc4e65064be13ea6c7eb75598e2e3ad6d955c` : [déploiement réussi](https://github.com/minlangrayan-ship-i/cameroun-decouverte/actions/runs/46873101839). Les [47 ressources publiques contrôlées](publication-videos-accueil.json) correspondent aux fichiers locaux. Les [six scénarios sur le site public](tests-videos-accueil-public.json) confirment les interactions et trois états sans violation axe détectée. Dans cet essai réel public, Manengouba renvoie aussi une erreur TikTok 3001 ; `playback` reste donc `false` pour ce scénario. Les attentes du test sont bornées même si aucun élément vidéo ne devient disponible.
+
+- [Sélecteur sur ordinateur](captures-videos-accueil/desktop.jpg)
+- [Sélecteur sur téléphone](captures-videos-accueil/mobile.jpg)
+- [Sélecteur sur tablette](captures-videos-accueil/tablette.jpg)

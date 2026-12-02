@@ -76,8 +76,8 @@ try{
     const frame=p.frameLocator('#home-video-player iframe');
     try{await frame.getByText('Decline optional cookies',{exact:true}).click({timeout:8000});}catch{}
     try{await frame.getByRole('button',{name:'Play video',exact:true}).click({timeout:8000});}catch{}
-    try{await expect.poll(()=>frame.locator('video').first().evaluate(v=>v.currentTime),{timeout:15000}).toBeGreaterThan(2);}catch{}
-    let media=null;try{media=await frame.locator('video').first().evaluate(v=>({currentTime:v.currentTime,readyState:v.readyState,error:v.error?.code||null}));}catch{}
+    try{await expect.poll(()=>frame.locator('video').first().evaluate(v=>v.currentTime,undefined,{timeout:1000}),{timeout:15000}).toBeGreaterThan(2);}catch{}
+    let media=null;try{media=await frame.locator('video').first().evaluate(v=>({currentTime:v.currentTime,readyState:v.readyState,error:v.error?.code||null}),undefined,{timeout:1000});}catch{}
     report.provider={id:'manengouba-ht-visual',state:await p.locator('#home-video-player .tiktok-card').getAttribute('data-player-state'),media,playback:Boolean(media?.currentTime>2&&!media.error),message:await p.locator('#home-video-player .tiktok-state').textContent()};
     console.log('PROVIDER',JSON.stringify(report.provider));await c.close();
   });

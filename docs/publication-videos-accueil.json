@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-02T11:38:41.119Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "commit": "549fc4e65064be13ea6c7eb75598e2e3ad6d955c",
+  "passed": true,
+  "resources": 47,
+  "publicWithoutAuthentication": true,
+  "deployment": {
+    "id": 46873101839,
+    "url": "https://github.com/minlangrayan-ship-i/cameroun-decouverte/actions/runs/46873101839",
+    "status": "completed",
+    "conclusion": "success",
+    "commit": "549fc4e65064be13ea6c7eb75598e2e3ad6d955c"
+  },
+  "results": [
+    {
+      "path": "destinations.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "galerie.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieu.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "preparer.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "sejour.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "tarifs.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "videos.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/anastasie.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/baleng.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/batanga.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/bertoua.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/ekom.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/foumban.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/hotel.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/limbe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/lobe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/lobeke.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mall.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mefou.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/metche.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mont-cameroun.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/mont.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/nkolandom.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/phare.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/restaurant.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "lieux/zoo.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/bafoussam.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/bertoua.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/buea.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/douala.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/ebolowa.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/foumban.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/kribi.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/limbe.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/ngaoundere.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/nkongsamba.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "villes/yaounde.html",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "script.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "planner.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "sejour-redirect.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "tiktok.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "video-library.js",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    },
+    {
+      "path": "data/villes.json",
+      "status": 200,
+      "https": true,
+      "matchesLocal": true
+    }
+  ]
+}
