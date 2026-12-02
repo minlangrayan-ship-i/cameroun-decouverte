@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "cities": [
+    {
+      "id": "douala",
+      "name": "Douala",
+      "region": "Littoral",
+      "image": "douala-pont-wouri",
+      "tagline": "Une énergie urbaine",
+      "description": "Du Wouri aux adresses urbaines, explorez les lieux documentés de Douala et préparez vos pauses en ville.",
+      "featured": true,
+      "tiktokIds": [],
+      "youtubePlaces": []
+    },
+    {
+      "id": "yaounde",
+      "name": "Yaoundé",
+      "region": "Centre",
+      "image": "anastasie",
+      "tagline": "La ville côté jardin",
+      "description": "Un jardin au cœur de la ville, le zoo de Mvog-Betsi et une escapade vers la Méfou : chaque fiche précise sa localisation.",
+      "featured": true,
+      "tiktokIds": [],
+      "youtubePlaces": [
+        "mefou"
+      ]
+    },
+    {
+      "id": "kribi",
+      "name": "Kribi",
+      "region": "Sud",
+      "image": "kribi-plage",
+      "tagline": "L’appel de l’Atlantique",
+      "description": "Plages, chutes de la Lobé et pauses gourmandes : découvrez Kribi et les lieux proches de son littoral.",
+      "featured": true,
+      "tiktokIds": [],
+      "youtubePlaces": [
+        "lobe",
+        "batanga"
+      ]
+    },
+    {
+      "id": "ngaoundere",
+      "name": "Ngaoundéré",
+      "region": "Adamaoua",
+      "image": "mont",
+      "tagline": "Un autre horizon",
+      "description": "Le mont Ngaoundéré et les paysages de l’Adamaoua donnent le ton. Les photos du lac Tison et de la Vina complètent la découverte.",
+      "featured": true,
+      "tiktokIds": [],
+      "youtubePlaces": []
+    },
+    {
+      "id": "bafoussam",
+      "name": "Bafoussam",
+      "region": "Ouest",
+      "image": "bafoussam-lac-baleng",
+      "tagline": "Au cœur des hauts plateaux",
+      "description": "Le lac Baleng et les chutes de la Métché ouvrent des pistes de découverte autour de Bafoussam. Les tarifs des circuits restent distincts des billets d’entrée.",
+      "featured": true,
+      "tiktokIds": [],
+      "youtubePlaces": []
+    },
+    {
+      "id": "bertoua",
+      "name": "Bertoua",
+      "region": "Est",
+      "image": "bertoua",
+      "tagline": "Une porte vers l’Est",
+      "description": "Découvrez les repères de Bertoua. Lobéké se trouve plus loin dans le sud-est du pays : la ville constitue une étape d’accès, pas la localisation du parc.",
+      "featured": true,
+      "tiktokIds": [],
+      "youtubePlaces": []
+    },
+    {
+      "id": "ebolowa",
+      "name": "Ébolowa",
+      "region": "Sud",
+      "image": "nkolandom",
+      "tagline": "Rochers et paysages du Sud",
+      "description": "Autour d’Ébolowa, la fiche de Nkolandom distingue les grottes, les paysages rocheux et les activités dont les conditions doivent être confirmées.",
+      "featured": false,
+      "tiktokIds": [],
+      "youtubePlaces": []
+    },
+    {
+      "id": "foumban",
+      "name": "Foumban",
+      "region": "Ouest",
+      "image": "foumban",
+      "tagline": "Un regard sur le patrimoine",
+      "description": "Découvrez le palais des rois Bamoun à partir de sa fiche documentée, de ses photographies créditées et de sa présentation vidéo.",
+      "featured": false,
+      "tiktokIds": [],
+      "youtubePlaces": [
+        "foumban"
+      ]
+    },
+    {
+      "id": "nkongsamba",
+      "name": "Nkongsamba",
+      "region": "Littoral",
+      "image": "ekom",
+      "tagline": "La force des paysages",
+      "description": "Les chutes d’Ekom-Nkam se trouvent au village Ekom, dans le Moungo. Nkongsamba est la ville de rattachement de cette étape du catalogue.",
+      "featured": false,
+      "tiktokIds": [],
+      "youtubePlaces": [
+        "ekom"
+      ]
+    },
+    {
+      "id": "buea",
+      "name": "Buéa",
+      "region": "Sud-Ouest",
+      "image": "mont-cameroun",
+      "tagline": "L’horizon du mont Cameroun",
+      "description": "La découverte du mont Cameroun se prépare avec les conditions d’accès, l’accompagnement et les recommandations actuelles. Les images ne garantissent pas la faisabilité d’une randonnée.",
+      "featured": false,
+      "tiktokIds": [],
+      "youtubePlaces": []
+    },
+    {
+      "id": "limbe",
+      "name": "Limbé",
+      "region": "Sud-Ouest",
+      "image": "limbe-jardin-botanique",
+      "tagline": "Une pause au jardin",
+      "description": "Le jardin botanique de Limbé est présenté avec ses photos et sa fiche pratique. Les horaires et les conditions de visite restent à confirmer auprès du lieu.",
+      "featured": false,
+      "tiktokIds": [],
+      "youtubePlaces": []
+    }
+  ],
+  "videos": [
+    {
+      "id": "cameroun-ht-visual",
+      "provider": "tiktok",
+      "postId": "7595490221253332226",
+      "url": "https://www.tiktok.com/@ht_visual/video/7595490221253332226",
+      "title": "Le Cameroun vu par HT_Visual",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-01-15",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 36,
+      "description": "Un montage de paysages du Cameroun proposé par HT_Visual, sélectionné pour présenter le pays. Il ne constitue pas une présentation spécifique de chacune des villes du guide.",
+      "sourceDescription": "De quel region est tu au Cameroun et quel est ta ville préférée?#camerountiktok🇨🇲 #dronevideo #pourtoiii ",
+      "scope": "country",
+      "cityId": null,
+      "poster": "ekom"
+    }
+  ],
+  "homeVideos": [
+    "cameroun-ht-visual"
+  ]
+}

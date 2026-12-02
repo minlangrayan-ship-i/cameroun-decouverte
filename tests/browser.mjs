@@ -196,7 +196,8 @@ try {
       assert.equal(links.length, 14);
       for (const link of links) {
         await goto(link);
-        await expect(page.locator("#compteur")).toContainText("recherche");
+        if (link.startsWith('villes/')) await expect(page.locator('.city-heading h1')).toBeVisible();
+        else await expect(page.locator("#compteur")).toContainText("recherche");
         assert.ok(
           (await page.locator(".place-card:visible").count()) > 0,
           link,

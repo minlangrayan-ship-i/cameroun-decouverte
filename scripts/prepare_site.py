@@ -27,14 +27,16 @@ for name in [
     "script.js",
     "media.js",
     "gallery.js",
+    "tiktok.js",
     "planner.js",
     "budget.js",
 ]:
     copy2(ROOT / name, OUTPUT / name)
 (OUTPUT / "data").mkdir(exist_ok=True)
-for name in ["lieux.json", "photos.json", "preparation.json", "medias.json"]:
+for name in ["lieux.json", "photos.json", "preparation.json", "medias.json", "villes.json"]:
     copy2(ROOT / "data" / name, OUTPUT / "data" / name)
 copytree(ROOT / "assets", OUTPUT / "assets", dirs_exist_ok=True)
 copytree(ROOT / "lieux", OUTPUT / "lieux", dirs_exist_ok=True)
+copytree(ROOT / "villes", OUTPUT / "villes", dirs_exist_ok=True)
 (OUTPUT / ".nojekyll").write_text("", "utf8")
 print("Artefact public préparé dans .runtime/site ; aucune donnée de travail ajoutée.")

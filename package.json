@@ -11,6 +11,7 @@
     "test:browser": "node tests/browser.mjs",
     "test:ajouts": "node tests/enrichments.mjs",
     "test:galerie": "node tests/gallery.mjs",
+    "test:tiktok": "node tests/tiktok.mjs",
     "test:budget": "node tests/budget.mjs"
   },
   "devDependencies": {

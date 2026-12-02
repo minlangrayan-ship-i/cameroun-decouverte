@@ -19,6 +19,7 @@ jobs:
           python-version: '3.13'
       - run: python scripts/catalogue.py generate
       - run: python scripts/build.py
+      - run: python scripts/validate_presentations.py
       - run: python -m unittest discover -s tests
       - run: node tests/budget.mjs
       - run: python scripts/prepare_site.py

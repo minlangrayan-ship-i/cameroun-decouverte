@@ -2,6 +2,7 @@
 import { presentationVideos, setupBackground } from './media.js';
 import { setupPlanner } from './planner.js';
 import { createPhotoViewer, setupPhotoLibrary } from './gallery.js';
+import { setupTikTokPlayers } from './tiktok.js';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -509,3 +510,25 @@ initData();
 setupPlanner();
 setupBackground();
 setupPhotoLibrary();
+setupTikTokPlayers();
+
+// Les pages de ville gardent leurs liens vidéo lisibles si les données ne chargent pas.
+async function setupCityMedia() {
+  const mount = $('[data-city-youtube]');
+  if (!mount) return;
+  try {
+    const [cityData, catalogue, photos] = await Promise.all([
+      loadJSON('data/villes.json'), loadJSON('data/lieux.json'), loadJSON('data/photos.json'),
+    ]);
+    const city = cityData.cities.find(c => c.id === mount.dataset.cityYoutube);
+    if (!city) return;
+    const sections = city.youtubePlaces.map(id => {
+      const place = catalogue.places.find(p => p.id === id);
+      return place && presentationVideos(place, photos.find(p => p.id === place.image));
+    }).filter(Boolean);
+    if (sections.length) mount.replaceChildren(...sections);
+  } catch {
+    // Le contenu statique et les liens officiels sont déjà présents : pas de faux lecteur.
+  }
+}
+setupCityMedia();

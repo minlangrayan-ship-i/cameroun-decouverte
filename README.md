@@ -37,6 +37,11 @@ scripts/sections.py        Gabarits complémentaires du préparateur et des fich
 planner.js / budget.js     Interface et calcul des unités dans le navigateur
 media.js                   Lecteurs au clic et paysage animé conditionnel
 galerie.html / gallery.js  Galerie documentaire, filtres et visionneuse partagée
+villes/*.html              11 pages de ville avec lieux et présentations disponibles
+data/villes.json           Villes et sélection éditoriale TikTok, sans copie des prix
+tiktok.js                  Lecteur officiel au clic, contrôle des messages et repli
+scripts/cities.py          Construction statique des villes et de la présentation d’accueil
+scripts/validate_presentations.py  Correspondances géographiques et sources des vidéos
 editorial/gallery-import.json  Décisions d’import et exclusions du dossier fourni
 style.css                  Design system, composants et responsive
 script.js                  Navigation, filtres, URL, fiches et galerie
@@ -56,6 +61,9 @@ docs/                      Bilan, résultats et captures réelles
 Le navigateur utilise seulement **HTML, CSS et JavaScript natif**. Python intervient pendant la construction ; il n'y a pas de serveur Python à héberger, de base de données ni de framework frontend. Playwright et axe sont des outils de test uniquement.
 
 ## Pages et parcours
+
+- **Villes** : les six cartes de l’accueil ouvrent leurs pages dédiées. Les 11 villes présentes dans le catalogue possèdent une page accessible depuis ces parcours et les liens entre villes. Chaque page reprend ses lieux réels et renvoie vers le catalogue filtré. Les vidéos YouTube disponibles sont réutilisées depuis les fiches ; aucun montage national n’est attribué à une ville sans correspondance vérifiée.
+- **Présentation TikTok de l’accueil** : la vidéo fournie de HT_Visual est intégrée via le lecteur officiel après un clic, avec auteur et lien externe. Le lecteur s’affiche, mais **la lecture n’a pas pu être confirmée dans l’environnement de test** : TikTok renvoie des refus HTTP 403 et une erreur 3001. Message, nouvelle tentative, fermeture et lien externe sont disponibles. Voir [le bilan TikTok et ses limites](docs/PRESENTATIONS-TIKTOK.md).
 
 - **Accueil** : Ekom-Nkam en grand format, avec image immédiate et boucle vidéo conditionnelle, deux aperçus de lieux, recherche par texte/ville/envie, six villes principales, sélection de trois lieux, huit entrées par envie, encart Ekom-Nkam et introduction aux informations pratiques. Les liens de ville et de catégorie préremplissent les filtres.
 - **Destinations** : 19 lieux au relevé initial. Recherche insensible aux accents et à la casse ; tous les mots cherchés doivent correspondre. Ville et catégorie se combinent avec le texte. Compteur, réinitialisation et état sans résultat. Les paramètres `q`, `ville`, `categorie` restent dans l'URL pour partager une recherche. Un critère inconnu produit un état sans résultat explicite.
@@ -221,6 +229,7 @@ Avec le serveur local lancé :
 npm run test:budget
 npm run test:ajouts
 npm run test:galerie
+npm run test:tiktok
 ```
 
 Les budgets Python et JavaScript sont comparés sur six cas communs, dont forfait, chambre, données inconnues, ancien tarif et circuit. Les tests navigateur vérifient les trois dimensions, le préparateur, les chargements vidéo conditionnels, les lecteurs officiels et le refus d’intégration simulé. Les captures réelles et limites sont répertoriées dans [le bilan des ajouts](docs/AJOUTS-PYTHON-VIDEOS.md).

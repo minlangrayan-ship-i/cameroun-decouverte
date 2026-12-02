@@ -85,6 +85,7 @@ export function presentationVideos(place, photo) {
       ),
     );
     button.addEventListener("click", async () => {
+      document.dispatchEvent(new CustomEvent('external-media:activate', { detail: 'youtube' }));
       button.disabled = true;
       status.textContent = "Chargement du lecteur officiel YouTube…";
       let timeout;
@@ -148,6 +149,10 @@ export function presentationVideos(place, photo) {
   });
   return section;
 }
+
+document.addEventListener('external-media:activate', event => {
+  if (event.detail !== 'youtube') activePlayer?.pauseVideo?.();
+});
 
 export async function setupBackground() {
   const video = document.querySelector("#hero-video"),
