@@ -22,6 +22,7 @@ for name in [
     "lieu.html",
     "preparer.html",
     "galerie.html",
+    "videos.html",
     "sitemap.xml",
     "robots.txt",
     "style.css",
@@ -29,6 +30,7 @@ for name in [
     "media.js",
     "gallery.js",
     "tiktok.js",
+    "video-library.js",
     "planner.js",
     "budget.js",
 ]:

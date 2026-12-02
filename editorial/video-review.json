@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-02",
+  "creator": "https://www.tiktok.com/@ht_visual",
+  "method": "Profil public et sélection accessible via son intégration officielle ; métadonnées des publications individuelles contrôlées.",
+  "limit": "11 publications accessibles dans cette sélection ; le profil complet n’a pas chargé les publications malgré le défilement. Ce relevé n’est pas exhaustif du compte.",
+  "verification": "Auteur, identifiants, légendes, dates et durées contrôlés. Les essais de lecture sont consignés séparément ; ils ne constituent pas une vérification de chaque plan ni un visionnage intégral de toutes les publications.",
+  "selected": [
+    {
+      "id": "7595490221253332226",
+      "url": "https://www.tiktok.com/@ht_visual/video/7595490221253332226",
+      "scope": "country",
+      "location": "Cameroun · plusieurs paysages"
+    },
+    {
+      "id": "7627211674570820886",
+      "url": "https://www.tiktok.com/@ht_visual/video/7627211674570820886",
+      "scope": "place",
+      "location": "Bangou · Tagidor"
+    },
+    {
+      "id": "7606408626563009814",
+      "url": "https://www.tiktok.com/@ht_visual/video/7606408626563009814",
+      "scope": "place",
+      "location": "Massif du Manengouba"
+    },
+    {
+      "id": "7596046156098997526",
+      "url": "https://www.tiktok.com/@ht_visual/video/7596046156098997526",
+      "scope": "place",
+      "location": "Rhumsiki"
+    },
+    {
+      "id": "7629458933895138582",
+      "url": "https://www.tiktok.com/@ht_visual/video/7629458933895138582",
+      "scope": "region",
+      "location": "Noun · site précis non nommé"
+    },
+    {
+      "id": "7609018730047147286",
+      "url": "https://www.tiktok.com/@ht_visual/video/7609018730047147286",
+      "scope": "region",
+      "location": "Montagnes de l’Ouest · site non précisé"
+    },
+    {
+      "id": "7635380969444363542",
+      "url": "https://www.tiktok.com/@ht_visual/video/7635380969444363542",
+      "scope": "country",
+      "location": "Cameroun · plusieurs paysages"
+    },
+    {
+      "id": "7594946348382817558",
+      "url": "https://www.tiktok.com/@ht_visual/video/7594946348382817558",
+      "scope": "country",
+      "location": "Cameroun · plusieurs paysages"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "7591470713203199254",
+      "url": "https://www.tiktok.com/@ht_visual/video/7591470713203199254",
+      "reason": "Bilan de prestations du vidéaste ; pas une présentation touristique identifiée."
+    },
+    {
+      "id": "7295091042901118241",
+      "url": "https://www.tiktok.com/@ht_visual/video/7295091042901118241",
+      "reason": "Le montage et sa légende ne permettent pas d’attribuer tous les paysages à une destination précise du guide."
+    },
+    {
+      "id": "7610873914918587670",
+      "url": "https://www.tiktok.com/@ht_visual/video/7610873914918587670",
+      "reason": "Chutes non nommées dans la légende ; aucun rattachement aux chutes du catalogue sans identification suffisante."
+    }
+  ]
+}

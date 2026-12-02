@@ -37,6 +37,7 @@ scripts/sections.py        Gabarits complémentaires du préparateur et des fich
 planner.js / budget.js     Interface et calcul des unités dans le navigateur
 media.js                   Lecteurs au clic et paysage animé conditionnel
 galerie.html / gallery.js  Galerie documentaire, filtres et visionneuse partagée
+videos.html / video-library.js  Sélection de HT_Visual, recherche et filtres régionaux
 villes/*.html              11 pages de ville avec lieux et présentations disponibles
 data/villes.json           Villes et sélection éditoriale TikTok, sans copie des prix
 tiktok.js                  Lecteur officiel au clic, contrôle des messages et repli
@@ -63,7 +64,7 @@ Le navigateur utilise seulement **HTML, CSS et JavaScript natif**. Python interv
 ## Pages et parcours
 
 - **Villes** : les six cartes de l’accueil ouvrent leurs pages dédiées. Les 11 villes présentes dans le catalogue possèdent une page accessible depuis ces parcours et les liens entre villes. Chaque page reprend ses lieux réels et renvoie vers le catalogue filtré. Les vidéos YouTube disponibles sont réutilisées depuis les fiches ; aucun montage national n’est attribué à une ville sans correspondance vérifiée.
-- **Présentation TikTok de l’accueil** : la vidéo fournie de HT_Visual est intégrée via le lecteur officiel après un clic, avec auteur et lien externe. Le lecteur s’affiche, mais **la lecture n’a pas pu être confirmée dans l’environnement de test** : TikTok renvoie des refus HTTP 403 et une erreur 3001. Message, nouvelle tentative, fermeture et lien externe sont disponibles. Voir [le bilan TikTok et ses limites](docs/PRESENTATIONS-TIKTOK.md).
+- **Vidéos de découverte** : huit publications de HT_Visual, dont Tagidor à Bangou, les monts Manengouba, Rhumsiki, le Noun et les montagnes de l’Ouest. Recherche et région combinables, liens partageables, lecteur officiel au clic, un seul lecteur actif. Bafoussam, Foumban et Nkongsamba reçoivent des compléments régionaux explicitement localisés. La lecture dépend aussi des restrictions TikTok ; le rapport distingue les lectures observées des erreurs du fournisseur. Voir [la sélection et les vérifications](docs/VIDEOS-HT-VISUAL.md).
 
 - **Accueil** : Ekom-Nkam en grand format, avec image immédiate et boucle vidéo conditionnelle, deux aperçus de lieux, recherche par texte/ville/envie, six villes principales, sélection de trois lieux, huit entrées par envie, encart Ekom-Nkam et introduction aux informations pratiques. Les liens de ville et de catégorie préremplissent les filtres.
 - **Destinations** : 19 lieux au relevé initial. Recherche insensible aux accents et à la casse ; tous les mots cherchés doivent correspondre. Ville et catégorie se combinent avec le texte. Compteur, réinitialisation et état sans résultat. Les paramètres `q`, `ville`, `categorie` restent dans l'URL pour partager une recherche. Un critère inconnu produit un état sans résultat explicite.
@@ -217,7 +218,7 @@ Pour remplacer la vidéo, vérifier d’abord le lieu et la licence, conserver l
 
 ## SEO et sécurité
 
-19 fiches préconstruites lisibles sans JavaScript, titres et descriptions propres, URL canoniques HTTPS, Open Graph, carte sociale, JSON-LD `WebPage`, `TouristAttraction` et fil d’Ariane. Aucun faux avis, prix garanti ou classement. `sitemap.xml` comporte 24 URL canoniques. Le `robots.txt` du projet est fourni ; sur GitHub Pages sous un sous-dossier, seuls les réglages robots à la racine du domaine ont autorité. Soumettre le sitemap dans une propriété Search Console autorisée est une action de suivi possible ; aucune indexation ou position n’est promise.
+19 fiches préconstruites lisibles sans JavaScript, titres et descriptions propres, URL canoniques HTTPS, Open Graph, carte sociale, JSON-LD `WebPage`, `TouristAttraction` et fil d’Ariane. Aucun faux avis, prix garanti ou classement. `sitemap.xml` comporte 36 URL canoniques. Le `robots.txt` du projet est fourni ; sur GitHub Pages sous un sous-dossier, seuls les réglages robots à la racine du domaine ont autorité. Soumettre le sitemap dans une propriété Search Console autorisée est une action de suivi possible ; aucune indexation ou position n’est promise.
 
 La CSP restreint les ressources à l’origine du site et aux hôtes indispensables au lecteur officiel après activation. Le JSON-LD reçoit un hachage CSP. Pas de clé API, mot de passe ou identifiant de déploiement dans l’artefact public. Données dynamiques affichées par `textContent`, HTML généré échappé, URL externes HTTPS. Les originaux et outils privés restent dans `.runtime`, ignoré par Git et exclu de l’artefact. Le dépôt étant public, son code reste consultable et copiable.
 
@@ -232,6 +233,7 @@ npm run test:budget
 npm run test:ajouts
 npm run test:galerie
 npm run test:tiktok
+npm run test:videos
 ```
 
 Les budgets Python et JavaScript sont comparés sur six cas communs, dont forfait, chambre, données inconnues, ancien tarif et circuit. Les tests navigateur vérifient les trois dimensions, le préparateur, les chargements vidéo conditionnels, les lecteurs officiels et le refus d’intégration simulé. Les captures réelles et limites sont répertoriées dans [le bilan des ajouts](docs/AJOUTS-PYTHON-VIDEOS.md).

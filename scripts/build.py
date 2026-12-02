@@ -4,7 +4,7 @@ Les textes et attributs sont échappés : une donnée ne devient jamais du code 
 
 import json, html, hashlib, base64
 from sections import planner, static_detail
-from cities import home_presentation, city_page
+from cities import home_presentation, city_page, video_library
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -18,6 +18,7 @@ SITE = "https://minlangrayan-ship-i.github.io/cameroun-decouverte/"
 MEDIA = json.loads((ROOT / "data/medias.json").read_text("utf8"))["background"]
 CITY_DATA = json.loads((ROOT / "data/villes.json").read_text("utf8"))
 CITY_BY_NAME = {c["name"]: c for c in CITY_DATA["cities"]}
+VIDEO_BY_ID = {v["id"]: v for v in CITY_DATA["videos"]}
 
 
 def esc(value):
@@ -61,6 +62,8 @@ def card(p):
 def header(active, immersive=False):
     if active.startswith(("lieux/", "villes/")):
         active = "destinations.html"
+    if active == "videos.html":
+        active = "galerie.html"
     items = [
         ("index.html", "Accueil"),
         ("destinations.html", "Destinations"),
@@ -78,7 +81,7 @@ def header(active, immersive=False):
 
 
 def footer():
-    return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="preparer.html">Préparer mon séjour</a><a href="galerie.html">Galerie photo</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frederic Rayan<br><strong>Minlang Ngba</strong></p><a href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Dates de vérification indiquées sur les fiches et les médias.</p></div></footer>"""
+    return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="preparer.html">Préparer mon séjour</a><a href="galerie.html">Galerie photo</a><a href="videos.html">Vidéos de découverte</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frederic Rayan<br><strong>Minlang Ngba</strong></p><a href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Dates de vérification indiquées sur les fiches et les médias.</p></div></footer>"""
 
 
 def shell(filename, title, description, body, immersive=False, place=None, city=None):
@@ -106,6 +109,15 @@ def shell(filename, title, description, body, immersive=False, place=None, city=
             "url": canonical,
             "image": SITE + photo,
             "containedInPlace": {"@type": "Country", "name": "Cameroun"},
+        }
+    if filename == "videos.html":
+        structured["@type"] = "CollectionPage"
+        structured["mainEntity"] = {
+            "@type": "ItemList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": VIDEO_BY_ID[id]["title"], "url": SITE + "videos.html#video-" + id}
+                for i, id in enumerate(CITY_DATA["libraryVideos"], 1)
+            ],
         }
     if filename == "galerie.html":
         structured["mainEntity"] = {
@@ -289,6 +301,7 @@ def photo_library():
             "Le Cameroun,<br>en regards.",
             "Littoral, reliefs et forêts : des lieux réels, leurs photographes et l’histoire de chaque image.",
         )
+        + '<nav class="wrap media-library-tabs" aria-label="Galeries du Cameroun"><a href="galerie.html" aria-current="page">Photographies</a><a href="videos.html">Vidéos de découverte</a></nav>'
         + f"""<section class="wrap photo-library" data-photo-library><div class="gallery-intro"><p>{len(PHOTOS)} photographies documentées. Les dates indiquent la prise de vue lorsqu’elle est connue, jamais une garantie sur l’état actuel des lieux.</p><a class="text-link" href="tarifs.html#credits">Comprendre les crédits et les droits {icon('arrow-up-right')}</a></div><form id="gallery-filters" action="galerie.html" method="get"><fieldset disabled><legend class="sr-only">Trouver une photographie</legend><div><label for="photo-search">Lieu, ville, auteur ou année</label><input id="photo-search" name="q" type="search" placeholder="Kribi, Tison, 1973…" maxlength="120"></div><div><label for="photo-region">Région</label><select id="photo-region" name="region"><option value="">Toutes les régions</option>{''.join('<option>'+esc(region)+'</option>' for region in regions)}</select></div><button class="button primary" type="submit">Rechercher</button><button class="button secondary" type="reset">Réinitialiser</button></fieldset></form><noscript><p class="notice">Toutes les photographies sont affichées. Cliquez sur une image pour l’ouvrir ; les filtres et la visionneuse nécessitent JavaScript.</p></noscript><p id="photo-status" role="status" aria-live="polite">{len(PHOTOS)} photographies</p><div class="photo-library-grid">{''.join(cards)}</div><div id="photo-empty" class="empty-state" hidden><h2>Aucune photographie pour ces critères.</h2><p>Essayez un autre lieu ou retirez le filtre de région.</p><button class="button primary" type="button" data-photo-reset>Voir toutes les photos</button></div><div class="gallery-more"><button id="photo-more" type="button" class="button secondary" hidden>Afficher plus de photos</button></div><aside class="notice"><strong>Des images pour découvrir, pas une promesse de visite.</strong><p>Une photo ne confirme ni l’ouverture, ni l’accès, ni la sécurité d’un lieu. Les vues de Waza (1992) et du lac Baleng (1973) sont des archives. Consultez les informations pratiques et les conseils aux voyageurs avant de partir.</p></aside></section>"""
         + detail()[detail().index("<dialog") :]
     )
@@ -352,6 +365,12 @@ if __name__ == "__main__":
         "Des photographies réelles et documentées du Cameroun, avec lieux, dates, auteurs, licences et sources. Explorez la galerie par région.",
         photo_library(),
     )
+    shell(
+        "videos.html",
+        "Vidéos du Cameroun · HT_Visual",
+        "Découvrez Tagidor, les monts Manengouba, Rhumsiki, le Noun et les paysages du Cameroun à travers une sélection de vidéos de HT_Visual.",
+        video_library(CITY_DATA, image),
+    )
     for place in DATA["places"]:
         shell(
             link(place["id"]),
@@ -375,6 +394,7 @@ if __name__ == "__main__":
             "preparer.html",
             "tarifs.html",
             "galerie.html",
+            "videos.html",
         ]
         + [link(p["id"]) for p in DATA["places"]]
         + ["villes/" + c["id"] + ".html" for c in CITY_DATA["cities"]]
@@ -389,5 +409,5 @@ if __name__ == "__main__":
         "User-agent: *\nAllow: /\nSitemap: " + SITE + "sitemap.xml\n", "utf8"
     )
     print(
-        f"7 pages principales + {len(L)} fiches + {len(CITY_DATA['cities'])} villes · {len(P)} photographies."
+        f"8 pages principales + {len(L)} fiches + {len(CITY_DATA['cities'])} villes · {len(P)} photographies."
     )

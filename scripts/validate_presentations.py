@@ -44,6 +44,13 @@ def validate_presentations(registry, catalogue, photos):
                     city["id"]
                     + ": vidéo non vérifiée pour cette ville ; une présentation générale ne suffit pas."
                 )
+        for id in city.get("relatedTiktokIds", []):
+            if (
+                id not in videos
+                or videos[id].get("scope") not in {"place", "region"}
+                or city["id"] not in videos[id].get("relatedCityIds", [])
+            ):
+                errors.append(city["id"] + ": contexte régional non documenté.")
     post_ids = set()
     for video in videos.values():
         prefix = video["id"] + ": "
@@ -58,7 +65,8 @@ def validate_presentations(registry, catalogue, photos):
             "description",
             "durationSeconds",
             "scope",
-            "poster",
+            "locationLabel",
+            "region",
         ]:
             if not video.get(field):
                 errors.append(prefix + "champ manquant " + field)
@@ -77,7 +85,7 @@ def validate_presentations(registry, catalogue, photos):
             errors.append(prefix + "URL canonique TikTok incorrecte.")
         if video.get("authorUrl") != f"https://www.tiktok.com/@{handle}":
             errors.append(prefix + "profil auteur incorrect.")
-        if video.get("poster") not in photo_ids:
+        if video.get("poster") is not None and video.get("poster") not in photo_ids:
             errors.append(prefix + "aperçu local absent.")
         for field in ["publishedAt", "checkedAt"]:
             try:
@@ -91,9 +99,42 @@ def validate_presentations(registry, catalogue, photos):
             errors.append(prefix + "correspondance géographique non documentée.")
         if video.get("scope") == "country" and video.get("cityId") is not None:
             errors.append(prefix + "une vidéo nationale ne désigne pas une ville.")
+        if video.get("scope") not in {"country", "city", "region", "place"}:
+            errors.append(prefix + "portée géographique inconnue.")
+        if video.get("scope") in {"place", "region"} and (
+            video.get("cityId") is not None or not video.get("locationEvidence")
+        ):
+            errors.append(prefix + "lieu ou région insuffisamment documenté.")
+        if (
+            not isinstance(video.get("durationSeconds"), int)
+            or video["durationSeconds"] <= 0
+        ):
+            errors.append(prefix + "durée incorrecte.")
+        for source in video.get("locationSources", []):
+            if not source.get("url", "").startswith("https://") or not source.get(
+                "label"
+            ):
+                errors.append(prefix + "source géographique incorrecte.")
+            try:
+                date.fromisoformat(source["checkedAt"])
+            except (KeyError, ValueError, TypeError):
+                errors.append(prefix + "date de source incorrecte.")
+        for city_id in video.get("relatedCityIds", []):
+            if (
+                video.get("scope") not in {"place", "region"}
+                or city_id not in cities
+                or video["id"] not in cities[city_id].get("relatedTiktokIds", [])
+            ):
+                errors.append(prefix + "rattachement régional incohérent.")
     for id in registry["homeVideos"]:
         if id not in videos or videos[id].get("scope") != "country":
             errors.append("Accueil : présentation nationale manquante ou incorrecte.")
+    library = registry.get("libraryVideos", [])
+    if len(library) != len(set(library)) or set(library) != set(videos):
+        errors.append("Bibliothèque vidéo : références manquantes ou dupliquées.")
+    for id in registry.get("homeDiscoveryVideos", []):
+        if id not in videos or videos[id].get("scope") != "place":
+            errors.append("Accueil : escale vidéo sans lieu identifié.")
     return errors
 
 

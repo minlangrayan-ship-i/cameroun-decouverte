@@ -46,6 +46,7 @@ class PresentationTests(unittest.TestCase):
         video = self.registry["videos"][0]
         video["scope"] = "city"
         video["cityId"] = self.registry["cities"][0]["id"]
+        video.pop("locationEvidence", None)
         self.assertTrue(
             any(
                 "géographique non documentée" in e
@@ -54,6 +55,24 @@ class PresentationTests(unittest.TestCase):
                 )
             )
         )
+
+    def test_related_country_video_is_rejected(self):
+        self.registry["cities"][0]["relatedTiktokIds"] = [
+            self.registry["homeVideos"][0]
+        ]
+        errors = validate_presentations(self.registry, self.catalogue, self.photos)
+        self.assertTrue(any("contexte régional" in e for e in errors))
+
+    def test_missing_specific_place_evidence_is_rejected(self):
+        video = next(v for v in self.registry["videos"] if v["scope"] == "place")
+        video["locationEvidence"] = ""
+        errors = validate_presentations(self.registry, self.catalogue, self.photos)
+        self.assertTrue(any("insuffisamment documenté" in e for e in errors))
+
+    def test_incomplete_video_library_is_rejected(self):
+        self.registry["libraryVideos"].pop()
+        errors = validate_presentations(self.registry, self.catalogue, self.photos)
+        self.assertTrue(any("références manquantes" in e for e in errors))
 
 
 if __name__ == "__main__":

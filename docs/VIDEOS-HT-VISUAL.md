@@ -1,0 +1,80 @@
+# HT_Visual : une sélection plus large et localisée
+
+Mise à jour du 2 décembre 2026 pour Cameroun Découverte.
+
+## Sélection réalisée
+
+Le travail initial avait retenu uniquement une présentation nationale. Il avait écarté trop largement les vidéos qui nommaient un lieu ou une région sans correspondre exactement à une ville du catalogue.
+
+Huit publications sont désormais accessibles dans [Vidéos de découverte](https://minlangrayan-ship-i.github.io/cameroun-decouverte/videos.html), depuis l’accueil, la galerie et le pied de page.
+
+| Présentation | Portée conservée | Durée | Publication |
+| --- | --- | --- | --- |
+| Tagidor | Bangou, Ouest | 35 s | 10 avril 2026 |
+| Monts Manengouba et lacs | Massif, Littoral / Sud-Ouest | 28 s | 13 février 2026 |
+| Rhumsiki | Lieu nommé, Extrême-Nord | 51 s | 16 janvier 2026 |
+| Une escale dans le Noun | Département ; site non précisé | 39 s | 16 avril 2026 |
+| Montagnes de l’Ouest | Région ; site non précisé | 46 s | 20 février 2026 |
+| Invitation à visiter le Cameroun | Présentation nationale | 58 s | 2 mai 2026 |
+| Voyage à travers le Cameroun | Présentation nationale | 34 s | 13 janvier 2026 |
+| Film choisi pour l’accueil | Présentation nationale | 36 s | 15 janvier 2026 |
+
+Les URL originales, auteurs, dates, durées et justifications sont conservés dans `data/villes.json`. Les métadonnées des nouvelles publications ont été contrôlées directement sur leurs pages TikTok : identifiant, auteur `ht_visual`, légende, date et durée. Une légende attestant un lieu ne constitue pas un visionnage intégral de tous ses plans.
+
+## Pages concernées
+
+- **Accueil** : le film national reste en place, avec un accès visible à la sélection complète et trois escales vers Tagidor, Manengouba et Rhumsiki.
+- **Galerie** : accès aux deux bibliothèques, photographies et vidéos.
+- **Vidéos de découverte** : recherche par lieu ou texte, filtre régional, compteur, état vide, réinitialisation et affichage progressif. Les critères sont conservés dans l’URL. Un lien direct vers une carte initialement masquée la révèle.
+- **Bafoussam** : compléments de découverte dans l’Ouest, avec Tagidor explicitement situé à Bangou et une publication régionale dont le site exact manque.
+- **Foumban** : une publication sur le Noun, distincte du palais de Foumban et sans inventer le nom du site filmé.
+- **Nkongsamba** : le Manengouba est présenté comme une autre destination ; sa vidéo ne devient pas une présentation des chutes d’Ekom-Nkam.
+- **Rhumsiki** : accessible dans la bibliothèque et depuis l’accueil ; aucune attribution à Bertoua ou Ngaoundéré.
+
+Les prix, les 19 fiches de lieux, les 48 photographies, le préparateur de séjour et les vidéos YouTube sont conservés.
+
+## Sources et limites de l’inventaire
+
+L’intégration publique du créateur a rendu accessibles **11 publications**, dont des publications épinglées. Le profil normal affichait son en-tête mais n’a pas chargé les publications malgré le défilement. Ce relevé n’est donc pas un inventaire exhaustif du compte et ne permet pas de prétendre avoir examiné toutes ses vidéos.
+
+Trois publications restent exclues : un bilan professionnel du vidéaste, un montage dont les destinations ne sont pas suffisamment établies et des chutes non nommées dans la légende. Les décisions figurent dans `editorial/video-review.json`. Les chutes non identifiées ne sont pas attribuées arbitrairement à la Lobé, la Métché ou Ekom-Nkam.
+
+La localisation de Tagidor est recoupée avec [l’adresse officielle de l’établissement](https://tagidorresort.com/contact/). Les accès au Manengouba sont documentés dans [Le Cameroun en un regard, page 91](https://www.prc.cm/files/13/5a/7b/62e5904d72cace17d867b8a5cd52e031.pdf#page=91). Le [MINTOUL répertorie le pic de Rhumsiki](https://mintoul.gov.cm/cameroun-en-decouverte/sites-touristiques/). Ces sources ne fournissent pas de tarifs publiés dans cette intervention et ne garantissent pas les conditions actuelles de déplacement.
+
+## Lecteurs, confidentialité et droits
+
+Chaque lecteur TikTok est créé après un clic, avec ses commandes natives, ses crédits, son plein écran et son lien original. Aucune connexion TikTok ne précède l’activation. Les filtres fonctionnent avec le HTML local et ne demandent rien à TikTok. Un seul lecteur est conservé à la fois ; filtrer une carte active retire son iframe.
+
+Les nouveaux lieux ne disposant pas de photographie déjà autorisée dans le guide, leurs couvertures sont typographiques. Aucune photo d’un autre site n’est présentée comme celle du lieu. Aucun fichier vidéo, miniature distante, extrait sonore ou remontage n’est redistribué. Les captures des essais de lecture restent dans `.runtime/`, hors dépôt et hors publication ; les captures publiques montrent les interfaces et les couvertures du site.
+
+Le chargement d’une iframe, le signal « prêt » et une lecture observée sont distingués. Le rapport réel conserve pour chaque vidéo son état, les refus réseau éventuels et, si la lecture démarre, l’avancement temporel de l’élément vidéo. Une erreur conserve les actions Réessayer, Fermer et Voir sur TikTok.
+
+## Maintenance et commandes
+
+1. Ajouter une publication dans `data/villes.json`, avec un identifiant unique, l’URL canonique, les métadonnées vérifiées et la portée `country`, `place`, `region` ou `city`.
+2. Préciser `locationLabel`, `region`, `locationEvidence` et les sources utiles. Utiliser `poster: null` lorsqu’aucune photo autorisée du lieu n’est disponible.
+3. Ajouter son identifiant à `libraryVideos`. Pour un complément régional, renseigner `relatedCityIds` dans la vidéo et `relatedTiktokIds` dans la ville. Les vidéos nationales ne sont pas acceptées comme compléments locaux.
+4. Réserver `cities[].tiktokIds` aux véritables vidéos de cette ville, avec preuve géographique. Documenter les exclusions dans le registre éditorial.
+
+```powershell
+python scripts/build.py
+python scripts/validate_presentations.py
+python -m unittest discover -s tests -q
+node tests/budget.mjs
+node tests/video-library.mjs
+python scripts/prepare_site.py
+```
+
+Fichiers principaux : `scripts/cities.py`, `scripts/build.py`, `scripts/validate_presentations.py`, `data/villes.json`, `video-library.js`, `tiktok.js`, `script.js`, `style.css`, `scripts/prepare_site.py`, tests et pages HTML générées. `video-library.js` ne dépend d’aucun framework.
+
+Les résultats sont enregistrés séparément dans `tests-videos.json` et `tests-videos-public.json`. Les captures réelles de l’interface se trouvent dans `captures-videos/`. Les analyses axe ciblées ne constituent pas une certification complète d’accessibilité.
+
+## Résultats locaux
+
+- 26 tests Python réussis : liens et images des 38 pages, registre vidéo, rejet d’attributions géographiques incorrectes et contrôles existants des données.
+- 6 comparaisons des calculs de budget Python / JavaScript réussies.
+- 8 scénarios navigateur ciblés réussis, avec filtres, régions, état vide, rechargement, liens directs, pages de ville, lecture sans JavaScript et retrait d’un lecteur filtré.
+- Aucune erreur JavaScript liée à l’application ; zéro violation axe dans les trois états de bibliothèque testés.
+- Les huit lecteurs ont été essayés dans Edge. **Sept vidéos ont réellement avancé au-delà de deux secondes**, avec un élément vidéo chargé et sans erreur média. Tagidor échoue avec des refus HTTP 403 et l’erreur TikTok 3001 ; son lien externe et les commandes de secours restent présents.
+
+Ce résultat actualise les premiers essais, où la vidéo nationale ne démarrait pas non plus. Les restrictions peuvent varier selon la publication, la session ou le réseau. Une lecture observée pendant ce contrôle ne garantit pas une disponibilité permanente chez TikTok.

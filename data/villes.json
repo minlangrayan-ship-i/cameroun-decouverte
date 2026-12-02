@@ -10,7 +10,8 @@
       "description": "Du Wouri aux adresses urbaines, explorez les lieux documentés de Douala et préparez vos pauses en ville.",
       "featured": true,
       "tiktokIds": [],
-      "youtubePlaces": []
+      "youtubePlaces": [],
+      "relatedTiktokIds": []
     },
     {
       "id": "yaounde",
@@ -23,7 +24,8 @@
       "tiktokIds": [],
       "youtubePlaces": [
         "mefou"
-      ]
+      ],
+      "relatedTiktokIds": []
     },
     {
       "id": "kribi",
@@ -37,7 +39,8 @@
       "youtubePlaces": [
         "lobe",
         "batanga"
-      ]
+      ],
+      "relatedTiktokIds": []
     },
     {
       "id": "ngaoundere",
@@ -48,7 +51,8 @@
       "description": "Le mont Ngaoundéré et les paysages de l’Adamaoua donnent le ton. Les photos du lac Tison et de la Vina complètent la découverte.",
       "featured": true,
       "tiktokIds": [],
-      "youtubePlaces": []
+      "youtubePlaces": [],
+      "relatedTiktokIds": []
     },
     {
       "id": "bafoussam",
@@ -59,7 +63,11 @@
       "description": "Le lac Baleng et les chutes de la Métché ouvrent des pistes de découverte autour de Bafoussam. Les tarifs des circuits restent distincts des billets d’entrée.",
       "featured": true,
       "tiktokIds": [],
-      "youtubePlaces": []
+      "youtubePlaces": [],
+      "relatedTiktokIds": [
+        "tagidor-ht-visual",
+        "montagnes-ouest-ht-visual"
+      ]
     },
     {
       "id": "bertoua",
@@ -70,7 +78,8 @@
       "description": "Découvrez les repères de Bertoua. Lobéké se trouve plus loin dans le sud-est du pays : la ville constitue une étape d’accès, pas la localisation du parc.",
       "featured": true,
       "tiktokIds": [],
-      "youtubePlaces": []
+      "youtubePlaces": [],
+      "relatedTiktokIds": []
     },
     {
       "id": "ebolowa",
@@ -81,7 +90,8 @@
       "description": "Autour d’Ébolowa, la fiche de Nkolandom distingue les grottes, les paysages rocheux et les activités dont les conditions doivent être confirmées.",
       "featured": false,
       "tiktokIds": [],
-      "youtubePlaces": []
+      "youtubePlaces": [],
+      "relatedTiktokIds": []
     },
     {
       "id": "foumban",
@@ -94,6 +104,9 @@
       "tiktokIds": [],
       "youtubePlaces": [
         "foumban"
+      ],
+      "relatedTiktokIds": [
+        "noun-ht-visual"
       ]
     },
     {
@@ -107,6 +120,9 @@
       "tiktokIds": [],
       "youtubePlaces": [
         "ekom"
+      ],
+      "relatedTiktokIds": [
+        "manengouba-ht-visual"
       ]
     },
     {
@@ -118,7 +134,8 @@
       "description": "La découverte du mont Cameroun se prépare avec les conditions d’accès, l’accompagnement et les recommandations actuelles. Les images ne garantissent pas la faisabilité d’une randonnée.",
       "featured": false,
       "tiktokIds": [],
-      "youtubePlaces": []
+      "youtubePlaces": [],
+      "relatedTiktokIds": []
     },
     {
       "id": "limbe",
@@ -129,7 +146,8 @@
       "description": "Le jardin botanique de Limbé est présenté avec ses photos et sa fiche pratique. Les horaires et les conditions de visite restent à confirmer auprès du lieu.",
       "featured": false,
       "tiktokIds": [],
-      "youtubePlaces": []
+      "youtubePlaces": [],
+      "relatedTiktokIds": []
     }
   ],
   "videos": [
@@ -149,10 +167,222 @@
       "sourceDescription": "De quel region est tu au Cameroun et quel est ta ville préférée?#camerountiktok🇨🇲 #dronevideo #pourtoiii ",
       "scope": "country",
       "cityId": null,
-      "poster": "ekom"
+      "poster": "ekom",
+      "locationLabel": "Cameroun · plusieurs paysages",
+      "region": "Cameroun",
+      "relatedCityIds": [],
+      "locationEvidence": "La légende présente le Cameroun dans son ensemble.",
+      "locationSources": []
+    },
+    {
+      "id": "tagidor-ht-visual",
+      "provider": "tiktok",
+      "postId": "7627211674570820886",
+      "url": "https://www.tiktok.com/@ht_visual/video/7627211674570820886",
+      "title": "Un tour au Tagidor",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-04-10",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 35,
+      "description": "Une escale filmée au Tagidor. L’établissement situe son adresse à Bangou, dans l’Ouest ; cette vidéo complète la découverte de la région autour de Bafoussam.",
+      "sourceDescription": "Un tour au Tagidor. #camerountiktok🇨🇲 #cinematic #adventure #videaste #pourtoiii ",
+      "scope": "place",
+      "cityId": null,
+      "poster": null,
+      "locationLabel": "Bangou · Tagidor",
+      "region": "Ouest",
+      "locationEvidence": "Le créateur nomme Tagidor ; l’adresse officielle confirme Bangou, région de l’Ouest.",
+      "locationSources": [
+        {
+          "url": "https://tagidorresort.com/contact/",
+          "label": "Tagidor — adresse officielle à Bangou",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "relatedCityIds": [
+        "bafoussam"
+      ]
+    },
+    {
+      "id": "manengouba-ht-visual",
+      "provider": "tiktok",
+      "postId": "7606408626563009814",
+      "url": "https://www.tiktok.com/@ht_visual/video/7606408626563009814",
+      "title": "Les monts Manengouba et leurs lacs",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-02-13",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 28,
+      "description": "Le créateur présente les monts Manengouba et les lacs jumeaux après son ascension. Une destination de montagne distincte des chutes d’Ekom-Nkam, à explorer dans le prolongement d’une découverte du Moungo.",
+      "sourceDescription": "les monts Manengouba… / Face aux lacs jumeaux",
+      "scope": "place",
+      "cityId": null,
+      "poster": null,
+      "locationLabel": "Massif du Manengouba",
+      "region": "Littoral / Sud-Ouest",
+      "locationEvidence": "La légende nomme les monts Manengouba et les lacs jumeaux. La source institutionnelle décrit les accès par Bouroukou ou Bangem ; aucun temps routier n’est déduit.",
+      "locationSources": [
+        {
+          "url": "https://www.prc.cm/files/13/5a/7b/62e5904d72cace17d867b8a5cd52e031.pdf#page=91",
+          "label": "Le Cameroun en un regard — accès au Manengouba",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "relatedCityIds": [
+        "nkongsamba"
+      ]
+    },
+    {
+      "id": "rhumsiki-ht-visual",
+      "provider": "tiktok",
+      "postId": "7596046156098997526",
+      "url": "https://www.tiktok.com/@ht_visual/video/7596046156098997526",
+      "title": "Rhumsiki, vu par HT_Visual",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-01-16",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 51,
+      "description": "Une présentation consacrée à Rhumsiki, nommé par le créateur. Ce paysage élargit la sélection au nord du pays ; les conditions actuelles de déplacement restent à vérifier avant toute visite.",
+      "sourceDescription": "Rhumsiki Cameroun ❤️##camerountiktok🇨🇲 #dronevideo #pourtoiii #videaste ",
+      "scope": "place",
+      "cityId": null,
+      "poster": null,
+      "locationLabel": "Rhumsiki",
+      "region": "Extrême-Nord",
+      "locationEvidence": "Le créateur nomme Rhumsiki ; le MINTOUL répertorie le pic de Rhumsiki parmi les sites touristiques.",
+      "locationSources": [
+        {
+          "url": "https://mintoul.gov.cm/cameroun-en-decouverte/sites-touristiques/",
+          "label": "MINTOUL — sites touristiques, pic de Rhumsiki",
+          "checkedAt": "2026-12-02"
+        },
+        {
+          "url": "https://stat.cm/nada/index.php/catalog/100/download/862",
+          "label": "INS — nomenclature des villages de l’Extrême-Nord, Rhumsiki",
+          "checkedAt": "2026-12-02"
+        }
+      ],
+      "relatedCityIds": []
+    },
+    {
+      "id": "noun-ht-visual",
+      "provider": "tiktok",
+      "postId": "7629458933895138582",
+      "url": "https://www.tiktok.com/@ht_visual/video/7629458933895138582",
+      "title": "Une escale dans le Noun",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-04-16",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 39,
+      "description": "Un aperçu d’un site que le créateur situe dans le Noun. Le lieu exact n’est pas nommé dans la légende : cette vidéo présente le département, sans être attribuée au palais de Foumban.",
+      "sourceDescription": "As tu déjà visité ce magnifique site dans Noun Cameroun ? #camerountiktok🇨🇲 #adventure #videographer #cinematic ",
+      "scope": "region",
+      "cityId": null,
+      "poster": null,
+      "locationLabel": "Noun · site précis non nommé",
+      "region": "Ouest",
+      "locationEvidence": "La légende indique le Noun, sans nommer le site. La sélection conserve cette précision départementale.",
+      "locationSources": [],
+      "relatedCityIds": [
+        "foumban"
+      ]
+    },
+    {
+      "id": "montagnes-ouest-ht-visual",
+      "provider": "tiktok",
+      "postId": "7609018730047147286",
+      "url": "https://www.tiktok.com/@ht_visual/video/7609018730047147286",
+      "title": "Les montagnes de l’Ouest",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-02-20",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 46,
+      "description": "Des paysages de montagne que HT_Visual situe dans l’Ouest du Cameroun. La légende ne permet pas de leur attribuer une commune ou un site précis.",
+      "sourceDescription": "Un petit paradis perdue dans les montagnes de L’Ouest Cameroun #camerountiktok🇨🇲 #cinematic #adventure #dronevideo ",
+      "scope": "region",
+      "cityId": null,
+      "poster": null,
+      "locationLabel": "Montagnes de l’Ouest · site non précisé",
+      "region": "Ouest",
+      "locationEvidence": "La légende précise l’Ouest Cameroun, sans ville ni nom de site.",
+      "locationSources": [],
+      "relatedCityIds": [
+        "bafoussam"
+      ]
+    },
+    {
+      "id": "visiter-cameroun-ht-visual",
+      "provider": "tiktok",
+      "postId": "7635380969444363542",
+      "url": "https://www.tiktok.com/@ht_visual/video/7635380969444363542",
+      "title": "Une invitation à visiter le Cameroun",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-05-02",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 58,
+      "description": "Une autre invitation au voyage à travers les paysages du Cameroun. Le montage est conservé comme présentation du pays.",
+      "sourceDescription": "Ceci est un signe que tu dois visiter le  Cameroun #camerountiktok🇨🇲 #pourtoiii ",
+      "scope": "country",
+      "cityId": null,
+      "poster": null,
+      "locationLabel": "Cameroun · plusieurs paysages",
+      "region": "Cameroun",
+      "locationEvidence": "La légende invite à visiter le Cameroun ; aucune ville particulière n’est attribuée au montage.",
+      "locationSources": [],
+      "relatedCityIds": []
+    },
+    {
+      "id": "voyage-cameroun-ht-visual",
+      "provider": "tiktok",
+      "postId": "7594946348382817558",
+      "url": "https://www.tiktok.com/@ht_visual/video/7594946348382817558",
+      "title": "Voyage à travers le Cameroun",
+      "author": "HT_Visual",
+      "authorHandle": "ht_visual",
+      "authorUrl": "https://www.tiktok.com/@ht_visual",
+      "publishedAt": "2026-01-13",
+      "checkedAt": "2026-12-02",
+      "durationSeconds": 34,
+      "description": "Un regard sur les paysages du Cameroun et les détails du voyage. Une présentation complémentaire au film choisi pour l’accueil.",
+      "sourceDescription": "Parfois la vrai beauté se trouve dans les choses simples. Voyage à travers le Cameroun 🇨🇲 #videaste #cinematic #camerountiktok🇨🇲 ",
+      "scope": "country",
+      "cityId": null,
+      "poster": null,
+      "locationLabel": "Cameroun · plusieurs paysages",
+      "region": "Cameroun",
+      "locationEvidence": "La légende indique un voyage à travers le Cameroun sans itinéraire ville par ville.",
+      "locationSources": [],
+      "relatedCityIds": []
     }
   ],
   "homeVideos": [
     "cameroun-ht-visual"
+  ],
+  "libraryVideos": [
+    "tagidor-ht-visual",
+    "manengouba-ht-visual",
+    "rhumsiki-ht-visual",
+    "noun-ht-visual",
+    "montagnes-ouest-ht-visual",
+    "visiter-cameroun-ht-visual",
+    "voyage-cameroun-ht-visual",
+    "cameroun-ht-visual"
+  ],
+  "homeDiscoveryVideos": [
+    "tagidor-ht-visual",
+    "manengouba-ht-visual",
+    "rhumsiki-ht-visual"
   ]
 }

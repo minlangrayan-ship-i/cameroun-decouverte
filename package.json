@@ -13,7 +13,8 @@
     "test:galerie": "node tests/gallery.mjs",
     "test:tiktok": "node tests/tiktok.mjs",
     "test:budget": "node tests/budget.mjs",
-    "test:sejour": "node tests/planning.mjs"
+    "test:sejour": "node tests/planning.mjs",
+    "test:videos": "node tests/video-library.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",

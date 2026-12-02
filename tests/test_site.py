@@ -54,7 +54,7 @@ class SiteTests(unittest.TestCase):
         ids = {p["id"] for p in DATA["places"]}
         self.assertEqual(
             len(pages),
-            7
+            8
             + len(DATA["places"])
             + len(json.loads((ROOT / "data/villes.json").read_text("utf8"))["cities"]),
         )

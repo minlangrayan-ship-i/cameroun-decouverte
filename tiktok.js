@@ -88,6 +88,10 @@ export function setupTikTokPlayers() {
     preview.addEventListener('click', start);
     retry.addEventListener('click', start);
     close.addEventListener('click', () => stop(true));
+    // Une vidéo retirée des résultats ne doit pas conserver son lecteur actif.
+    document.addEventListener('tiktok:filter', () => {
+      if (card.hidden && iframe) stop();
+    });
     if ('IntersectionObserver' in window) new IntersectionObserver(entries => {
       if (!entries[0].isIntersecting && card.dataset.playerState === 'playing') send('pause');
     }, { threshold: .1 }).observe(card);

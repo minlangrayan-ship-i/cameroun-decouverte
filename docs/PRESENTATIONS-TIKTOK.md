@@ -1,5 +1,7 @@
 # Présentation TikTok et pages des villes
 
+**État initial de l’intégration.** La sélection a ensuite été enrichie : huit vidéos, une bibliothèque filtrable et des compléments régionaux sont décrits dans [le bilan actuel HT_Visual](VIDEOS-HT-VISUAL.md). Les limites et résultats ci-dessous correspondent aux premiers essais ; les nouveaux rapports distinguent le résultat de chaque publication.
+
 Intervention du 2 décembre 2026 sur Cameroun Découverte, créé par Frederic Rayan Minlang Ngba.
 
 ## Ce qui a été ajouté
