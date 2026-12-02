@@ -24,11 +24,11 @@ Passer par HTTP : ouvrir `index.html` par double-clic en `file://` empêche gén
 ```text
 index.html                 Accueil immersif, villes, envies, sélection
 destinations.html          Catalogue complet et filtres combinables
-sejour.html                Hôtels, restauration et pauses urbaines
+sejour.html                Redirection compatible avec les anciens liens
 tarifs.html                Tableau, conseils, sources et crédits
 lieu.html                  Ancienne fiche réutilisable : ?id=lobe
 lieux/*.html               19 fiches statiques indexables, générées
-preparer.html              Idées de sorties et calcul documentaire du budget
+preparer.html              Visites, adresses pratiques, sélection et budget
 data/preparation.json      Sélections préparées en Python, sans copie des prix
 data/medias.json           Vidéo de fond : fichiers, auteur, licence et couverture
 editorial/source-watch.json Configuration du suivi des sources, hors site publié
@@ -67,7 +67,7 @@ Le navigateur utilise seulement **HTML, CSS et JavaScript natif**. Python interv
 
 - **Accueil** : Ekom-Nkam en grand format, avec image immédiate et boucle vidéo conditionnelle, deux aperçus de lieux, recherche par texte/ville/envie, six villes principales, sélection de trois lieux, huit entrées par envie, encart Ekom-Nkam et introduction aux informations pratiques. Les liens de ville et de catégorie préremplissent les filtres.
 - **Destinations** : 19 lieux au relevé initial. Recherche insensible aux accents et à la casse ; tous les mots cherchés doivent correspondre. Ville et catégorie se combinent avec le texte. Compteur, réinitialisation et état sans résultat. Les paramètres `q`, `ville`, `categorie` restent dans l'URL pour partager une recherche. Un critère inconnu produit un état sans résultat explicite.
-- **Séjour & sorties** : même logique pour les quatre fiches de séjour et de sorties urbaines. Le site oriente vers les sources et les prestataires ; il n'effectue pas de réservation.
+- **Préparer mon séjour** : un parcours distinct du catalogue, avec des idées de visites, les quatre adresses pratiques existantes (hôtel, restauration et pauses urbaines), une sélection commune et un calcul des coûts documentés. Les adresses suivent la ville et les envies choisies ; on peut consulter leur fiche ou les ajouter au budget. Aucun service de réservation. `sejour.html` redirige vers cette page et conserve les critères compatibles ; sans JavaScript, un lien explicite reste disponible. L’ancienne URL est exclue du sitemap et porte un canonical vers `preparer.html`.
 - **Lieu** : nom, photo, ville, région, localisation documentée, catégories, présentation, activités, points pratiques, tarif et conditions, sources datées, lien cartographique par nom et trois suggestions. Dix fiches ont été enrichies avec les vues du dossier fourni ; la Lobé possède désormais quatre photos. Agrandissement dans une boîte de dialogue : légende, date, auteur, liens de licence/source, flèches du clavier, Échap et retour du focus.
 - **Galerie** : 48 photographies, dont 28 nouveaux fichiers issus du dossier fourni, sans doublons de sources. Recherche par lieu, ville, auteur ou année, combinée à la région ; critères partageables dans l’URL, affichage progressif par 12, état vide et réinitialisation. Les 48 photos restent accessibles sans JavaScript. Les vues de sites sans fiche ne sont pas assimilées à un autre lieu et n’inventent ni tarif ni accès.
 - **Tarifs & sources** : 19 lignes alimentées par les mêmes données que les cartes et les fiches ; tableau défilable sur téléphone, conseils pratiques, 48 photographies créditées et présentation du créateur.
@@ -79,7 +79,7 @@ Les fiches inconnues ou incomplètes proposent un retour au catalogue. Une erreu
 1. Modifier **`data/lieux.json`**, pas les prix dans les fichiers HTML générés.
 2. Chaque lieu possède un identifiant unique, des catégories définies dans `categories`, un `image` correspondant au manifeste photo et une liste `gallery` de photos réellement disponibles.
 3. Renseigner la localisation avec la précision justifiée par une source. Distinguer une ville, ses environs et une étape d'accès. Ne pas inventer de coordonnées GPS.
-4. Indiquer `description`, `activities`, `practical`, `sources` avec URL HTTPS et `checkedAt`, ainsi que la date de consultation du lieu. `group: "sejour"` inclut la fiche dans Séjour ; `destination` la laisse dans le catalogue complet.
+4. Indiquer `description`, `activities`, `practical`, `sources` avec URL HTTPS et `checkedAt`, ainsi que la date de consultation du lieu. `group: "sejour"` inclut la fiche dans les adresses pratiques du préparateur ; tous les lieux restent dans Destinations. Ce groupe éditorial ne crée pas un second catalogue.
 5. Pour `price`, renseigner `status`, `amount` (ou `null`), `currency: "XAF"`, `unit`, `label`, `conditions` et `sourceUrl`. Le lien de prix doit correspondre à une source du lieu. Utiliser « Tarif à confirmer » ou « Sur devis » lorsque le montant manque.
 6. Après relecture des sources, actualiser les dates de consultation dans les données. Les dates éditoriales générales du générateur correspondent au relevé de livraison ; les mettre à jour lors d'un nouveau relevé global.
 7. Reconstruire avec Python 3.11 ou plus récent, puis tester :
@@ -177,7 +177,9 @@ Le workflow manuel **Contrôle éditorial du catalogue** fournit les rapports en
 
 ## Préparer une sortie et calculer un budget
 
-Accès par **Préparer**, l’accueil ou « Ajouter à mon budget » sur une fiche. Critères : ville, envies, temps disponible, personnes, nuits, chambres et budget facultatif. Les sélections préparées par Python sont filtrées en JavaScript. Une idée côtière ordonne le phare, la Lobé et Grand Batanga du centre de Kribi vers le sud ; les autres idées sont des escales individuelles. Les lieux portant une alerte de déplacement ne sont pas automatiquement recommandés ; ils restent consultables et sélectionnables explicitement.
+« Séjour & sorties » est regroupé avec **Préparer mon séjour** : un seul point d’entrée pour les visites, les adresses pratiques et la sélection budgétaire. Les anciens liens continuent à fonctionner. Voir [le détail du regroupement et des vérifications](docs/PREPARER-MON-SEJOUR.md). Test ciblé : `npm run test:sejour` (serveur local démarré).
+
+Accès par **Préparer mon séjour**, l’accueil ou « Ajouter à mon budget » sur une fiche. Critères : ville, envies, temps disponible, personnes, nuits, chambres et budget facultatif. Les sélections préparées par Python sont filtrées en JavaScript. Une idée côtière ordonne le phare, la Lobé et Grand Batanga du centre de Kribi vers le sud ; les autres idées sont des escales individuelles. Les lieux portant une alerte de déplacement ne sont pas automatiquement recommandés ; ils restent consultables et sélectionnables explicitement.
 
 Les coordonnées GPS et temps routiers ne sont actuellement pas suffisamment établis dans le catalogue. **La durée choisie est un objectif, pas une compatibilité garantie** : cette limite reste affichée sur chaque idée. Aucun kilométrage à vol d’oiseau n’est converti en temps de route.
 

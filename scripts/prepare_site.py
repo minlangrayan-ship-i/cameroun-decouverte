@@ -17,6 +17,7 @@ for name in [
     "index.html",
     "destinations.html",
     "sejour.html",
+    "sejour-redirect.js",
     "tarifs.html",
     "lieu.html",
     "preparer.html",

@@ -32,6 +32,7 @@ export async function setupPlanner() {
       form.elements.city.value = byId.get(initial.get("lieu")).city;
     }
     if (initial.has("ville")) form.elements.city.value = initial.get("ville");
+    form.elements.address.value = (initial.get("adresse") || "").slice(0, 120);
     for (const id of initial.getAll("etape"))
       if (byId.has(id)) selected.add(id);
     for (const name of ["people", "nights", "rooms", "budget"]) {
@@ -78,15 +79,18 @@ export async function setupPlanner() {
         make("h2", "Les coûts, poste par poste."),
       );
       panel.querySelector("h2").tabIndex = -1;
+      panel.querySelector("h2").id = "budget-title";
       if (!selected.size) {
         panel.append(
-          make("p", "Ajoutez des lieux depuis les idées proposées."),
+          make("p", "Ajoutez des visites ou des adresses à votre sélection."),
         );
         return;
       }
       const subtotal = make(
         "p",
-        money(calculation.documentedSubtotal),
+        calculation.lines.some(line => line.status === "documented")
+          ? money(calculation.documentedSubtotal)
+          : "Montants à confirmer",
         "budget-total",
       );
       subtotal.id = "budget-total";
@@ -149,7 +153,7 @@ export async function setupPlanner() {
           ),
         );
     }
-    let lastSignature;
+    let lastSignature, showAllIdeas = false;
     function render() {
       if (!form.checkValidity()) return;
       // Une perte de focus peut émettre « change » après « input ». Ne pas
@@ -157,6 +161,7 @@ export async function setupPlanner() {
       const signature = JSON.stringify([
         [...new FormData(form)],
         [...selected],
+        showAllIdeas,
       ]);
       if (signature === lastSignature) return;
       lastSignature = signature;
@@ -166,6 +171,7 @@ export async function setupPlanner() {
           (e) => e.value,
         );
       const limit = form.elements.budget.value;
+      updateAddresses(city, interests);
       const ideas = prep.ideas.filter(
         (idea) =>
           (!city || city === idea.city) &&
@@ -174,16 +180,22 @@ export async function setupPlanner() {
           (limit === "" ||
             budget(idea.placeIds).documentedSubtotal <= Number(limit)),
       );
-      status.textContent = `${ideas.length} idée${ideas.length > 1 ? "s" : ""} à explorer · accès et durée à confirmer`;
+      // Une première sélection courte évite de repousser les adresses et le
+      // budget sous onze grandes cartes, surtout sur téléphone.
+      const displayed = !city && !showAllIdeas ? ideas.slice(0, 3) : ideas;
+      const more = document.querySelector("#more-ideas");
+      more.hidden = displayed.length === ideas.length;
+      more.textContent = `Voir les ${ideas.length - displayed.length} autres idées`;
+      status.textContent = `${ideas.length} idée${ideas.length > 1 ? "s" : ""} à explorer${displayed.length < ideas.length ? ` · ${displayed.length} affichées` : ""} · accès et durée à confirmer`;
       if (!ideas.length)
         results.append(
           make(
             "div",
-            "Aucune idée pour ces critères. Changez de ville, retirez une envie ou élargissez le budget. Les lieux sans coût connu ne sont pas considérés comme gratuits.",
+            "Aucune idée de visite pour ces critères. Consultez les adresses pratiques ci-dessous ou changez de ville, d’envie ou de budget. Les lieux sans coût connu ne sont pas considérés comme gratuits.",
             "notice",
           ),
         );
-      for (const idea of ideas) {
+      for (const idea of displayed) {
         const card = make("article", null, "idea-card"),
           photo = images.get(byId.get(idea.placeIds[0]).image),
           img = make("img");
@@ -256,6 +268,8 @@ export async function setupPlanner() {
       updateBudget();
       const query = new URLSearchParams();
       if (city) query.set("ville", city);
+      if (form.elements.address.value.trim())
+        query.set("adresse", form.elements.address.value.trim());
       for (const name of ["people", "nights", "rooms", "budget", "duration"])
         if (form.elements[name].value !== "")
           query.set(name, form.elements[name].value);
@@ -264,9 +278,56 @@ export async function setupPlanner() {
       history.replaceState(
         null,
         "",
-        location.pathname + (query.size ? "?" + query : ""),
+        location.pathname + (query.size ? "?" + query : "") + location.hash,
       );
     }
+    const normalize = (text) => text.toLocaleLowerCase("fr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    document.querySelector("#more-ideas").addEventListener("click", () => {
+      showAllIdeas = true;
+      render();
+      results.querySelectorAll(".idea-card h2")[3]?.setAttribute("tabindex", "-1");
+      results.querySelectorAll(".idea-card h2")[3]?.focus();
+    });
+    function updateAddresses(city, interests) {
+      const words = normalize(form.elements.address.value.trim()).split(/\s+/).filter(Boolean);
+      let count = 0;
+      // Fiches statiques conservées sans JS ; les critères du séjour les affinent.
+      for (const row of document.querySelectorAll("[data-address]")) {
+        const place = byId.get(row.dataset.address);
+        const text = normalize([place.name, place.city, place.description, ...place.categories.map(c => data.categories[c])].join(" "));
+        row.hidden = Boolean((city && city !== place.city) ||
+          (interests.length && !interests.some(c => place.categories.includes(c))) ||
+          !words.every(word => text.includes(word)));
+        if (!row.hidden) count++;
+        const button = row.querySelector("[data-address-toggle]");
+        const active = selected.has(place.id);
+        button.hidden = false;
+        button.textContent = active ? "Retirer de ma sélection" : "Ajouter à ma sélection";
+        button.setAttribute("aria-pressed", String(active));
+        button.setAttribute("aria-label", `${active ? "Retirer" : "Ajouter"} ${place.name} ${active ? "de" : "à"} ma sélection`);
+      }
+      document.querySelector("#addresses-status").textContent = `${count} adresse${count === 1 ? "" : "s"} pour ces critères`;
+      document.querySelector("#addresses-empty").hidden = count > 0;
+    }
+    document.querySelectorAll("[data-address-toggle]").forEach(button => {
+      button.addEventListener("click", () => {
+        const id = button.dataset.addressToggle;
+        selected.has(id) ? selected.delete(id) : selected.add(id);
+        render();
+        document.querySelector("#selection-status").textContent = `${byId.get(id).name} : ${selected.has(id) ? "ajouté à" : "retiré de"} votre sélection. Le budget est mis à jour ci-dessous.`;
+      });
+    });
+    document.querySelector("#show-all-addresses").addEventListener("click", () => {
+      form.elements.city.value = "";
+      form.elements.address.value = "";
+      form.querySelectorAll('[name="interest"]').forEach(input => input.checked = false);
+      render();
+      document.querySelector("#addresses-title").tabIndex = -1;
+      document.querySelector("#addresses-title").focus();
+    });
+    // Ce champ est associé au formulaire via l’attribut form, mais placé près
+    // des adresses : ses événements ne remontent pas dans le nœud du formulaire.
+    form.elements.address.addEventListener("input", render);
     const extras = document.querySelector("#extra-places");
     data.places.forEach((p) => {
       const label = make("label"),

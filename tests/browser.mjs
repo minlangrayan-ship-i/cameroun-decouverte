@@ -69,7 +69,7 @@ try {
     for (const [name, route] of [
       ["accueil", "index.html"],
       ["destinations", "destinations.html"],
-      ["sejour", "sejour.html"],
+      ["preparer", "preparer.html"],
       ["tarifs", "tarifs.html"],
       ["lieu", "lieu.html?id=lobe"],
     ]) {
@@ -216,11 +216,12 @@ try {
       "baleng",
     );
   });
-  await check("séjour : filtre hôtel", async () => {
+  await check("ancien séjour : redirection et filtre hôtel conservé", async () => {
     await goto("sejour.html?categorie=hotel");
-    await expect(page.locator(".place-card:visible")).toHaveCount(1);
-    await expect(page.locator(".place-card:visible")).toHaveAttribute(
-      "data-id",
+    await expect(page).toHaveURL(/preparer\.html/);
+    await expect(page.locator("[data-address]:visible")).toHaveCount(1);
+    await expect(page.locator("[data-address]:visible")).toHaveAttribute(
+      "data-address",
       "hotel",
     );
   });

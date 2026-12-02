@@ -28,6 +28,20 @@ class Links(HTMLParser):
 
 
 class SiteTests(unittest.TestCase):
+    def test_planning_has_one_canonical_entry(self):
+        legacy = (ROOT / "sejour.html").read_text("utf8")
+        self.assertIn('content="noindex,follow"', legacy)
+        self.assertIn('src="sejour-redirect.js"', legacy)
+        self.assertIn('href="preparer.html"', legacy)
+        self.assertNotIn('sejour.html', (ROOT / 'sitemap.xml').read_text('utf8'))
+        for folder in [ROOT, ROOT / "lieux", ROOT / "villes"]:
+            for path in folder.glob("*.html"):
+                if path.name != 'sejour.html':
+                    self.assertNotIn('href="sejour.html', path.read_text('utf8'), str(path))
+        planner = Links((ROOT / 'preparer.html').read_text('utf8'))
+        for anchor in ['planner', 'adresses', 'budget-panel', 'budget-title']:
+            self.assertIn(anchor, planner.ids)
+
     def test_links_and_anchors(self):
         files = (
             list(ROOT.glob("*.html"))

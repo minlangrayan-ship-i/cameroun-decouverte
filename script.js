@@ -99,9 +99,7 @@ function setupFilters(data) {
   const q = $("#q"),
     city = $("#ville"),
     category = $("#categorie");
-  const available = data.places.filter(
-    (p) => catalogue.dataset.catalogue !== "sejour" || p.group === "sejour",
-  );
+  const available = data.places;
   const cards = new Map(
     $$(".place-card", catalogue).map((card) => [card.dataset.id, card]),
   );

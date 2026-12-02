@@ -64,8 +64,7 @@ def header(active, immersive=False):
     items = [
         ("index.html", "Accueil"),
         ("destinations.html", "Destinations"),
-        ("sejour.html", "Séjour & sorties"),
-        ("preparer.html", "Préparer"),
+        ("preparer.html", "Préparer mon séjour"),
         ("galerie.html", "Galerie"),
         ("tarifs.html", "Tarifs & sources"),
     ]
@@ -79,7 +78,7 @@ def header(active, immersive=False):
 
 
 def footer():
-    return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="sejour.html">Séjour & sorties</a><a href="galerie.html">Galerie photo</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frederic Rayan<br><strong>Minlang Ngba</strong></p><a href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Dates de vérification indiquées sur les fiches et les médias.</p></div></footer>"""
+    return """<footer class="site-footer"><div class="wrap footer-top"><div><a class="brand" href="index.html"><strong>Cameroun<span>Découverte.</span></strong></a><p>Des paysages qui restent.<br>Des repères pour partir informé.</p></div><div><h2>Explorer</h2><a href="destinations.html">Destinations</a><a href="preparer.html">Préparer mon séjour</a><a href="galerie.html">Galerie photo</a><a href="tarifs.html">Tarifs & sources</a></div><div><h2>Le guide</h2><a href="tarifs.html#projet">À propos du projet</a><a href="tarifs.html#credits">Photographies & crédits</a><a href="tarifs.html#pratique">Préparer sa visite</a></div><div><h2>Imaginé et réalisé par</h2><p>Frederic Rayan<br><strong>Minlang Ngba</strong></p><a href="https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></div></div><div class="wrap footer-bottom"><p>© 2026 Cameroun Découverte · Guide indépendant, sans réservation ni affiliation commerciale.</p><p>Dates de vérification indiquées sur les fiches et les médias.</p></div></footer>"""
 
 
 def shell(filename, title, description, body, immersive=False, place=None, city=None):
@@ -167,10 +166,8 @@ def shell(filename, title, description, body, immersive=False, place=None, city=
     output.write_text(page.replace("><", ">\n<") + "\n", "utf8")
 
 
-def filters(group=False):
-    cities = sorted(
-        {p["city"] for p in DATA["places"] if not group or p["group"] == "sejour"}
-    )
+def filters():
+    cities = sorted({p["city"] for p in DATA["places"]})
     opts = lambda values: "".join(
         f'<option value="{esc(v)}">{esc(label)}</option>' for v, label in values
     )
@@ -212,7 +209,7 @@ def home():
         f'<a class="envie" href="destinations.html?categorie={cat}">{image(photo)}<span>{label}</span>{icon("arrow-up-right")}</a>'
         for cat, photo, label in envies
     )
-    return f"""<section class="hero" aria-labelledby="hero-title"><img class="hero-photo" src="{MEDIA['poster']}" srcset="{MEDIA['posterSmall']} 640w, {MEDIA['poster']} 1280w" sizes="100vw" width="1280" height="720" alt="Chutes d’Ekom-Nkam entourées de forêt, filmées en septembre 2013" fetchpriority="high"><video id="hero-video" class="hero-video" muted loop playsinline preload="none" aria-hidden="true"></video><div class="hero-shade"></div><div class="wrap hero-inner"><p class="eyebrow hero-kicker">Un pays. Des mondes à découvrir.</p><h1 id="hero-title">CAMEROUN</h1><div class="hero-lower"><div class="hero-copy"><p class="hero-tagline">Laissez-vous surprendre<br>par l’Afrique en miniature.</p><p>Le souffle de l’Atlantique, la fraîcheur des hauts plateaux, l’énergie des villes. Votre prochaine découverte commence ici.</p><div class="actions"><a class="button primary" href="destinations.html">Explorer les destinations {icon('arrow-up-right')}</a><a class="light-link" href="sejour.html">Des idées de sorties</a></div></div><div class="hero-previews">{previews}</div></div><div class="hero-media-control"><button id="video-toggle" type="button" class="video-toggle" hidden>Activer le paysage animé</button><span id="video-status" class="sr-only" role="status"></span></div><p class="hero-caption">Ekom-Nkam · archive de septembre 2013. <a href="tarifs.html#credits-video">Image et vidéo : GuillaumeG</a></p></div></section><div class="wrap floating-search">{filters()}</div>
+    return f"""<section class="hero" aria-labelledby="hero-title"><img class="hero-photo" src="{MEDIA['poster']}" srcset="{MEDIA['posterSmall']} 640w, {MEDIA['poster']} 1280w" sizes="100vw" width="1280" height="720" alt="Chutes d’Ekom-Nkam entourées de forêt, filmées en septembre 2013" fetchpriority="high"><video id="hero-video" class="hero-video" muted loop playsinline preload="none" aria-hidden="true"></video><div class="hero-shade"></div><div class="wrap hero-inner"><p class="eyebrow hero-kicker">Un pays. Des mondes à découvrir.</p><h1 id="hero-title">CAMEROUN</h1><div class="hero-lower"><div class="hero-copy"><p class="hero-tagline">Laissez-vous surprendre<br>par l’Afrique en miniature.</p><p>Le souffle de l’Atlantique, la fraîcheur des hauts plateaux, l’énergie des villes. Votre prochaine découverte commence ici.</p><div class="actions"><a class="button primary" href="destinations.html">Explorer les destinations {icon('arrow-up-right')}</a><a class="light-link" href="preparer.html">Préparer mon séjour</a></div></div><div class="hero-previews">{previews}</div></div><div class="hero-media-control"><button id="video-toggle" type="button" class="video-toggle" hidden>Activer le paysage animé</button><span id="video-status" class="sr-only" role="status"></span></div><p class="hero-caption">Ekom-Nkam · archive de septembre 2013. <a href="tarifs.html#credits-video">Image et vidéo : GuillaumeG</a></p></div></section><div class="wrap floating-search">{filters()}</div>
  {home_presentation(CITY_DATA, image)}
  <section class="wrap section" aria-labelledby="villes"><div class="section-heading"><div><p class="eyebrow">Les premières escales</p><h2 id="villes">Six villes.<br>Mille façons de les vivre.</h2></div><p>Du littoral aux reliefs de l’Adamaoua : choisissez une ville, puis découvrez ses lieux et ses environs.</p></div><div class="city-grid">{citycards}</div></section>
  <section class="featured-section section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Le détour en vaut la peine</p><h2>Des lieux qui donnent<br>envie de partir.</h2></div><a class="text-link" href="destinations.html">Toutes les destinations {icon('arrow-right')}</a></div><div class="featured-grid">{''.join(card(L[id]) for id in ['lobe','nkolandom','baleng'])}</div></div></section>
@@ -221,24 +218,17 @@ def home():
  <section class="wrap section practical-intro"><div><p class="eyebrow">L’envie de partir, les repères en plus</p><h2>Un beau voyage<br>se prépare aussi.</h2></div><div><p>Un billet d’entrée, un guide et une nuit d’hôtel ne couvrent pas les mêmes services. Retrouvez les unités, les conditions et les sources pour construire votre budget.</p><a class="text-link" href="tarifs.html">Consulter les tarifs et les conseils {icon('arrow-right')}</a><p><a class="text-link" href="preparer.html">Composer une sortie et estimer les coûts →</a></p><p class="small">Guide indépendant créé par Frederic Rayan Minlang Ngba. Les disponibilités et les conditions se confirment auprès des lieux.</p></div></section>"""
 
 
-def catalogue(sejour=False):
-    places = [p for p in DATA["places"] if not sejour or p["group"] == "sejour"]
+def catalogue():
+    places = DATA["places"]
     head = heading(
-        "Séjour & sorties" if sejour else "Les lieux à découvrir",
-        (
-            "Prendre le temps.<br>Profiter du Cameroun."
-            if sejour
-            else "Votre prochaine<br>découverte est ici."
-        ),
-        (
-            "Des idées pour se restaurer, séjourner ou faire une pause en ville. Les prix et disponibilités se confirment auprès des établissements."
-            if sejour
-            else "Cherchez un lieu, choisissez une ville et combinez vos envies. Les localisations précisent ce qui se trouve en ville et dans ses environs."
-        ),
+        "Les lieux à découvrir",
+        "Votre prochaine<br>découverte est ici.",
+        "Explorez tous les lieux du guide, en ville et dans leurs environs. Pour organiser vos visites, choisir vos adresses et estimer les coûts, retrouvez Préparer mon séjour.",
     )
     return (
         head
-        + f"""<section class="wrap catalogue-section" data-catalogue="{'sejour' if sejour else 'all'}">{filters(sejour)}<div class="results-toolbar"><p id="compteur" role="status" aria-live="polite">{len(places)} lieux à découvrir</p><button class="text-link" id="reset-filters" type="button" hidden>Réinitialiser les filtres</button></div><noscript><p class="notice">Toutes les fiches sont affichées. Les filtres combinés et les détails interactifs nécessitent JavaScript ; les tarifs et crédits restent consultables.</p></noscript><div class="place-grid">{''.join(card(p) for p in places)}</div><div class="empty-state" id="no-results" hidden><p class="eyebrow">Un autre chemin vous attend</p><h2>Aucun lieu pour ces critères.</h2><p>Essayez un nom plus court ou retirez la ville ou la catégorie. Certains lieux se trouvent dans les environs d’une ville.</p><button class="button primary" type="button" data-reset>Voir tous les lieux</button></div><p class="catalogue-note">Un tarif manquant ne signifie pas que le lieu est gratuit. Relevé documentaire du 1 décembre 2026 ; consultez les conditions et les sources de chaque fiche.</p>{'<p class="notice">Ces fiches sont des idées de séjour, pas un service de réservation. Les liens externes conduisent aux sources ou aux prestataires identifiés.</p>' if sejour else ''}</section>"""
+        + '<div class="wrap catalogue-planning-link"><a class="text-link" href="preparer.html">Organiser mes visites et mon budget →</a></div>'
+        + f"""<section class="wrap catalogue-section" data-catalogue="all">{filters()}<div class="results-toolbar"><p id="compteur" role="status" aria-live="polite">{len(places)} lieux à découvrir</p><button class="text-link" id="reset-filters" type="button" hidden>Réinitialiser les filtres</button></div><noscript><p class="notice">Toutes les fiches sont affichées. Les filtres combinés et les détails interactifs nécessitent JavaScript ; les tarifs et crédits restent consultables.</p></noscript><div class="place-grid">{''.join(card(p) for p in places)}</div><div class="empty-state" id="no-results" hidden><p class="eyebrow">Un autre chemin vous attend</p><h2>Aucun lieu pour ces critères.</h2><p>Essayez un nom plus court ou retirez la ville ou la catégorie. Certains lieux se trouvent dans les environs d’une ville.</p><button class="button primary" type="button" data-reset>Voir tous les lieux</button></div><p class="catalogue-note">Un tarif manquant ne signifie pas que le lieu est gratuit. Relevé documentaire du 1 décembre 2026 ; consultez les conditions et les sources de chaque fiche.</p></section>"""
     )
 
 
@@ -321,11 +311,21 @@ if __name__ == "__main__":
         "Cherchez un lieu au Cameroun et filtrez par ville, nature, plage, patrimoine ou activité.",
         catalogue(),
     )
-    shell(
-        "sejour.html",
-        "Séjour et sorties",
-        "Hôtels, restauration et pauses urbaines au Cameroun : des idées et des informations à confirmer auprès des lieux.",
-        catalogue(True),
+    # GitHub Pages ne propose pas de redirection HTTP configurable : une page
+    # minimale conserve les anciens liens, sans maintenir un deuxième catalogue.
+    (ROOT / "sejour.html").write_text(
+        '<!doctype html>\n<html lang="fr"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        '<meta name="robots" content="noindex,follow">'
+        '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\'; style-src \'self\'; object-src \'none\'; base-uri \'self\'">'
+        '<link rel="canonical" href="' + SITE + 'preparer.html">'
+        '<link rel="stylesheet" href="style.css">'
+        '<title>Préparer mon séjour | Cameroun Découverte</title>'
+        '<script src="sejour-redirect.js" defer></script></head><body>'
+        '<main class="page-heading wrap"><h1>Séjour &amp; sorties rejoint Préparer mon séjour.</h1>'
+        '<p>Retrouvez les idées de visites, les adresses pratiques et votre budget au même endroit.</p>'
+        '<a class="button primary" href="preparer.html">Préparer mon séjour</a>'
+        '</main></body></html>\n', "utf8"
     )
     shell(
         "tarifs.html",
@@ -341,8 +341,8 @@ if __name__ == "__main__":
     )
     shell(
         "preparer.html",
-        "Préparer une sortie et son budget",
-        "Des idées de sorties au Cameroun selon vos envies, avec calcul des coûts documentés, unités et dépenses à confirmer.",
+        "Préparer mon séjour",
+        "Organisez votre séjour au Cameroun : idées de visites, adresses pour dormir et manger, sélection et budget documenté en FCFA / XAF.",
         planner(DATA),
     )
     dialog = detail()[detail().index("<dialog") :]
@@ -372,7 +372,6 @@ if __name__ == "__main__":
         [
             "index.html",
             "destinations.html",
-            "sejour.html",
             "preparer.html",
             "tarifs.html",
             "galerie.html",
