@@ -45,10 +45,10 @@ try {
       await expect(page.locator('.photo-card:visible')).toHaveCount(12);
       await page.locator('#photo-search').fill('TISON');
       await page.locator('#photo-region').selectOption('Adamaoua');
-      await expect(page.locator('.photo-card:visible')).toHaveCount(3);
+      await expect(page.locator('.photo-card:visible')).toHaveCount(2);
       assert.match(page.url(), /q=TISON/);
       await page.reload();
-      await expect(page.locator('.photo-card:visible')).toHaveCount(3);
+      await expect(page.locator('.photo-card:visible')).toHaveCount(2);
       await page.locator('#photo-region').selectOption('Sud');
       await expect(page.locator('#photo-empty')).toBeVisible();
       await page.locator('[data-photo-reset]').click();
@@ -69,7 +69,7 @@ try {
       await page.locator('#photo-search').fill('Tison');
       await page.locator('.photo-card:visible .gallery-photo').first().click();
       await page.keyboard.press('ArrowRight');
-      await expect(page.locator('#gallery-caption')).toContainText('2 / 3');
+      await expect(page.locator('#gallery-caption')).toContainText('2 / 2');
       await page.keyboard.press('Escape');
     });
     await check(`Fiche enrichie ${label} et navigation vers la galerie`, async () => {
@@ -85,7 +85,7 @@ try {
       await expect(page.locator('#main-nav a[aria-current=page]')).toHaveText('Galerie');
     });
   }
-  await check('Toutes les images : chargement local et accès aux 48 crédits', async () => {
+  await check(`Toutes les images : chargement local et accès aux ${photos.length} crédits`, async () => {
     await go('galerie.html');
     while (await page.locator('#photo-more').isVisible()) await page.locator('#photo-more').click();
     await expect(page.locator('.photo-card:visible')).toHaveCount(photos.length);

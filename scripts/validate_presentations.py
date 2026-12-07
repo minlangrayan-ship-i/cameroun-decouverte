@@ -25,7 +25,7 @@ def validate_presentations(registry, catalogue, photos):
     for city in cities.values():
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", city["id"]):
             errors.append(city["id"] + ": identifiant de ville invalide.")
-        if city["image"] not in photo_ids:
+        if "image" not in city or (city["image"] is not None and city["image"] not in photo_ids):
             errors.append(city["id"] + ": photographie absente.")
         for id in city["youtubePlaces"]:
             if (

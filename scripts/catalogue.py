@@ -106,8 +106,6 @@ def validate(data, photos, root=ROOT, today=None):
             "region",
             "location",
             "categories",
-            "image",
-            "gallery",
             "sources",
             "checkedAt",
             "mapQuery",
@@ -137,7 +135,10 @@ def validate(data, photos, root=ROOT, today=None):
                     "category",
                     f"Catégorie inconnue : {category}.",
                 )
-        for image in set(p.get("gallery", []) + [p.get("image")]):
+        # null et une galerie vide désignent explicitement une fiche sans photo.
+        if "image" not in p or (p["image"] is None and p["gallery"]):
+            report(pid, prefix + ".image", "photo_reference", "Photo principale ou absence explicite requise ; galerie cohérente attendue.")
+        for image in set(p.get("gallery", []) + ([p["image"]] if p.get("image") else [])):
             if image not in photo_map:
                 report(
                     pid,

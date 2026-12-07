@@ -133,11 +133,9 @@
         "covers": []
       },
       "group": "destination",
-      "image": "batanga",
+      "image": "kribi-batanga-vue-2",
       "gallery": [
-        "batanga",
-        "kribi-batanga-vue-2",
-        "kribi-batanga-vue-3"
+        "kribi-batanga-vue-2"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Grand Batanga Cameroun",
@@ -264,10 +262,8 @@
         "covers": []
       },
       "group": "destination",
-      "image": "zoo",
-      "gallery": [
-        "zoo"
-      ],
+      "image": null,
+      "gallery": [],
       "checkedAt": "2026-12-01",
       "mapQuery": "Zoo de Mvog-Betsi Yaoundé Cameroun",
       "coordinates": null,
@@ -497,10 +493,8 @@
         "covers": []
       },
       "group": "destination",
-      "image": "bertoua",
-      "gallery": [
-        "bertoua"
-      ],
+      "image": null,
+      "gallery": [],
       "checkedAt": "2026-12-01",
       "mapQuery": "Cathédrale Sainte-Famille Bertoua Cameroun",
       "coordinates": null,
@@ -556,8 +550,7 @@
       "image": "nkolandom",
       "gallery": [
         "nkolandom",
-        "nkolandom-vue-2",
-        "nkolandom-vue-3"
+        "nkolandom-vue-2"
       ],
       "checkedAt": "2026-12-01",
       "mapQuery": "Centre touristique de Nkolandom Cameroun",
@@ -606,10 +599,8 @@
         "covers": []
       },
       "group": "sejour",
-      "image": "hotel",
-      "gallery": [
-        "hotel"
-      ],
+      "image": null,
+      "gallery": [],
       "checkedAt": "2026-12-01",
       "mapQuery": "Akwa Palace Douala Cameroun",
       "coordinates": null,
@@ -624,7 +615,7 @@
       "categories": [
         "restaurant"
       ],
-      "description": "Prolonger une promenade par un repas : la photo documente des restaurants à Kribi. Il s’agit d’une idée de découverte gastronomique, sans sélection commerciale ni menu garanti.",
+      "description": "Prolonger une promenade par un repas dans les restaurants de Kribi. Il s’agit d’une idée de découverte gastronomique, sans sélection commerciale ni menu garanti.",
       "activities": [
         "Découvrir les tables locales",
         "Demander les plats et accompagnements disponibles"
@@ -657,10 +648,8 @@
         "covers": []
       },
       "group": "sejour",
-      "image": "restaurant",
-      "gallery": [
-        "restaurant"
-      ],
+      "image": null,
+      "gallery": [],
       "checkedAt": "2026-12-01",
       "mapQuery": "Restaurants Kribi Cameroun",
       "coordinates": null,
@@ -710,10 +699,8 @@
         "covers": []
       },
       "group": "sejour",
-      "image": "mall",
-      "gallery": [
-        "mall"
-      ],
+      "image": null,
+      "gallery": [],
       "checkedAt": "2026-12-01",
       "mapQuery": "Douala Grand Mall Cameroun",
       "coordinates": null,
@@ -822,10 +809,8 @@
         "covers": []
       },
       "group": "destination",
-      "image": "foumban",
-      "gallery": [
-        "foumban"
-      ],
+      "image": null,
+      "gallery": [],
       "checkedAt": "2026-12-01",
       "mapQuery": "Palais royal de Foumban Cameroun",
       "coordinates": null,
@@ -965,8 +950,7 @@
       "group": "destination",
       "image": "mont-cameroun",
       "gallery": [
-        "mont-cameroun",
-        "mont-cameroun-randonnee"
+        "mont-cameroun"
       ],
       "checkedAt": "2026-12-01",
       "notice": "Le déplacement au mont Cameroun est déconseillé dans les conseils français consultés. Cette fiche ne recommande pas une ascension dans les conditions actuelles.",
@@ -983,7 +967,7 @@
       "categories": [
         "patrimoine"
       ],
-      "description": "Un repère de la côte pour une promenade architecturale à Kribi. La photographie montre le phare ; elle ne garantit pas l’accès à l’intérieur ni la possibilité de monter.",
+      "description": "Un repère de la côte pour une promenade architecturale à Kribi. L’accès à l’intérieur et la possibilité de monter sont à confirmer auprès du lieu.",
       "activities": [
         "Observation extérieure",
         "Promenade dans les secteurs accessibles"
@@ -1016,10 +1000,8 @@
         "covers": []
       },
       "group": "destination",
-      "image": "phare",
-      "gallery": [
-        "phare"
-      ],
+      "image": null,
+      "gallery": [],
       "checkedAt": "2026-12-01",
       "mapQuery": "Phare de Kribi Cameroun",
       "coordinates": null,
@@ -1128,9 +1110,8 @@
         "covers": []
       },
       "group": "sejour",
-      "image": "anastasie",
+      "image": "yaounde-bois-sainte-anastasie",
       "gallery": [
-        "anastasie",
         "yaounde-bois-sainte-anastasie"
       ],
       "checkedAt": "2026-12-01",

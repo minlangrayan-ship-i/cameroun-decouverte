@@ -38,7 +38,7 @@ export function presentationVideos(place, photo) {
   section.append(
     make(
       "p",
-      "Le lecteur officiel YouTube se charge à votre demande. Les images d’aperçu ci-dessous sont des photographies du lieu.",
+      photo ? "Le lecteur officiel YouTube se charge à votre demande. Les images d’aperçu ci-dessous sont des photographies du lieu." : "Le lecteur officiel YouTube se charge à votre demande, sans aperçu photographique.",
       "small",
     ),
   );
@@ -49,17 +49,20 @@ export function presentationVideos(place, photo) {
     const button = make("button", null, "video-preview");
     button.type = "button";
     button.setAttribute("aria-label", `Lire sur cette page : ${video.title}`);
-    const img = make("img");
-    img.src = photo.responsiveFile;
-    img.alt = "";
-    img.width = 640;
-    img.height = 360;
-    img.loading = "lazy";
-    button.append(img, make("span", "▶ Lire la vidéo YouTube", "video-play"));
+    if (photo) {
+      const img = make("img");
+      img.src = photo.responsiveFile;
+      img.alt = "";
+      img.width = 640;
+      img.height = 360;
+      img.loading = "lazy";
+      button.append(img);
+    }
+    button.append(make("span", "▶ Lire la vidéo YouTube", "video-play"));
     frame.append(button);
     const status = make(
       "p",
-      "Aperçu photographique du lieu · aucune connexion à YouTube avant votre clic.",
+      photo ? "Aperçu photographique du lieu · aucune connexion à YouTube avant votre clic." : "Sans aperçu photographique · aucune connexion à YouTube avant votre clic.",
       "small video-state",
     );
     status.setAttribute("role", "status");

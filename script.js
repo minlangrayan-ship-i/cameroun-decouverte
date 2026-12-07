@@ -210,6 +210,7 @@ function createPhoto(
   eager = false,
   sizes = "(max-width: 700px) 100vw, 45vw",
 ) {
+  if (!photo) return element("div", "Sans photographie publiée", "photo-unavailable");
   const img = element("img");
   img.src = photo.fichier;
   img.srcset = `${photo.responsiveFile} 640w, ${photo.fichier} ${photo.width}w`;
@@ -327,12 +328,13 @@ function renderDetail(data, photoData) {
   );
   const photoCaption = element("p", "", "photo-caption");
   const mainPhoto = photos.get(place.image);
-  photoCaption.append(
+  if (mainPhoto) photoCaption.append(
     document.createTextNode(
       `Photo : ${mainPhoto.author} · ${mainPhoto.license} · `,
     ),
     internalLink("Source et licence", `tarifs.html#photo-${mainPhoto.id}`),
   );
+  else photoCaption.textContent = "Aucune photographie publiée pour ce lieu. Les informations pratiques restent consultables.";
   const layout = element("div", "", "detail-layout");
   const article = element("article", "", "detail-article");
   const tags = element("nav", "", "tags");
@@ -372,15 +374,17 @@ function renderDetail(data, photoData) {
     );
     article.append(notice);
   }
-  const photoSection = section(
-    place.gallery.length > 1 ? "Le lieu en images" : "Regarder le lieu",
-    element(
-      "p",
-      "Photos du lieu identifié ; les crédits et les licences restent accessibles.",
-      "small",
-    ),
-  );
-  setupGallery(place, photos, photoSection);
+  if (place.gallery.length) {
+    const photoSection = section(
+      place.gallery.length > 1 ? "Le lieu en images" : "Regarder le lieu",
+      element(
+        "p",
+        "Photos du lieu identifié ; les crédits et les licences restent accessibles.",
+        "small",
+      ),
+    );
+    setupGallery(place, photos, photoSection);
+  }
   const videos = presentationVideos(place, mainPhoto);
   if (videos) article.append(videos);
   const sourceList = element("ul", "", "source-list");

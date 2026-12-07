@@ -1,0 +1,942 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-07",
+  "rule": "Licence libre ou domaine public documenté et aucune personne visible après examen humain. Toute nouvelle photo ou modification nécessite une nouvelle revue.",
+  "approved": [
+    {
+      "id": "lobe",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lobe_Waterfalls.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/lobe.webp",
+          "sha256": "9bd531fa5ae1e74df79a1dfeed419ba04b21f315b20c6afeaa023194038ff99b"
+        },
+        {
+          "path": "assets/images/lobe-640.webp",
+          "sha256": "abfa2c9e4a3e67963817a740b6d6f9cc006defbf0319821722c4895877c26888"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "lobe-detail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes-Lob%C3%A9-Kribi.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/lobe-detail.webp",
+          "sha256": "de330545c534a24c7e480fc3e2438bf6f90086f8ee7bc473cfc07838982f8a00"
+        },
+        {
+          "path": "assets/images/lobe-detail-640.webp",
+          "sha256": "f16d1df307801eae39fdffd9e3ff43015f0ebfc5e4d4e6856607f83ec7324c0a"
+        }
+      ],
+      "sourceLicenseObserved": "Public domain",
+      "people": "none_visible"
+    },
+    {
+      "id": "mefou",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chimpanz%C3%A9_-_Primate_reserve_Sanctuary_Mefou.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/mefou.webp",
+          "sha256": "896a57e77b08beefe700da00ad261ae1df60e92a328fee5f54a25a3050e1146d"
+        },
+        {
+          "path": "assets/images/mefou-640.webp",
+          "sha256": "f4b1954b60e1144ee253489a0afdc7d2564a040eaffb8b70e6ec5b918b6596f5"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "lobeke",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clairi%C3%A8re_dans_le_Parc_National_de_Lob%C3%A9k%C3%A9.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/lobeke.webp",
+          "sha256": "5f9e4ac4152dade39d2253b909ecec35a31b5689d727f3e730ed352cc157eadd"
+        },
+        {
+          "path": "assets/images/lobeke-640.webp",
+          "sha256": "bc21b0c46b6ee3d14c7475a37905fc1fc430092ffef77f5f47e2be9952542597"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "mont",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mont_Ngaoundere.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/mont.webp",
+          "sha256": "4874f225839e247c53e71598793d12abd78feb7c19e5602ef2343b344a25f891"
+        },
+        {
+          "path": "assets/images/mont-640.webp",
+          "sha256": "bfd0cfb4634b715ffedd3d04e62ab0b76a66d54f6bef93f1bcd6c692e2f0a8e9"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "metche",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_M%C3%A9tchi%C3%A9-2.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/metche.webp",
+          "sha256": "411b17434359f5d66f2d8d3d1921770dfc9d8d268c4d16d23af32de7a953e54f"
+        },
+        {
+          "path": "assets/images/metche-640.webp",
+          "sha256": "a6a8575d44542d6bc4cc78574c97705c9a5388508e6d41b4225df4dfda6ecda9"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY 2.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "nkolandom",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_rochers_de_Nkolandom_2026._09.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/nkolandom.webp",
+          "sha256": "d3e8be81e9b41fb11a28cfb5a86fd063a9a1a814568f760e5e88994eeb62e256"
+        },
+        {
+          "path": "assets/images/nkolandom-640.webp",
+          "sha256": "c2f9145efa93ec98ce24d356cc5deb97e8c821312434235b102cf02fde5d3d0e"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "baleng",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Baleng_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/baleng.webp",
+          "sha256": "4e41724e391721f4fa405c91dbf0e9d399888ad7c67701e850a2fd91011f25da"
+        },
+        {
+          "path": "assets/images/baleng-640.webp",
+          "sha256": "168eba2bc6ab05fdf2fe0523dff88a78ce920e5c667e2a5facc362978db4cb34"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "ekom",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_Ekom_Nkam_Melong_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/ekom.webp",
+          "sha256": "be413c0e6c9128e929607867f206cadf896066e705ce70aec4b70a99e9289645"
+        },
+        {
+          "path": "assets/images/ekom-640.webp",
+          "sha256": "019b45bb705f56cfca179d2dc00211043809131197408669e6601fcf8d337660"
+        },
+        {
+          "path": "assets/images/ekom-1920.webp",
+          "sha256": "53c5d4ba15121e259df4ac4ac3bd2acbaff6dcbaceab94777613ccaf6d5e9bb9"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "mont-cameroun",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_on_a_sunny_day_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/mont-cameroun.webp",
+          "sha256": "b5166f17ce23532b73cc4dd341e51cd66b9d9600a23ac0cd574ca6623a221488"
+        },
+        {
+          "path": "assets/images/mont-cameroun-640.webp",
+          "sha256": "6d3ced65fcf281ae95f9fecc816a575c7cd7e484d3abf6b7bda802482bcc4527"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "limbe",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_River_through_the_limbe_Botanical_Garden_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/limbe.webp",
+          "sha256": "2a124c052dc3fb96de94de4efcf81704a0a903cb478c4a68e1e675d89bfde567"
+        },
+        {
+          "path": "assets/images/limbe-640.webp",
+          "sha256": "dddb62fb77b5e4e1b9c230ceb196a3eecd70a46e8b2ed1af5d288ca1ecdd31de"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "yaounde-bois-sainte-anastasie",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie,_Yaound%C3%A9.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/yaounde-bois-sainte-anastasie.webp",
+          "sha256": "0c88ed1d9042ae1e03dd9325ca8c8dbed5f4c19c7949287d610c84bad126d1ca"
+        },
+        {
+          "path": "assets/images/yaounde-bois-sainte-anastasie-640.webp",
+          "sha256": "81e00509d5afe81120f867e16e8af0838d8255d779764fce525989653dc6e10f"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "ngaoundere-lac-tison",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Tison_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/ngaoundere-lac-tison.webp",
+          "sha256": "7d6e59767b606a24dd8fde4f9084cc46acd1d9e98ebea32e171e58f2baf8dd68"
+        },
+        {
+          "path": "assets/images/ngaoundere-lac-tison-640.webp",
+          "sha256": "95025bf40ad2d855ce9b36be491c685c412c4eeabe5e709cc8506200d4ef788d"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "ngaoundere-chutes-vina",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chute_vina.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/ngaoundere-chutes-vina.webp",
+          "sha256": "07d4fe163235c50f7ffcddb5c5052557809693603f8a4e8b1fc7374c4e16d947"
+        },
+        {
+          "path": "assets/images/ngaoundere-chutes-vina-640.webp",
+          "sha256": "cf74499c787ce5163fbf3a332bf97d648ca300a645f1c84e8e03ea02fbdca3f5"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "bafoussam-lac-baleng",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_Baleng_10.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/bafoussam-lac-baleng.webp",
+          "sha256": "2e9a55fd77e30eb229542ed8e89c7cb810f0033a2407fa7a8c84f9d563a3d6ef"
+        },
+        {
+          "path": "assets/images/bafoussam-lac-baleng-640.webp",
+          "sha256": "f8264be406dd33ebe2ecf8fa6355ae8022974e3dfb03663bb8419a3bd769db44"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "lobeke-buffle",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lob%C3%A9k%C3%A9_buffalo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/lobeke-buffle.webp",
+          "sha256": "6ac5e5522bbb7a4cb9b07c764f76263073c68d8e7b499c7c7e597648e4fc01bd"
+        },
+        {
+          "path": "assets/images/lobeke-buffle-640.webp",
+          "sha256": "0e2e79a35ba5f4528e6cfb9448eaf6132993dcd7e84b02d1814e7322d6a3ed36"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "ekom-nkam-chutes",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_d%27EKOM-NKAM.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/ekom-nkam-chutes.webp",
+          "sha256": "296732185417564610b4f88aaf9101d3e91f60dc60d4245489b6b14c1ad5ce27"
+        },
+        {
+          "path": "assets/images/ekom-nkam-chutes-640.webp",
+          "sha256": "2b4f71afae371855678f98153a4d9b87a45fcf17f43d7f249c3c9416e352ac28"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "ekom-nkam-drone",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drone_view_of_the_amazing_Ekom_Nkam_waterfall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/ekom-nkam-drone.webp",
+          "sha256": "eb0cec948ec8b50508c434c481c7d74b382f8ae8f7ce0b4dbc0c07a1e2263884"
+        },
+        {
+          "path": "assets/images/ekom-nkam-drone-640.webp",
+          "sha256": "0b6e7afd68df785c3328e01b5773e7f8be33fdcf2dcb75c017eb4f2f76fbdf87"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "waza-girafes",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waza-NP-Giraffes.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/waza-girafes.webp",
+          "sha256": "015ef6d40ed0a21c6605769d3416473441709fc3f222f2405254acd572bef9c9"
+        },
+        {
+          "path": "assets/images/waza-girafes-640.webp",
+          "sha256": "acfd6cabb0d723eb45f0af0b7713fefdef126519c202a31a8d68618ff6f269c7"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "limbe-jardin-botanique",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Botanic_Garden_Limbe.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/limbe-jardin-botanique.webp",
+          "sha256": "1fd25bcdfd9c52c8bd64f11206c2c305f7863fd185f2e127d26de0de297795af"
+        },
+        {
+          "path": "assets/images/limbe-jardin-botanique-640.webp",
+          "sha256": "4cc2392fddbf0380d3f06ea3d5862dfe6cb60ab2c4aae713b59167b78c5db44e"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "kribi-lobe-vue-2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_chutes_de_la_lob%C3%A9_kribi_cameroon1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-lobe-vue-2.webp",
+          "sha256": "bdeddd07dd3419a0ef43b063ed8dd80c768d31d6ecddee1bbde2e5162bf8ca0c"
+        },
+        {
+          "path": "assets/images/kribi-lobe-vue-2-640.webp",
+          "sha256": "0b1bdb05d158501ed7bcb25425942de5d7d80afbc66cd043740e7c8700a15ec4"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "kribi-lobe-vue-3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_Lobe.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-lobe-vue-3.webp",
+          "sha256": "9b2689bc67c9fefda35bc40f2916c57f13371f606da859f7d9b9160605a81860"
+        },
+        {
+          "path": "assets/images/kribi-lobe-vue-3-640.webp",
+          "sha256": "2e3fa47bad5992b563e07175201d4dbddad7eef3286631cbe3a74d7e2d4376ff"
+        }
+      ],
+      "sourceLicenseObserved": "Public domain",
+      "people": "none_visible"
+    },
+    {
+      "id": "kribi-batanga-vue-2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_am%C3%A9nag%C3%A9e_de_Grand_Batanga.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-batanga-vue-2.webp",
+          "sha256": "59e08ee6b7ab1574b97c15a1e770d80d22ab3f04933094cb2b502b273eeeab18"
+        },
+        {
+          "path": "assets/images/kribi-batanga-vue-2-640.webp",
+          "sha256": "eae0df2f610ec17b7b1277db07aa2c124044817b1b9543a9712f5a9f29b45445"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "nkolandom-vue-2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_rochers_de_Nkolandom_2026._12.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/nkolandom-vue-2.webp",
+          "sha256": "eb2441a52fef2ad5e7cc810f47441547ab5876307a3ac4db5897696ecfa5aa0b"
+        },
+        {
+          "path": "assets/images/nkolandom-vue-2-640.webp",
+          "sha256": "e6a216c3a3ee82e720ec66eb3c7fba60c7e92044719b15358be7c77112444f84"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "baleng-vue-3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_de_Baleng_en_mars_1973.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/baleng-vue-3.webp",
+          "sha256": "2b4b581893ce4d06a1091736b7712bb9d685aba888e0b5f77c4fdead178ce7b6"
+        },
+        {
+          "path": "assets/images/baleng-vue-3-640.webp",
+          "sha256": "f018079e1bf8e5311491dc1036a4a2a45ac27f418904b79e5beb56fc08e81ebc"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "tison-vue-3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAC_TISON.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/tison-vue-3.webp",
+          "sha256": "84e7b3cdba94e5d62c16b9611996df04ab7f12234812d8522a27d8def4b91710"
+        },
+        {
+          "path": "assets/images/tison-vue-3-640.webp",
+          "sha256": "cb1b5fc1fbb89e855a5c19414159897fa27e0b916b7ee2fe94d3f41d282724ad"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "metche-vue-2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_M%C3%A9tch%C3%A9_-_7.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/metche-vue-2.webp",
+          "sha256": "0dca4c5a99f37ddbbffeb7e4b21ecd07bec3c27f341a9cb6a1ddb1935ac60c9d"
+        },
+        {
+          "path": "assets/images/metche-vue-2-640.webp",
+          "sha256": "8b1f7659c45fe01b54589f97e98489b213d988eadf57e48714e5a023f0473016"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "metche-vue-3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_de_la_M%C3%A9tch%C3%A9_-_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/metche-vue-3.webp",
+          "sha256": "f5d9f9974c086f4b6b8f9a9ba62364d2ffe9882abd34b898b446ca8714751623"
+        },
+        {
+          "path": "assets/images/metche-vue-3-640.webp",
+          "sha256": "dce247fa2a9943b4f6b8434b3756fd9d56082648024d4a90c567ca4f63d077b7"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "people": "none_visible"
+    },
+    {
+      "id": "ekom-vue-2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flora2_Ekom_Nkam.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/ekom-vue-2.webp",
+          "sha256": "63e8379ab88895b05697c5e20c5ee650724c36e5a43e288c47d28c7f61230bfe"
+        },
+        {
+          "path": "assets/images/ekom-vue-2-640.webp",
+          "sha256": "77bb417f261ea0ee1c23c01484bf40600807c229a19284118c2caf03bafc2556"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY 2.0",
+      "people": "none_visible"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "batanga",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_de_Grand_Batanga.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/batanga.webp",
+          "sha256": "1c77263a98a466a0e550afa3c8a8cd2879471bd548c535cdc35a74ccb402ec51"
+        },
+        {
+          "path": "assets/images/batanga-640.webp",
+          "sha256": "fbf05304ec8324d8e9443cf085e9b73065c45daa6cd9eec18dc369539225e6f6"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "zoo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mvog-Betsi_Zoo-Botanical_Park.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/zoo.webp",
+          "sha256": "89e7ca2ee32b961e907e8eac7c7bdcdbef9130b0616ca9cf8f780c78c30b7a74"
+        },
+        {
+          "path": "assets/images/zoo-640.webp",
+          "sha256": "d697bbe7f921e1bb7ca30b028853aba62c6325ce2e3ddab9529d709ea83dca2c"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "mall",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douala_Grand_Mall.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/mall.webp",
+          "sha256": "2afed3fe1107cd644f42a8adfd4d438a3fd4b61e5d3ef98356f5c7fb734fe564"
+        },
+        {
+          "path": "assets/images/mall-640.webp",
+          "sha256": "c3c9431371063f138fc6eee43ea96198633322cee57122ff92fd6c29838d1dae"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "hotel",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKWA_PALACE.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/hotel.webp",
+          "sha256": "53b68f7766b708def8241e7eb8882d46f4c33cb7ef142112299cb51599fd51e0"
+        },
+        {
+          "path": "assets/images/hotel-640.webp",
+          "sha256": "afea804bf43c904d333dc266dffcb709fd2e2f138ad4098e5d2757ba6f2b9bdc"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "restaurant",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurants_et_tourne-dos_de_Kribi.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/restaurant.webp",
+          "sha256": "5b7d3141782018814deb4b752fee6192511447273ac7ad1bed184e9fe6bf8f65"
+        },
+        {
+          "path": "assets/images/restaurant-640.webp",
+          "sha256": "1eebfd0cf7e1d6617a82d69804fa4f151685dcad7c43b31d3cb8eb75f998ce75"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "bertoua",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Bertoua.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/bertoua.webp",
+          "sha256": "ef8c00210f305e0717dff5bc4b553a1f03c19b9285e6122cc13903b61c9f209e"
+        },
+        {
+          "path": "assets/images/bertoua-640.webp",
+          "sha256": "a002abbcc962bcdb90fe13c46fa0c15783e2a3af8ee53dfb73175392e2ac4006"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "foumban",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamun_Sultan%27s_Palace_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/foumban.webp",
+          "sha256": "7f4cbd49e852f551c49471761f05ff7679fa6106f853e52df1aaa7a149e6c5b3"
+        },
+        {
+          "path": "assets/images/foumban-640.webp",
+          "sha256": "45ceb6c5e877becf394d93dae89389662f2499f656ea45d980a439a5b452593a"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "phare",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phare_de_KRIBI._08.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/phare.webp",
+          "sha256": "8577efba5d3ef8e196e10a2c7632a3b304764838c0b0ce43446e972fb6b61014"
+        },
+        {
+          "path": "assets/images/phare-640.webp",
+          "sha256": "8e51ca64c4e1c2ff050306b5425cfd8a76cb93da8fe48d3845c2b123ae3c77b0"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "anastasie",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bois_Sainte_Anastasie_%C3%A0_Yaound%C3%A9.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/anastasie.webp",
+          "sha256": "f4a355471fe859a6dca271bbc398e7269c214fce31aa748fd67b32b7304956fa"
+        },
+        {
+          "path": "assets/images/anastasie-640.webp",
+          "sha256": "132cdabab0aac84b5c077806651c387062fa1554f43ed712f519d885ef3ebcfd"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Présence humaine possible dans les détails de l’arrière-plan ; retrait conservatoire."
+    },
+    {
+      "id": "douala-pont-wouri",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pont_Wouri_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/douala-pont-wouri.webp",
+          "sha256": "f8bfc9eaec7f544fb6748c6703b975b82eadf33582f32cc4de969e3013a67e73"
+        },
+        {
+          "path": "assets/images/douala-pont-wouri-640.webp",
+          "sha256": "beee3a50d99ea4f46f86a6e201b32cbcb7f487374c11b3119a7c109990dac474"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "yaounde-lac-municipal",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lac_municipal_de_Yaound%C3%A9.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/yaounde-lac-municipal.webp",
+          "sha256": "c54d3c6850f184bc533335b2ecd233f7a7d859dbbe9c315bcb3bd03f36782226"
+        },
+        {
+          "path": "assets/images/yaounde-lac-municipal-640.webp",
+          "sha256": "f47b7ca861947ee618753c789ed68267a49530c52d95a08e18c6f7e1edc47557"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "kribi-plage",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_de_kribi.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-plage.webp",
+          "sha256": "21f63b5dd0eb21af3de1b80afeb8a6f282155fe42d8007e0024367cead605631"
+        },
+        {
+          "path": "assets/images/kribi-plage-640.webp",
+          "sha256": "0232fc9f7838e7d5fbc51c4c25781f98ac9f862f8ba88c1bbf0868d7c250d93f"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "kribi-londji",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lonji-39.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-londji.webp",
+          "sha256": "e23970c53676dd7ffd7bf76e211825fee893f4c04c2bfce5d04629341249f4fb"
+        },
+        {
+          "path": "assets/images/kribi-londji-640.webp",
+          "sha256": "c5f29d99015516bd1cd339d347bce21e7c261a9d152b64430a87d2c4a0384a28"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY 2.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "mont-cameroun-randonnee",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiking_in_the_Mount_Cameroon_national_park.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/mont-cameroun-randonnee.webp",
+          "sha256": "d1910e1d9c10ccc73bd4b002e17d5e6f7d80614df227bdd3ada9efe02c31eb13"
+        },
+        {
+          "path": "assets/images/mont-cameroun-randonnee-640.webp",
+          "sha256": "59e0eae6efd89eb779fe107837e35ebed1cfedd5ab8a9980125abec3883c0666"
+        }
+      ],
+      "sourceLicenseObserved": "CC0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "kribi-plages-vue-2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berge_plage_kribi_ngoy%C3%A9.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-plages-vue-2.webp",
+          "sha256": "fc7bc71e57048bae7d77aa64adb713ac88d333707598df5013fd84b920939dc5"
+        },
+        {
+          "path": "assets/images/kribi-plages-vue-2-640.webp",
+          "sha256": "f2aa9bcee07d9602c881b862f38c89a99bbcd1f44ccd8dd86b418da4b19b2fe6"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "kribi-plages-vue-3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_de_kribi_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-plages-vue-3.webp",
+          "sha256": "97b7ffcb6b1c4c46d9979b273d9925d75e43260f90279f603f9e3c80cc0dd868"
+        },
+        {
+          "path": "assets/images/kribi-plages-vue-3-640.webp",
+          "sha256": "b24c83ccfe48943ae72785e13cf9f16efacea4f567a665caea52f6a2e0985471"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "kribi-batanga-vue-3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plage_am%C3%A9nag%C3%A9e_%C3%A0_Grand_Batanga.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/kribi-batanga-vue-3.webp",
+          "sha256": "a3580dae0c1b4f0db987dafda4ecf71c1300bbed91730ce8217b5f314a8bd7a8"
+        },
+        {
+          "path": "assets/images/kribi-batanga-vue-3-640.webp",
+          "sha256": "4c7c57b5b1a114b98c52802fa1fa1f62b816558c59eaa9bab3bed9505499008a"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 3.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    },
+    {
+      "id": "nkolandom-vue-3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_rochers_de_Nkolandom_2026._04.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/nkolandom-vue-3.webp",
+          "sha256": "48b3206df2e0af219cfe0bc77e41ca3cf9636b71512daf4023365c5d756ec064"
+        },
+        {
+          "path": "assets/images/nkolandom-vue-3-640.webp",
+          "sha256": "383c3312d901685e8881b0bfdcc33d3cd0bdfe506946e256c13c1f7787b82ed9"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY 4.0",
+      "reason": "Sculpture identifiable ; droits propres à l’œuvre non établis séparément de la licence photographique."
+    },
+    {
+      "id": "tison-vue-2",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAC_TISON_8.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reviewedAt": "2026-12-07",
+      "files": [
+        {
+          "path": "assets/images/tison-vue-2.webp",
+          "sha256": "6e59a6f8dd5acb3a101e105b95a05699302f83bb62b14c286db4c58e2e7fb068"
+        },
+        {
+          "path": "assets/images/tison-vue-2-640.webp",
+          "sha256": "7e1e73ce68e6e54b4f06961cd205ff483c31facf89227b53c2a6374970b461af"
+        }
+      ],
+      "sourceLicenseObserved": "CC BY-SA 4.0",
+      "reason": "Personnes visibles, y compris au loin ou à l’arrière-plan."
+    }
+  ],
+  "background": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ekom_Nkam_01.webm",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "reviewedAt": "2026-12-07",
+    "people": "none_visible",
+    "files": [
+      {
+        "path": "assets/images/ekom-video-poster.webp",
+        "sha256": "a94d02bccee93969b9613f57e6a05f38d4b7e73a158ccff12e27f087b6e57b3b"
+      },
+      {
+        "path": "assets/images/ekom-video-poster-640.webp",
+        "sha256": "cbbae53d6c907079ee8af932265445ed3150cdbb8463bb38b138d6a4f459ec09"
+      }
+    ]
+  }
+}

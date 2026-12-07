@@ -198,12 +198,14 @@ export async function setupPlanner() {
       for (const idea of displayed) {
         const card = make("article", null, "idea-card"),
           photo = images.get(byId.get(idea.placeIds[0]).image),
-          img = make("img");
-        img.src = photo.responsiveFile;
-        img.alt = photo.alt;
-        img.width = 640;
-        img.height = Math.round((640 * photo.height) / photo.width);
-        img.loading = "lazy";
+          img = photo ? make("img") : make("div", "Sans photographie publiée", "photo-unavailable");
+        if (photo) {
+          img.src = photo.responsiveFile;
+          img.alt = photo.alt;
+          img.width = 640;
+          img.height = Math.round((640 * photo.height) / photo.width);
+          img.loading = "lazy";
+        }
         const content = make("div", null, "idea-content");
         content.append(
           make(

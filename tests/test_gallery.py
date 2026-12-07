@@ -23,7 +23,7 @@ class GalleryTests(unittest.TestCase):
         decisions = self.review["items"]
         self.assertEqual(len(decisions), 45)
         self.assertEqual(self.review["officialPhotosNotPublished"], 75)
-        selected = {p["photoId"] for p in decisions if p["status"] != "deferred"}
+        selected = {p["photoId"] for p in decisions if p["status"] in {"added", "reused"}}
         actual = {
             p["id"]
             for p in self.photos
@@ -32,6 +32,9 @@ class GalleryTests(unittest.TestCase):
         self.assertEqual(actual, selected)
         excluded = {p["id"] for p in decisions if p["status"] == "deferred"}
         self.assertEqual(len(excluded), 4)
+        removed = {p["photoId"] for p in decisions if p["status"] == "removed"}
+        self.assertTrue(removed)
+        self.assertFalse(removed & {p["id"] for p in self.photos})
         for photo in self.photos:
             self.assertNotIn(photo.get("packId"), excluded)
             self.assertNotIn("reperage_officiel", photo["fichier"])
@@ -46,8 +49,10 @@ class GalleryTests(unittest.TestCase):
         self.assertIn("sud-est", photos["lobeke-buffle"]["locality"].lower())
         self.assertIn("Végétation", photos["ekom-vue-2"]["caption"])
         self.assertIsNone(photos["kribi-lobe-vue-3"]["capturedYear"])
-        # Pas d’attribution d’une plage générique à un autre site balnéaire précis.
-        self.assertIsNone(photos["kribi-plage"]["placeId"])
+        # La plage avec baigneurs a été retirée, sans substitution par un autre lieu.
+        self.assertNotIn("kribi-plage", photos)
+        places = {p['id']: p for p in self.data['places']}
+        self.assertEqual(places['batanga']['image'], 'kribi-batanga-vue-2')
 
     def test_missing_rights_or_wrong_place_is_detected(self):
         from copy import deepcopy

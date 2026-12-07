@@ -5,10 +5,12 @@ Les textes et attributs sont échappés : une donnée ne devient jamais du code 
 import json, html, hashlib, base64
 from sections import planner, static_detail
 from cities import home_presentation, city_page, video_library
+from photo_policy import require_photo_policy
 from pathlib import Path
 from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
+require_photo_policy(ROOT)
 DATA = json.loads((ROOT / "data/lieux.json").read_text("utf8"))
 PHOTOS = json.loads((ROOT / "data/photos.json").read_text("utf8"))
 P = {p["id"]: p for p in PHOTOS}
@@ -30,6 +32,9 @@ def icon(name):
 
 
 def image(id, cls="", eager=False, sizes="(max-width: 700px) 100vw, 40vw"):
+    if id is None:
+        # Une absence est explicite : aucune photo d’un autre lieu ne la remplace.
+        return f'<div class="photo-unavailable {esc(cls)}"><span>Sans photographie publiée</span></div>'
     p = P[id]
     small = p.get("responsiveFile", p["fichier"])
     src = p["fichier"]
@@ -100,14 +105,18 @@ def shell(filename, title, description, body, immersive=False, place=None, city=
             "url": "https://www.linkedin.com/in/frederic-rayan-minlang-ngba-381938348/",
         },
     }
-    photo = P[place["image"]]["fichier"] if place else MEDIA["poster"]
+    photo_record = P.get(place["image"]) if place else None
+    photo = photo_record["fichier"] if photo_record else (None if place else MEDIA["poster"])
+    photo_alt = photo_record["alt"] if photo_record else MEDIA["title"]
     if city:
-        photo = P[city["image"]]["fichier"]
+        photo_record = P.get(city["image"])
+        photo = photo_record["fichier"] if photo_record else None
+        photo_alt = photo_record["alt"] if photo_record else ""
         structured["mainEntity"] = {
             "@type": "City",
             "name": city["name"],
             "url": canonical,
-            "image": SITE + photo,
+            **({"image": SITE + photo} if photo else {}),
             "containedInPlace": {"@type": "Country", "name": "Cameroun"},
         }
     if filename == "videos.html":
@@ -141,7 +150,7 @@ def shell(filename, title, description, body, immersive=False, place=None, city=
             "@type": "TouristAttraction",
             "name": place["name"],
             "description": place["description"],
-            "image": SITE + photo,
+            **({"image": SITE + photo} if photo else {}),
             "address": {
                 "@type": "PostalAddress",
                 "description": place["location"],
@@ -171,8 +180,9 @@ def shell(filename, title, description, body, immersive=False, place=None, city=
     digest = base64.b64encode(hashlib.sha256(ld.encode()).digest()).decode()
     csp = f"default-src 'self'; script-src 'self' https://www.youtube.com https://s.ytimg.com 'sha256-{digest}'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://www.tiktok.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
     base = '<base href="../">' if filename.startswith(("lieux/", "villes/")) else ""
+    social_image = f'<meta property="og:image" content="{SITE+photo}"><meta property="og:image:alt" content="{esc(photo_alt)}">' if photo else ""
     page = f"""<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{base}<meta name="description" content="{esc(description)}"><meta name="author" content="Frederic Rayan Minlang Ngba"><meta name="theme-color" content="#101f2a"><meta http-equiv="Content-Security-Policy" content="{csp}"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="{'noindex,follow' if filename=='lieu.html' else 'index,follow'}"><link rel="canonical" href="{canonical}"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Cameroun Découverte"><meta property="og:url" content="{canonical}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:image" content="{SITE+photo}"><meta property="og:image:alt" content="{esc(P[city['image']]['alt'] if city else (place['name'] if place else MEDIA['title']))}"><meta name="twitter:card" content="summary_large_image"><title>{esc(title)} | Cameroun Découverte</title><link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><script type="application/ld+json">{ld}</script><script type="module" src="script.js"></script></head><body>{header(filename,immersive)}<main id="contenu" tabindex="-1">{body}</main>{footer()}</body></html>"""
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{base}<meta name="description" content="{esc(description)}"><meta name="author" content="Frederic Rayan Minlang Ngba"><meta name="theme-color" content="#101f2a"><meta http-equiv="Content-Security-Policy" content="{csp}"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="{'noindex,follow' if filename=='lieu.html' else 'index,follow'}"><link rel="canonical" href="{canonical}"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Cameroun Découverte"><meta property="og:url" content="{canonical}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website">{social_image}<meta name="twitter:card" content="{'summary_large_image' if photo else 'summary'}"><title>{esc(title)} | Cameroun Découverte</title><link rel="icon" href="assets/icons/compass.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><script type="application/ld+json">{ld}</script><script type="module" src="script.js"></script></head><body>{header(filename,immersive)}<main id="contenu" tabindex="-1">{body}</main>{footer()}</body></html>"""
     output = ROOT / filename
     output.parent.mkdir(exist_ok=True)
     output.write_text(page.replace("><", ">\n<") + "\n", "utf8")
@@ -193,16 +203,9 @@ def heading(kicker, title, text):
 def home():
     previews = "".join(
         f'<a class="hero-preview" href="{link(id)}">{image(id)}<span><small>{i:02d} / {esc(L[id]["city"])}</small><strong>{esc(L[id]["name"])}</strong>{icon("arrow-up-right")}</span></a>'
-        for i, id in enumerate(["batanga", "foumban"], 1)
+        for i, id in enumerate(["lobe", "baleng"], 1)
     )
-    cities = [
-        ("Douala", "Littoral", "mall", "Une énergie urbaine"),
-        ("Yaoundé", "Centre", "anastasie", "La ville côté jardin"),
-        ("Kribi", "Sud", "batanga", "L’appel de l’Atlantique"),
-        ("Ngaoundéré", "Adamaoua", "mont", "Un autre horizon"),
-        ("Bafoussam", "Ouest", "baleng", "Au cœur des hauts plateaux"),
-        ("Bertoua", "Est", "bertoua", "Une porte vers l’Est"),
-    ]
+    cities = [(c["name"], c["region"], c["image"], c["tagline"]) for c in CITY_DATA["cities"] if c.get("featured")]
     citycards = "".join(
         f'<a class="city-card" href="villes/{CITY_BY_NAME[city]["id"]}.html">{image(photo)}<span><small>{region}</small><strong>{city}</strong><em>{tagline}</em></span>{icon("arrow-up-right")}</a>'
         for city, region, photo, tagline in cities
@@ -218,7 +221,7 @@ def home():
         ("shopping", "mall", "Une pause urbaine"),
     ]
     enviecards = "".join(
-        f'<a class="envie" href="destinations.html?categorie={cat}">{image(photo)}<span>{label}</span>{icon("arrow-up-right")}</a>'
+        f'<a class="envie" href="destinations.html?categorie={cat}">{image(L[photo]["image"])}<span>{label}</span>{icon("arrow-up-right")}</a>'
         for cat, photo, label in envies
     )
     return f"""<section class="hero" aria-labelledby="hero-title"><img class="hero-photo" src="{MEDIA['poster']}" srcset="{MEDIA['posterSmall']} 640w, {MEDIA['poster']} 1280w" sizes="100vw" width="1280" height="720" alt="Chutes d’Ekom-Nkam entourées de forêt, filmées en septembre 2013" fetchpriority="high"><video id="hero-video" class="hero-video" muted loop playsinline preload="none" aria-hidden="true"></video><div class="hero-shade"></div><div class="wrap hero-inner"><p class="eyebrow hero-kicker">Un pays. Des mondes à découvrir.</p><h1 id="hero-title">CAMEROUN</h1><div class="hero-lower"><div class="hero-copy"><p class="hero-tagline">Laissez-vous surprendre<br>par l’Afrique en miniature.</p><p>Le souffle de l’Atlantique, la fraîcheur des hauts plateaux, l’énergie des villes. Votre prochaine découverte commence ici.</p><div class="actions"><a class="button primary" href="destinations.html">Explorer les destinations {icon('arrow-up-right')}</a><a class="light-link" href="preparer.html">Préparer mon séjour</a></div></div><div class="hero-previews">{previews}</div></div><div class="hero-media-control"><button id="video-toggle" type="button" class="video-toggle" hidden>Activer le paysage animé</button><span id="video-status" class="sr-only" role="status"></span></div><p class="hero-caption">Ekom-Nkam · archive de septembre 2013. <a href="tarifs.html#credits-video">Image et vidéo : GuillaumeG</a></p></div></section><div class="wrap floating-search">{filters()}</div>
@@ -309,7 +312,7 @@ def photo_library():
 
 if __name__ == "__main__":
     for p in DATA["places"]:
-        assert p["image"] in P, p["id"]
+        assert p["image"] is None or p["image"] in P, p["id"]
         assert all((ROOT / P[i]["fichier"]).is_file() for i in p["gallery"]), p["id"]
     shell(
         "index.html",
@@ -376,7 +379,7 @@ if __name__ == "__main__":
             link(place["id"]),
             place["name"] + " · " + place["city"],
             place["description"],
-            static_detail(place, P[place["image"]], image, ext, C) + dialog,
+            static_detail(place, P.get(place["image"]), image, ext, C) + dialog,
             place=place,
         )
     for city in CITY_DATA["cities"]:
