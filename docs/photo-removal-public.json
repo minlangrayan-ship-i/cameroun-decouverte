@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-07T10:51:23.531Z",
+  "base": "https://minlangrayan-ship-i.github.io/cameroun-decouverte/",
+  "results": [
+    {
+      "width": 1440,
+      "path": "index.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "galerie.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "preparer.html?ville=Douala",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/batanga.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/anastasie.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/zoo.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/bertoua.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/hotel.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/restaurant.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/mall.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/foumban.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "lieux/phare.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "villes/douala.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "villes/bertoua.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "villes/foumban.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "index.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "galerie.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "preparer.html?ville=Douala",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/batanga.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/anastasie.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/zoo.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/bertoua.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/hotel.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/restaurant.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/mall.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/foumban.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "lieux/phare.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "villes/douala.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "villes/bertoua.html",
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "villes/foumban.html",
+      "status": 200,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "directAccess": [
+    {
+      "file": "assets/images/batanga.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/batanga-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/zoo.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/zoo-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/mall.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/mall-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/hotel.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/hotel-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/restaurant.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/restaurant-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/bertoua.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/bertoua-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/foumban.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/foumban-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/phare.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/phare-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/anastasie.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/anastasie-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/douala-pont-wouri.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/douala-pont-wouri-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/yaounde-lac-municipal.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/yaounde-lac-municipal-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-plage.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-plage-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-londji.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-londji-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/mont-cameroun-randonnee.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/mont-cameroun-randonnee-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-plages-vue-2.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-plages-vue-2-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-plages-vue-3.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-plages-vue-3-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-batanga-vue-3.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/kribi-batanga-vue-3-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/nkolandom-vue-3.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/nkolandom-vue-3-640.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/tison-vue-2.webp",
+      "status": 404
+    },
+    {
+      "file": "assets/images/tison-vue-2-640.webp",
+      "status": 404
+    }
+  ]
+}

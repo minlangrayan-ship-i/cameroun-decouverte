@@ -16,6 +16,8 @@ Les 19 lieux et 11 villes restent consultables. Sept fiches et trois couvertures
 
 Vérifications locales du 7 décembre : 33 tests Python réussis, six budgets comparés Python/JavaScript, 30 scénarios de régression navigateur et 14 scénarios de galerie réussis. Après correction d’un recouvrement CSS sur l’accueil, 30 affichages ciblés sur ordinateur et mobile ont été vérifiés sans erreur JavaScript, sans débordement et avec les actions de l’accueil accessibles. Les 38 anciennes URL d’images répondent 404 sur le serveur local. Rapport : `docs/photo-removal-local.json` ; captures finales : `docs/photo-review-2026-12-07/`. Les traces de régression détaillées sont conservées dans `.runtime/photo-review-2026-12-07/regression-outputs/` ; les bilans historiques antérieurs ne sont pas réécrits.
 
+Publication du 7 décembre réussie pour `dbb99a95630b32a9ab0875b9f3fe76265ad848e2` : [exécution GitHub Pages](https://github.com/minlangrayan-ship-i/cameroun-decouverte/actions/runs/47803396276). Les 30 affichages ciblés passent également sur le site public, sans erreur JavaScript observée ; les 38 anciens fichiers y répondent tous HTTP 404. Preuves : `docs/photo-removal-public.json` et `docs/photo-publication.json`. Le contrôle HTTP a utilisé les certificats système du poste avec `node --use-system-ca`, sans désactiver la validation TLS.
+
 ## Utiliser le projet en local
 
 Les pages, styles, photographies et polices sont déjà construits et inclus. **Aucune installation npm n'est nécessaire pour consulter le site.** Node.js 22 ou plus récent permet de lancer le serveur de développement, sans dépendance :
